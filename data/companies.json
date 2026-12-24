@@ -1,0 +1,163 @@
+[
+ {
+  "id": "dangote-cement-ethiopia",
+  "name": "Dangote Cement (Ethiopia) Plc",
+  "nameAm": "ዳንጎቴ ሲሚንቶ",
+  "aliases": [
+   "Dangote",
+   "Dangote Industries (Ethiopia)"
+  ],
+  "sector": "Cement",
+  "facts": 35,
+  "sources": 20,
+  "notFound": 16,
+  "logo": "/logos/dangote-cement-ethiopia.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "derba-midroc-cement",
+  "name": "Derba MIDROC Cement PLC",
+  "nameAm": "ደርባ ሚድሮክ ሲሚንቶ",
+  "aliases": [
+   "Derba Cement",
+   "DMC",
+   "ደርባ ሲሚንቶ"
+  ],
+  "sector": "Cement",
+  "facts": 20,
+  "sources": 9,
+  "notFound": 12,
+  "logo": "/logos/derba-midroc-cement.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "messebo-cement",
+  "name": "Messebo Cement Factory PLC",
+  "nameAm": "መሰቦ ሲሚንቶ ፋብሪካ",
+  "aliases": [
+   "Mesebo Cement",
+   "Messebo Building Materials",
+   "መሶቦ ሲሚንቶ"
+  ],
+  "sector": "Cement",
+  "facts": 19,
+  "sources": 7,
+  "notFound": 13,
+  "logo": "/logos/messebo-cement.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "midroc-gold-mine",
+  "name": "MIDROC Gold Mine PLC",
+  "nameAm": "ሚድሮክ ወርቅ ማዕድን",
+  "aliases": [
+   "MIDROC Gold",
+   "Lega Dembi",
+   "Legadembi",
+   "ሚድሮክ ወርቅ"
+  ],
+  "sector": "Mining",
+  "facts": 19,
+  "sources": 8,
+  "notFound": 8,
+  "logo": "/logos/midroc-gold-mine.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "moha-soft-drinks",
+  "name": "MOHA Soft Drinks Industry S.C.",
+  "nameAm": "ሞሐ የለስላሳ መጠጦች ኢንዱስትሪ",
+  "aliases": [
+   "Moha",
+   "Pepsi Ethiopia",
+   "ሞሃ",
+   "ሞሓ"
+  ],
+  "sector": "Beverages",
+  "facts": 21,
+  "sources": 9,
+  "notFound": 12,
+  "logo": "/logos/moha-soft-drinks.png",
+  "logoOn": "dark"
+ },
+ {
+  "id": "dashen-brewery",
+  "name": "Dashen Brewery S.C.",
+  "nameAm": "ዳሽን ቢራ ፋብሪካ",
+  "aliases": [
+   "Dashen Beer",
+   "Dashen Breweries",
+   "ዳሸን ቢራ"
+  ],
+  "sector": "Beverages",
+  "facts": 18,
+  "sources": 7,
+  "notFound": 10,
+  "logo": "/logos/dashen-brewery.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "habesha-breweries",
+  "name": "Habesha Breweries S.C.",
+  "nameAm": "ሐበሻ ቢራ",
+  "aliases": [
+   "Habesha Beer",
+   "Habesha Brewery",
+   "ሀበሻ ቢራ"
+  ],
+  "sector": "Beverages",
+  "facts": 26,
+  "sources": 6,
+  "notFound": 8,
+  "logo": "/logos/habesha-breweries.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "moenco",
+  "name": "The Motor and Engineering Company of Ethiopia S.C. (MOENCO)",
+  "nameAm": "ሞኤንኮ",
+  "aliases": [
+   "MOENCO",
+   "Toyota Ethiopia",
+   "ሞኤንኮ"
+  ],
+  "sector": "Vehicles",
+  "facts": 17,
+  "sources": 6,
+  "notFound": 9,
+  "logo": "/logos/moenco.png",
+  "logoOn": "dark"
+ },
+ {
+  "id": "tracon-trading",
+  "name": "Tracon Trading PLC",
+  "nameAm": "ትራኮን ትሬዲንግ",
+  "aliases": [
+   "Tracon",
+   "Tracon Coffee"
+  ],
+  "sector": "Coffee and trading",
+  "facts": 18,
+  "sources": 6,
+  "notFound": 10,
+  "logo": "/logos/tracon-trading.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "horizon-addis-tyre",
+  "name": "Horizon Addis Tyre Manufacturing PLC",
+  "nameAm": "ሆራይዘን አዲስ ጎማ ማኑፋክቸሪንግ",
+  "aliases": [
+   "Addis Tyre",
+   "Horizon-Addis",
+   "Matador Addis Tyre",
+   "አዲስ ጎማ"
+  ],
+  "sector": "Tyres",
+  "facts": 21,
+  "sources": 7,
+  "notFound": 9,
+  "logo": "/logos/horizon-addis-tyre.png",
+  "logoOn": "light"
+ }
+]
