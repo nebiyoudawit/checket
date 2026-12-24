@@ -48,7 +48,7 @@ export default function Hero({ companies, taxpayers }) {
       <Threads boxRef={boxRef} startRef={startRef} />
       <header><Logo /></header>
       <main>
-        <h1>Loose facts in, <br />clear answer out</h1>
+        <h1>Know who <br />you&rsquo;re dealing with</h1>
         <p className="count" ref={startRef}>{facts} facts about {companies.length} companies so far. Every one has a source.</p>
         <div className="searchwrap" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
           <form ref={boxRef} onSubmit={submit} role="search">
