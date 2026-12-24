@@ -4,14 +4,26 @@ Check an Ethiopian company in Amharic or English. Every fact shows its source an
 
 ![The CheckET landing page](docs/landing-page.png)
 
+[See a full company page](docs/company-page.png)
+
 Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 December 2026.
 
-## What works now
+## What it does
 
-- An animated landing page for computers and phones.
-- Search over 10 researched companies and the award-winning taxpayers on the Ministry of Revenues list. It treats Amharic letters that sound the same as one and forgives small spelling mistakes.
+- **Search** in Amharic or English over 10 researched companies and the award-winning taxpayers on the Ministry of Revenues list. It treats Amharic letters that sound the same as one and forgives small spelling mistakes.
+- **Company pages** with the same 20 main facts for each company. Each fact links to its source and date. When sources disagree, both answers are shown. When we found nothing, the page says "Not found".
+- **One-page check** to print or save as a PDF before doing business.
+- **Compare** companies side by side, see **who owns whom**, and read **news and jobs**.
+- **Live check** of a company we have not researched. It needs the two keys below. So far it has been tested only with stand-in services, not with real searches.
 
-Company pages and live checks are not built yet.
+## How a live check works
+
+1. Look the name up on the ministry list.
+2. Search the web for public pages. Facebook, LinkedIn and other sites that need a login are left out.
+3. Ask an AI model to pick out facts, each with an exact quote from a page.
+4. Ordinary code checks that the quote and its numbers really are on that page.
+5. A second AI check asks whether the quote proves the fact and is about the same company.
+6. Facts that fail are thrown out and listed with the reason. A check stops after 55 seconds and says what it could not finish.
 
 ## Run it
 
@@ -20,11 +32,21 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000. `npm test` checks the search.
+Then open http://localhost:3000. `npm test` runs the tests.
+
+Live checks need two keys, in a `.env.local` file or in the host's settings. Never commit them.
+
+```
+GEMINI_API_KEY=
+TAVILY_API_KEY=
+```
+
+Without the keys, everything else works and the live check says it is switched off.
 
 ## Data
 
 - `data/companies.json`: 10 companies researched from public pages with AI help, then checked.
+- `data/profiles/`: the facts, sources and dates behind each company page.
 - `data/taxpayers.json`: platinum and gold award winners for 2017 E.C., from the [ministry newspaper, issue 190](https://t.me/MoREthiopiaOfficial/7884), 22 October 2025. It is an award list, not a ranking. Winners listed under a person's own name are left out.
 
 Company logos belong to their owners and are shown only to identify them.
