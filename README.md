@@ -4,6 +4,8 @@ Check an Ethiopian company in Amharic or English. Every fact shows its source an
 
 ![The CheckET landing page](docs/landing-page.png)
 
+![How Habesha Breweries became Dutch-owned](docs/who-owns-it.gif)
+
 [See a full company page](docs/company-page.png)
 
 Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 December 2026.
@@ -12,6 +14,7 @@ Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 Dec
 
 - **Search** in Amharic or English over 10 researched companies and the award-winning taxpayers on the Ministry of Revenues list. It treats Amharic letters that sound the same as one and forgives small spelling mistakes.
 - **Company pages** with the same 20 main facts for each company. Each fact links to its source and date. When sources disagree, both answers are shown. When we found nothing, the page says "Not found".
+- **Pictures that move**: 100 threads show who owns each company, 1% per thread, and shift when ownership changed. A test checks that every figure in a picture is in a sourced fact.
 - **One-page check** to print or save as a PDF before doing business.
 - **Compare** companies side by side, see **who owns whom**, and read **news and jobs**.
 - **Live check** of a company we have not researched. It needs the two keys below. So far it has been tested only with stand-in services, not with real searches.
@@ -47,6 +50,8 @@ Without the keys, everything else works and the live check says it is switched o
 
 - `data/companies.json`: 10 companies researched from public pages with AI help, then checked.
 - `data/profiles/`: the facts, sources and dates behind each company page.
+- `lib/pictures.mjs`: what each company page draws, and which facts it draws from.
+- `data/map.json`: the shape of Ethiopia as dots, made from [Natural Earth](https://www.naturalearthdata.com/) through the [world-atlas](https://github.com/topojson/world-atlas) package. Town positions are approximate.
 - `data/taxpayers.json`: platinum and gold award winners for 2017 E.C., from the [ministry newspaper, issue 190](https://t.me/MoREthiopiaOfficial/7884), 22 October 2025. It is an award list, not a ranking. Winners listed under a person's own name are left out.
 
 Company logos belong to their owners and are shown only to identify them.

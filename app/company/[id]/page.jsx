@@ -4,8 +4,12 @@ import companies from '../../../data/companies.json';
 import Badge from '../../../components/Badge';
 import Header from '../../../components/Header';
 import { Fact, Source, Sources } from '../../../components/Source';
+import { Family, OpenOwners } from '../../../components/Links';
+import OwnThreads from '../../../components/OwnThreads';
+import { Places, Sign, Size } from '../../../components/Pictures';
 import Weave from '../../../components/Weave';
-import { SHORT, field, getProfile, groupOf, profiles, section, sourcesOf } from '../../../lib/profiles.mjs';
+import { SHORT, field, getProfile, profiles, section, sourcesOf } from '../../../lib/profiles.mjs';
+import { PICTURES, proof } from '../../../lib/pictures.mjs';
 import { showDate } from '../../../lib/dates.mjs';
 
 export const dynamicParams = false;
@@ -20,6 +24,8 @@ const split = (v) => { const m = v.match(/^(.*?)(?:, | \(|; )(.*)$/); return m ?
 
 const Rows = ({ facts }) => facts.map((f) => <Fact key={f.field + f.value} label={f.field} value={f.value} sources={f.sources} />);
 
+const Signs = ({ good, children }) => <div className="signrow"><Sign good={good} />{children}</div>;
+
 function Block({ id, title, children }) {
   return <section id={id} className="block"><h2>{title}</h2>{children}</section>;
 }
@@ -28,8 +34,6 @@ export default async function Company({ params }) {
   const p = getProfile((await params).id);
   if (!p) notFound();
   const card = companies.find((c) => c.id === p.id);
-  const group = groupOf(p.id);
-  const relatives = group ? group.members.filter((m) => m !== p.id) : [];
   const peers = companies.filter((c) => c.sector === card.sector && c.id !== p.id);
   const found = p.common.map((c) => c.status !== 'not_found');
   const count = found.filter(Boolean).length;
@@ -38,7 +42,10 @@ export default async function Company({ params }) {
   const stats = ['revenue', 'capacity', 'market_share', 'staff']
     .map((k) => field(p, k)).filter((c) => c.status === 'found').map((c) => c.items[0]).slice(0, 3);
   const sources = sourcesOf(p);
-  const nav = [['owners', 'Owners'], ['size', 'Size and places'], ['news', 'News and jobs'], ['check', 'Before you do business'], p.conflicts.length && ['disagree', 'Sources disagree'], ['gaps', 'Not found'], ['sources', 'Sources']].filter(Boolean);
+  const pic = PICTURES[p.id];
+  const drawn = new Set([...pic.sizes.flatMap((s) => s.from), ...stats.map((s) => s.label)]);
+  const alsoSize = section(p, 6).filter((f) => !drawn.has(f.field));
+  const nav = [['owners', 'Owners'], ['size', 'Size'], ['where', 'Where'], ['news', 'News and jobs'], ['check', 'Before you do business'], p.conflicts.length && ['disagree', 'Sources disagree'], ['gaps', 'Not found'], ['sources', 'Sources']].filter(Boolean);
 
   return (
     <>
@@ -79,22 +86,45 @@ export default async function Company({ params }) {
 
         <nav className="jump" aria-label="On this page">{nav.map(([id, t]) => <a key={id} href={`#${id}`}>{t}</a>)}</nav>
 
-        <div className="two">
-          <Block id="owners" title="Who owns it">
-            <Rows facts={section(p, 3)} />
-            {field(p, 'owner').status === 'sources_disagree' && <p className="note"><a href="#disagree">Sources disagree about the owner&rsquo;s share</a></p>}
-            {relatives.length > 0 && (
-              <p className="note">Also part of {group.name}: {relatives.map((r, i) => <span key={r}>{i > 0 && ', '}<Link href={`/company/${r}`}>{SHORT[r]}</Link></span>)}. <Link href="/owners">See the group</Link></p>
-            )}
-          </Block>
-          <Block title="Who runs it">
-            {section(p, 4).length ? <Rows facts={section(p, 4)} /> : <p className="nf">Leaders: not found</p>}
-          </Block>
-        </div>
+        <section id="owners" className="soft">
+          <h2>{(pic.shares && !pic.shares.versions && pic.shares.title) || pic.links?.title || 'Who owns it'}</h2>
+          {pic.shares && (
+            <>
+              {pic.shares.versions && <h3>{pic.shares.title}</h3>}
+              <OwnThreads shares={pic.shares} logo={card.logo} name={SHORT[p.id]} dark={card.logoOn === 'dark'} />
+              {pic.shares.story && <p>{pic.shares.story}</p>}
+              <Sources list={proof(p, pic.shares.from)} />
+            </>
+          )}
+          {pic.links && <><OpenOwners id={p.id} picture={pic.links} /><p>{pic.links.note}{pic.links.open && ' Dotted threads mean we can’t confirm it for today.'}</p><Sources list={proof(p, pic.links.from)} /></>}
+          {pic.family && (
+            <>
+              {pic.shares && <h3 className="next">The group it belongs to</h3>}
+              <Family id={p.id} via={pic.via} />
+              <Sources list={[...(pic.via ? proof(p, pic.via.from) : []), ...field(p, 'group').items.flatMap((i) => i.sources)]} />
+            </>
+          )}
+        </section>
 
-        <div className="two" id="size">
-          <Block title="How big it is">{section(p, 6).length ? <Rows facts={section(p, 6)} /> : <p className="nf">Size: not found</p>}</Block>
-          <Block title="Where it is, and what it makes"><Rows facts={[...section(p, 5), ...section(p, 2)]} /></Block>
+        <section id="size" className="block wide">
+          <h2>How big it is</h2>
+          <div className={`sizes of-${pic.sizes.length}`}>{pic.sizes.map((s) => <Size key={s.title} s={s} sources={proof(p, s.from)} />)}</div>
+          {alsoSize.length > 0 && <div className="grid"><Rows facts={alsoSize} /></div>}
+        </section>
+
+        <div className="two" id="where">
+          <Block title="Where it is">
+            <Places places={pic.places} />
+            <Rows facts={section(p, 5)} />
+          </Block>
+          <div>
+            <Block title="Who owns and runs it">
+              <Rows facts={[...section(p, 3), ...section(p, 4)]} />
+              {section(p, 4).length === 0 && <p className="nf">Leaders: not found</p>}
+              {field(p, 'owner').status === 'sources_disagree' && <p className="note"><a href="#disagree">Sources disagree about the owner&rsquo;s share</a></p>}
+            </Block>
+            <Block title="What it makes or sells"><Rows facts={section(p, 2)} /></Block>
+          </div>
         </div>
 
         <div className="two" id="news">
@@ -108,12 +138,12 @@ export default async function Company({ params }) {
         <section id="check" className="soft">
           <h2>Before you do business with it</h2>
           <div className="two">
-            <div><h3 className="good">Good signs</h3><Rows facts={section(p, 9)} /></div>
+            <div><h3>Good signs</h3>{section(p, 9).map((f) => <Signs good key={f.field}><Rows facts={[f]} /></Signs>)}</div>
             <div>
-              <h3 className="ask">Ask them about</h3>
-              <Rows facts={section(p, 10)} />
+              <h3>Ask them about</h3>
+              {section(p, 10).map((f) => <Signs key={f.field}><Rows facts={[f]} /></Signs>)}
               {p.not_found.filter((n) => /court|certificate/i.test(n)).map((n) => (
-                <div key={n} className="fact"><strong>{n}</strong><span>We found none in public pages. That doesn&rsquo;t prove there are none.</span></div>
+                <Signs key={n}><div className="fact"><strong>{n}</strong><span>We found none in public pages. That doesn&rsquo;t prove there are none.</span></div></Signs>
               ))}
             </div>
           </div>

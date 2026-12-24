@@ -1,6 +1,8 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import Ropes from './Ropes';
 import { Cell, Fact, Source, Sources } from './Source';
+import Weave from './Weave';
 import { sourceDate } from '../lib/dates.mjs';
 
 const STAGES = [['search', 'Searching the web'], ['read', 'Reading the pages'], ['check', 'Checking every fact']];
@@ -15,6 +17,7 @@ function Result({ profile }) {
           ? `Built live in ${profile.seconds} seconds from ${profile.pages.length} public pages. We found ${found} of the 20 main facts.`
           : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}
       </p>
+      {profile.pages.length > 0 && <Weave found={profile.common.map((c) => c.items.length > 0)} />}
       <dl>{profile.common.map((c) => (
         <div key={c.key}><dt>{c.label}</dt><dd>{c.status === 'could_not_check' ? <span className="nf">Could not check</span> : <Cell item={c} />}</dd></div>
       ))}</dl>
@@ -47,10 +50,14 @@ export default function LiveCheck({ name }) {
     setState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0 });
     setEnd(null); setSeconds(0);
     const clock = setInterval(() => setSeconds(Math.round((Date.now() - began.current) / 1000)), 250);
-    let finished = false;
+    let finished = false, pause = 0;
     const finish = (v) => { finished = true; clearInterval(clock); setEnd(v); };
     const take = (e) => {
-      if (e.type === 'done') return finish({ profile: e.profile });
+      if (e.type === 'done') {
+        finished = true; clearInterval(clock);
+        pause = setTimeout(() => finish({ profile: e.profile }), e.profile.facts ? 2600 : 0);   // long enough to see the last facts arrive
+        return undefined;
+      }
       if (e.type === 'failed') return finish({ error: 'Something broke during this check.' });
       return setState((s) => {
         if (e.type === 'stage') return { ...s, stage: e.stage };
@@ -83,7 +90,7 @@ export default function LiveCheck({ name }) {
       }
       return undefined;
     })();
-    return () => { stop.abort(); clearInterval(clock); };
+    return () => { stop.abort(); clearInterval(clock); clearTimeout(pause); };
   }, [name, run]);
 
   if (!name) return <><h1>Check a company</h1><p className="lead">Type a company name in the search box above.</p></>;
@@ -104,20 +111,28 @@ export default function LiveCheck({ name }) {
   if (end?.error) return <><h1>{name}</h1><p className="lead" role="alert">{end.error}</p>{state.facts.map((f, i) => <Fact key={i} label={f.label} value={f.value} sources={f.sources} />)}{again}</>;
   if (end?.profile) return <><h1>{end.profile.name}</h1>{notes}<Result profile={end.profile} />{again}</>;
 
+  const pages = state.pages.slice(-6), facts = state.facts.map((f, i) => ({ ...f, id: `f${i}` })).slice(-6);   // the newest ones; the finished profile lists them all
   const at = STAGES.findIndex(([k]) => k === state.stage);
   return (
     <>
       <h1>Checking {name}</h1>
-      <div className="progress">
-        <strong className="clock">{seconds}<span>seconds</span></strong>
-        <ol>{STAGES.map(([k, t], i) => <li key={k} data-state={i < at ? 'done' : i === at ? 'now' : 'next'}>{t}</li>)}</ol>
-      </div>
       <p className="sr" role="status">{STAGES[at]?.[1]}. {state.facts.length} facts checked.</p>
       {notes}
-      <div className="two">
-        <section><h2>{state.pages.length} pages</h2>{state.pages.map((p) => <div className="fact in" key={p.url}><a href={p.url} target="_blank" rel="noreferrer">{p.title}</a><span className="flabel">{p.site}, {sourceDate(p)}</span></div>)}</section>
-        <section><h2>{state.facts.length} facts checked{state.dropped > 0 && `, ${state.dropped} thrown out`}</h2>{state.facts.map((f, i) => <div className="fact in" key={i}><span className="flabel">{f.field}</span><strong>{f.value}</strong><Sources list={f.sources} /></div>)}</section>
-      </div>
+      <Ropes className="lab" links={[...pages.map((p) => [p.url, 'lens']), ...facts.map((f) => ['lens', f.id])]}>
+        <section>
+          <h2>{state.pages.length} {state.pages.length === 1 ? 'page' : 'pages'}</h2>
+          {pages.map((p) => <div className="found in" key={p.url}><span data-node={p.url}><a href={p.url} target="_blank" rel="noreferrer">{p.title}</a><span className="flabel">{p.site}, {sourceDate(p)}</span></span></div>)}
+        </section>
+        <div className="lens" data-node="lens">
+          <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="136" /><circle className="ring" cx="150" cy="150" r="136" pathLength="100" strokeDasharray={`${Math.min(100, (seconds / 55) * 100)} 100`} /></svg>
+          <strong>{state.facts.length}</strong><span>{state.facts.length === 1 ? 'fact' : 'facts'} checked</span><span className="flabel">{seconds} seconds</span>
+        </div>
+        <section>
+          <h2>{state.dropped > 0 ? `${state.dropped} thrown out` : 'Facts'}</h2>
+          {facts.map((f) => <div className="found in" key={f.id} data-node={f.id}><span className="flabel">{f.field}</span><strong>{f.value}</strong></div>)}
+        </section>
+      </Ropes>
+      <ol className="steps">{STAGES.map(([k, t], i) => <li key={k} data-state={i < at ? 'done' : i === at ? 'now' : 'next'}>{t}</li>)}</ol>
     </>
   );
 }

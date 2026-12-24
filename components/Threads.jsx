@@ -1,5 +1,6 @@
 'use client';
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
+import useCanvas from './useCanvas';
 
 const COLOURS = ['#0f2747', '#0b8f5a', '#f2b632'];
 const PATTERN = [0, 1, 2, 1, 0, 0];
@@ -12,13 +13,11 @@ const ease = (v) => {
 
 // Loose threads run into the search box and come out woven.
 // On wide screens they run left to right, on phones top to bottom.
-export default function Threads({ boxRef, startRef, playing }) {
+export default function Threads({ boxRef, startRef }) {
   const canvasRef = useRef(null);
 
-  useEffect(() => {
-    const cv = canvasRef.current;
-    const c = cv.getContext('2d');
-    let W = 0, H = 0, geo = null, raf = 0, running = false;
+  useCanvas(canvasRef, (cv, c) => {
+    let geo = null;
 
     const draw = (t) => {
       const { down, start, enter, leave, end, mid, across } = geo;
@@ -52,7 +51,6 @@ export default function Threads({ boxRef, startRef, playing }) {
         return g;
       });
 
-      c.clearRect(0, 0, W, H);
       c.lineCap = 'round';
       c.lineWidth = down ? 2.4 : 3;
       for (let i = 0; i < COUNT; i++) {
@@ -74,29 +72,15 @@ export default function Threads({ boxRef, startRef, playing }) {
       c.globalAlpha = 1;
     };
 
-    const loop = (now) => { if (geo) draw(now / 1000); raf = requestAnimationFrame(loop); };
-    const measure = () => {
+    const size = (W, H) => {
       const area = cv.getBoundingClientRect(), box = boxRef.current.getBoundingClientRect(), text = startRef.current.getBoundingClientRect();
-      W = area.width; H = area.height;
-      if (!W || !H) return;
-      const d = Math.min(2, window.devicePixelRatio || 1);
-      cv.width = W * d; cv.height = H * d;
-      c.setTransform(d, 0, 0, d, 0, 0);
       const down = W < 760;
       geo = down
         ? { down, start: text.bottom - area.top + 4, enter: box.top - area.top + 8, leave: box.bottom - area.top - 8, end: H, mid: W / 2, across: W }
         : { down, start: -4, enter: box.left - area.left + 16, leave: box.right - area.left - 16, end: W, mid: box.top - area.top + box.height / 2, across: H };
-      draw(running ? performance.now() / 1000 : 0);
     };
-    running = playing;
-    const watch = new ResizeObserver(measure);
-    watch.observe(cv);
-    watch.observe(boxRef.current);
-    document.fonts?.ready.then(measure);
-    measure();
-    if (playing) raf = requestAnimationFrame(loop);
-    return () => { cancelAnimationFrame(raf); watch.disconnect(); };
-  }, [boxRef, startRef, playing]);
+    return { size, draw, watch: [boxRef.current] };
+  });
 
   return <canvas ref={canvasRef} className="threads" aria-hidden="true" />;
 }
