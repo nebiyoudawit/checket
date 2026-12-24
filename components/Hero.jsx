@@ -85,7 +85,7 @@ export default function Hero({ companies, taxpayers }) {
                   <span className="who"><strong>{picked.item.name}</strong>{picked.item.nameAm && <span lang="am">{picked.item.nameAm}</span>}</span>
                 </div>
                 {picked.kind === 'profile' ? (
-                  <p><b>{picked.item.facts} facts</b> from {picked.item.sources} sources. {picked.item.notFound} things we looked for and did not find. The full page is being built.</p>
+                  <p><b>{picked.item.facts} facts</b> from {picked.item.sources} sources. {picked.item.notFound} things we looked for and did not find. The full company page is not ready yet.</p>
                 ) : (
                   <p><b>{picked.item.level} taxpayer award, 2017 E.C.</b> From the <a href={taxpayers.source} target="_blank" rel="noreferrer">Ministry of Revenues newspaper</a>, 22 October 2025. We have not researched this company yet.</p>
                 )}
