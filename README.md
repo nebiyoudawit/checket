@@ -2,6 +2,8 @@
 
 Check an Ethiopian company in Amharic or English. Every fact shows its source and date.
 
+![The CheckET landing page](docs/landing-page.png)
+
 Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 December 2026.
 
 ## What works now
