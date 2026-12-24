@@ -1,0 +1,803 @@
+{
+ "id": "dashen-brewery",
+ "name_en": "Dashen Brewery S.C.",
+ "name_am": "ዳሽን ቢራ ፋብሪካ",
+ "aliases": [
+  "Dashen Beer",
+  "Dashen Breweries",
+  "ዳሸን ቢራ"
+ ],
+ "sector": "Beverages",
+ "tax_list_no": 6,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Dashen Brewery S.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ዳሽን ቢራ ፋብሪካ አ.ማ (also spelled ዳሸን ቢራ)",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/86762/",
+     "published": "2022-05-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Not to be confused with",
+   "value": "Dashen Bank, a separate company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Started",
+   "value": "2000",
+   "sources": [
+    {
+     "title": "Dashen Breweries website, home page",
+     "url": "https://dashenbreweries.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    },
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "dashenbreweries.com",
+   "sources": [
+    {
+     "title": "Dashen Breweries website, home page",
+     "url": "https://dashenbreweries.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Brews beer",
+   "sources": [
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Brands",
+   "value": "Dashen, Balageru, Jano and Royal beer",
+   "sources": [
+    {
+     "title": "Dashen Breweries website, home page",
+     "url": "https://dashenbreweries.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    },
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Founder",
+   "value": "Tiret/Nigat Corporate, in Gondar",
+   "sources": [
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Fidel Post",
+     "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Joint venture, 2011",
+   "value": "Joint venture in 2011 between Tiret/Nigat Corporate and London-based Duet and Vasari. Today's exact shares were not found.",
+   "sources": [
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Fidel Post",
+     "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief Executive Officer",
+   "value": "Matyas Getachew, since 27 April 2026",
+   "sources": [
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Fidel Post",
+     "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Dashen Breweries website, Our Leadership",
+     "url": "https://dashenbreweries.com/our-leadership/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Other leaders",
+   "value": "Mulat Chklue (acting finance chief), Calvin Martin (technical), Cobus Botha (sales), Desalegn Berhanu (HR), Seyfe Tadesse (marketing), Yetnayet Beyene (corporate affairs and legal), Yeshwas Alene (procurement)",
+   "sources": [
+    {
+     "title": "Dashen Breweries website, Our Leadership",
+     "url": "https://dashenbreweries.com/our-leadership/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Breweries",
+   "value": "Gondar and Debre Birhan",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/86762/",
+     "published": "2022-05-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Corporate office",
+   "value": "Addis Ababa",
+   "sources": [
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "April 2026",
+   "value": "Appointed its first Ethiopian CEO",
+   "sources": [
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Fidel Post",
+     "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+     "published": "2026-04-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "May 2022",
+   "value": "Expansion of both breweries, costing over 1.7 billion birr",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/86762/",
+     "published": "2022-05-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other platinum brewers",
+   "value": "Heineken, BGI, Habesha, Raya and Zebidar",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Brewing capacity a year",
+   "versions": [
+    {
+     "value": "4.4 million hectolitres",
+     "source": {
+      "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+      "url": "https://ethiopianreporter.com/86762/",
+      "published": "2022-05-08",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "4.2 million hectolitres",
+     "source": {
+      "title": "Vasari website",
+      "url": "https://vasariglobal.com/case-study/the-futures-bright/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "investor website"
+     }
+    },
+    {
+     "value": "About 3 million hectolitres",
+     "source": {
+      "title": "Fidel Post",
+      "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+      "published": "2026-04-30",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "The 3 million figure may describe an earlier stage."
+  }
+ ],
+ "not_found": [
+  "Today's exact shareholders and their shares",
+  "Staff number",
+  "Market share",
+  "Revenue or profit",
+  "Birr amount of tax paid",
+  "Board members",
+  "Exports",
+  "Any hiring",
+  "Quality certificates",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 18,
+  "fields_not_found": 10,
+  "conflicts": 1,
+  "sources": 7,
+  "common_found": 13,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Dashen Brewery S.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ዳሽን ቢራ ፋብሪካ አ.ማ (also spelled ዳሸን ቢራ)",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      },
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/86762/",
+       "published": "2022-05-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Started",
+     "value": "2000",
+     "sources": [
+      {
+       "title": "Dashen Breweries website, home page",
+       "url": "https://dashenbreweries.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      },
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Brews beer",
+     "sources": [
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Brands",
+     "value": "Dashen, Balageru, Jano and Royal beer",
+     "sources": [
+      {
+       "title": "Dashen Breweries website, home page",
+       "url": "https://dashenbreweries.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      },
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Joint venture, 2011",
+     "value": "Joint venture in 2011 between Tiret/Nigat Corporate and London-based Duet and Vasari. Today's exact shares were not found.",
+     "sources": [
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Fidel Post",
+       "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief Executive Officer",
+     "value": "Matyas Getachew, since 27 April 2026",
+     "sources": [
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Fidel Post",
+       "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Dashen Breweries website, Our Leadership",
+       "url": "https://dashenbreweries.com/our-leadership/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Corporate office",
+     "value": "Addis Ababa",
+     "sources": [
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Breweries",
+     "value": "Gondar and Debre Birhan",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/86762/",
+       "published": "2022-05-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Brewing capacity a year",
+     "value": "4.4 million hectolitres",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/86762/",
+       "published": "2022-05-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Brewing capacity a year",
+     "value": "4.2 million hectolitres",
+     "sources": [
+      {
+       "title": "Vasari website",
+       "url": "https://vasariglobal.com/case-study/the-futures-bright/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "investor website"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Brewing capacity a year",
+     "value": "About 3 million hectolitres",
+     "sources": [
+      {
+       "title": "Fidel Post",
+       "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "April 2026",
+     "value": "Appointed its first Ethiopian CEO",
+     "sources": [
+      {
+       "title": "Addis Insight",
+       "url": "https://addisinsight.net/2026/04/30/the-first-ethiopian-at-the-helm-of-a-major-brewery-matyas-getachew-takes-over-dashen/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Fidel Post",
+       "url": "https://fidelpost.com/dashen-breweries-appoints-matyas-getachew-as-first-ethiopian-ceo/",
+       "published": "2026-04-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "not_found",
+   "items": []
+  }
+ ],
+ "logo": {
+  "file": "logos/dashen-brewery.png",
+  "image_url": "https://dashenbreweries.com/wp-content/uploads/2025/10/dashin1.svg",
+  "source": {
+   "title": "Dashen Breweries website",
+   "url": "https://dashenbreweries.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

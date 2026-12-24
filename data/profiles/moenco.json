@@ -1,0 +1,747 @@
+{
+ "id": "moenco",
+ "name_en": "The Motor and Engineering Company of Ethiopia S.C. (MOENCO)",
+ "name_am": "ሞኤንኮ",
+ "aliases": [
+  "MOENCO",
+  "Toyota Ethiopia",
+  "ሞኤንኮ"
+ ],
+ "sector": "Vehicles",
+ "tax_list_no": 12,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "The Motor and Engineering Company of Ethiopia S.C. (MOENCO)",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ሞኤንኮ (as written in its logo)",
+   "sources": [
+    {
+     "title": "MOENCO website, logo",
+     "url": "https://www.moencoethiopia.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "moencoethiopia.com",
+   "sources": [
+    {
+     "title": "MOENCO website, logo",
+     "url": "https://www.moencoethiopia.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Imports, sells and services vehicles",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+     "published": "2024-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+     "published": "2019-02-23",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Brands",
+   "value": "Toyota and BYD",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+     "published": "2024-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/byd-expands-ethiopia-line-up",
+     "published": "2026-05-28",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner",
+   "value": "Subsidiary of Inchcape PLC, listed in London",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+     "published": "2024-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+     "published": "2019-02-23",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Managing Director",
+   "value": "Francis Agbonlahor",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+     "published": "2024-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Branches",
+   "value": "Ten, plus about 20 authorised dealers",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+     "published": "2024-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Toyota service centre",
+   "value": "Akaki Kality, Addis Ababa, on a 20,000 square metre plot",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+     "published": "2019-02-23",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff in 2019",
+   "value": "1,500",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+     "published": "2019-02-23",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Turnover in 2019",
+   "value": "4 billion birr a year",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+     "published": "2019-02-23",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff now",
+   "value": "More than 950",
+   "sources": [
+    {
+     "title": "MOENCO website, About Us",
+     "url": "https://www.moencoethiopia.com/about-us/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "May 2026",
+   "value": "Launched the BYD Shark 6 plug-in hybrid pickup",
+   "sources": [
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/byd-expands-ethiopia-line-up",
+     "published": "2026-05-28",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Dec 2024",
+   "value": "Announced it had become BYD's official distributor in Ethiopia",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+     "published": "2024-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Feb 2019",
+   "value": "Building a 700 million birr Toyota service centre",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+     "published": "2019-02-23",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "How long it has operated",
+   "versions": [
+    {
+     "value": "Since 1968, as an Inchcape subsidiary",
+     "source": {
+      "title": "Addis Fortune",
+      "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+      "published": "2019-02-23",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "Over 60 years, so before 1964",
+     "source": {
+      "title": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+      "published": "2024-12-02",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "Since 1959, and Toyota's distributor since 1968",
+     "source": {
+      "title": "MOENCO website, About Us",
+      "url": "https://www.moencoethiopia.com/about-us/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "company"
+     }
+    }
+   ],
+   "note": "MOENCO's own dates suggest that 1968 is when it began selling Toyota, not when it started."
+  }
+ ],
+ "not_found": [
+  "Inchcape's exact percentage",
+  "Market share",
+  "Current revenue or profit",
+  "Birr amount of tax paid",
+  "Board members",
+  "Head office address",
+  "Any hiring",
+  "Quality certificates",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 17,
+  "fields_not_found": 9,
+  "conflicts": 1,
+  "sources": 6,
+  "common_found": 14,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "The Motor and Engineering Company of Ethiopia S.C. (MOENCO)",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ሞኤንኮ (as written in its logo)",
+     "sources": [
+      {
+       "title": "MOENCO website, logo",
+       "url": "https://www.moencoethiopia.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "How long it has operated",
+     "value": "Since 1968, as an Inchcape subsidiary",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+       "published": "2019-02-23",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "How long it has operated",
+     "value": "Over 60 years, so before 1964",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "How long it has operated",
+     "value": "Since 1959, and Toyota's distributor since 1968",
+     "sources": [
+      {
+       "title": "MOENCO website, About Us",
+       "url": "https://www.moencoethiopia.com/about-us/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Imports, sells and services vehicles",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+       "published": "2019-02-23",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Brands",
+     "value": "Toyota and BYD",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/byd-expands-ethiopia-line-up",
+       "published": "2026-05-28",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Subsidiary of Inchcape PLC, listed in London",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+       "published": "2019-02-23",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Subsidiary of Inchcape PLC, listed in London",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+       "published": "2019-02-23",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Managing Director",
+     "value": "Francis Agbonlahor",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Branches",
+     "value": "Ten, plus about 20 authorised dealers",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/12/02/driving-change/",
+       "published": "2024-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Toyota service centre",
+     "value": "Akaki Kality, Addis Ababa, on a 20,000 square metre plot",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+       "published": "2019-02-23",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff now",
+     "value": "More than 950",
+     "sources": [
+      {
+       "title": "MOENCO website, About Us",
+       "url": "https://www.moencoethiopia.com/about-us/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Turnover in 2019",
+     "value": "4 billion birr a year",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/moenco-invests-700m-br-in-service-center",
+       "published": "2019-02-23",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "May 2026",
+     "value": "Launched the BYD Shark 6 plug-in hybrid pickup",
+     "sources": [
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/byd-expands-ethiopia-line-up",
+       "published": "2026-05-28",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "not_found",
+   "items": []
+  }
+ ],
+ "logo": {
+  "file": "logos/moenco.png",
+  "image_url": "https://www.moencoethiopia.com/media/sb3lbh2c/moenco-logo-main-2.webp",
+  "source": {
+   "title": "MOENCO website",
+   "url": "https://www.moencoethiopia.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "dark",
+  "note": ""
+ }
+}

@@ -1,0 +1,914 @@
+{
+ "id": "habesha-breweries",
+ "name_en": "Habesha Breweries S.C.",
+ "name_am": "ሐበሻ ቢራ",
+ "aliases": [
+  "Habesha Beer",
+  "Habesha Brewery",
+  "ሀበሻ ቢራ"
+ ],
+ "sector": "Beverages",
+ "tax_list_no": 27,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Habesha Breweries Share Company",
+   "sources": [
+    {
+     "title": "Habeshan Jobs",
+     "url": "https://habeshanjobs.com/habesha-breweries-vacancy-2026-graduate-in-training-sales-program/",
+     "published": "2026-09-29",
+     "read_on": "2026-12-24",
+     "type": "job board"
+    },
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ሐበሻ ቢራ አክሲዮን ማኅበር (also spelled ሀበሻ ቢራ)",
+   "sources": [
+    {
+     "title": "Soccer Ethiopia (Amharic)",
+     "url": "https://www.soccerethiopia.net/football/60516/",
+     "published": "2020-09-30",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Name on the tax list",
+   "value": "HABESHA BREWERY SHARE COMPANY",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Not to be confused with",
+   "value": "Habesha Cement S.C., a separate company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Brews beer and malt drinks",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Beer and malt",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Main owner",
+   "value": "Royal Swinkels (Netherlands) holds 80.62%, through Bavaria Overseas Breweries",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Other owners",
+   "value": "Linssen Participations 10.17%; Ethiopian shareholders 9.2%",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Past ownership",
+   "value": "Before the 2025 buyout, Bavaria held 64.02% and Ethiopian shareholders 25.97%",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Number of Ethiopian shareholders",
+   "value": "About 6,000, down from more than 8,300",
+   "sources": [
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief Executive Officer",
+   "value": "Omoaregba Osaretin Ohiwerei",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Board",
+   "value": "Constantijn Swinkels, Peter-Jan Swinkels and Peter Linssen",
+   "sources": [
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Brewery",
+   "value": "Debre Birhan",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Revenue in 2025",
+   "value": "10.33 billion birr, up 33.1%",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Net profit in 2025",
+   "value": "1.47 billion birr, up from 738 million",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share",
+   "value": "11% of the beer market",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Plant use",
+   "value": "90% of installed capacity",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Capacity",
+   "value": "1.5 million hectolitres a year, up from 300,000",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Dec 2026",
+   "value": "The capital market regulator approved 249,837 new shares for sale",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "StockMarket.et",
+     "url": "https://www.stockmarket.et/ecma-registers-249837-new-habesha-breweries-shares-for-public-offer/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "April 2026",
+   "value": "Two Ethiopian founding members left the board, and it was cut from five seats to three",
+   "sources": [
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "StockMarket.et",
+     "url": "https://www.stockmarket.et/ecma-registers-249837-new-habesha-breweries-shares-for-public-offer/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "2025",
+   "value": "2,173 Ethiopian shareholders sold their shares for about 3.39 billion birr in total",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+     "published": "2026-12-02",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Graduate sales trainees",
+   "value": "12-month programme; closed 10 Oct 2026",
+   "sources": [
+    {
+     "title": "Habeshan Jobs",
+     "url": "https://habeshanjobs.com/habesha-breweries-vacancy-2026-graduate-in-training-sales-program/",
+     "published": "2026-09-29",
+     "read_on": "2026-12-24",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Regulated share issuer",
+   "value": "Its shares are registered with the Ethiopian Capital Market Authority",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "StockMarket.et",
+     "url": "https://www.stockmarket.et/ecma-registers-249837-new-habesha-breweries-shares-for-public-offer/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other platinum brewers",
+   "value": "Heineken, BGI, Dashen, Raya and Zebidar",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "not_found": [
+  "Staff number",
+  "Price of the new shares",
+  "Birr amount of tax paid",
+  "Head office address",
+  "Exports",
+  "Jobs open today",
+  "Quality certificates",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 26,
+  "fields_not_found": 8,
+  "conflicts": 0,
+  "sources": 6,
+  "common_found": 16,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Habesha Breweries Share Company",
+     "sources": [
+      {
+       "title": "Habeshan Jobs",
+       "url": "https://habeshanjobs.com/habesha-breweries-vacancy-2026-graduate-in-training-sales-program/",
+       "published": "2026-09-29",
+       "read_on": "2026-12-24",
+       "type": "job board"
+      },
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ሐበሻ ቢራ አክሲዮን ማኅበር (also spelled ሀበሻ ቢራ)",
+     "sources": [
+      {
+       "title": "Soccer Ethiopia (Amharic)",
+       "url": "https://www.soccerethiopia.net/football/60516/",
+       "published": "2020-09-30",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Brews beer and malt drinks",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      },
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Beer and malt",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main owner",
+     "value": "Royal Swinkels (Netherlands) holds 80.62%, through Bavaria Overseas Breweries",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+       "published": "2026-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Other owners",
+     "value": "Linssen Participations 10.17%; Ethiopian shareholders 9.2%",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+       "published": "2026-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main owner",
+     "value": "Royal Swinkels (Netherlands) holds 80.62%, through Bavaria Overseas Breweries",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+       "published": "2026-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief Executive Officer",
+     "value": "Omoaregba Osaretin Ohiwerei",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "found",
+   "items": [
+    {
+     "label": "Board",
+     "value": "Constantijn Swinkels, Peter-Jan Swinkels and Peter Linssen",
+     "sources": [
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+       "published": "2026-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Brewery",
+     "value": "Debre Birhan",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Capacity",
+     "value": "1.5 million hectolitres a year, up from 300,000",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Revenue in 2025",
+     "value": "10.33 billion birr, up 33.1%",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/dutch-investors-take-near-total-control-of-habesha-breweries/",
+       "published": "2026-12-02",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "11% of the beer market",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Dec 2026",
+     "value": "The capital market regulator approved 249,837 new shares for sale",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/ecma-registers-249837-new-habesha-breweries-shares-for-existing-and-new-investors/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "StockMarket.et",
+       "url": "https://www.stockmarket.et/ecma-registers-249837-new-habesha-breweries-shares-for-public-offer/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Graduate sales trainees",
+     "value": "12-month programme; closed 10 Oct 2026",
+     "sources": [
+      {
+       "title": "Habeshan Jobs",
+       "url": "https://habeshanjobs.com/habesha-breweries-vacancy-2026-graduate-in-training-sales-program/",
+       "published": "2026-09-29",
+       "read_on": "2026-12-24",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "not_found",
+   "items": []
+  }
+ ],
+ "logo": {
+  "file": "logos/habesha-breweries.png",
+  "image_url": "https://images.squarespace-cdn.com/content/v1/59f0a6e9f09ca487886b21e2/1521809681164-3WG5QQGC2VHRA5IROSCQ/Artboard+1+copy871C+Landscap.png",
+  "source": {
+   "title": "Habesha Breweries website",
+   "url": "https://www.habeshabreweries.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

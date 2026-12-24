@@ -1,0 +1,827 @@
+{
+ "id": "midroc-gold-mine",
+ "name_en": "MIDROC Gold Mine PLC",
+ "name_am": "ሚድሮክ ወርቅ ማዕድን",
+ "aliases": [
+  "MIDROC Gold",
+  "Lega Dembi",
+  "Legadembi",
+  "ሚድሮክ ወርቅ"
+ ],
+ "sector": "Mining",
+ "tax_list_no": 16,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "MIDROC Gold Mine PLC",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "International Cyanide Management Code directory",
+     "url": "https://cyanidecode.org/sig-directory-post/legadembi-gold-mine/",
+     "published": "2026-01-06",
+     "read_on": "2026-12-24",
+     "type": "certifier"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ሚድሮክ ወርቅ ማዕድን",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website (Amharic)",
+     "url": "https://www.midrocinvestmentgroup.com/%E1%88%9A%E1%8B%B5%E1%88%AE%E1%8A%AD-%E1%8B%88%E1%88%AD%E1%89%85-%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95-%E1%8B%93%E1%88%88%E1%88%9D-%E1%8A%A0%E1%89%80%E1%8D%8D-%E1%8B%A8%E1%88%B2%E1%8B%AB%E1%8A%93/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company founded",
+   "value": "July 2003",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website, Midroc Gold",
+     "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Private limited company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Not to be confused with",
+   "value": "MIDROC Ethiopia PLC and Derba MIDROC Cement PLC, which are listed as separate taxpayers",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Mines gold and silver at Legadembi and Sakaro",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website, Midroc Gold",
+     "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Dore, a mix of gold and silver",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website, Midroc Gold",
+     "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Founders",
+   "value": "Mohammed Hussein Al-Amoudi, Sofia Salah Al-Amoudi and the Ethiopian government",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website, Midroc Gold",
+     "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Parent group",
+   "value": "MIDROC Investment Group",
+   "sources": [
+    {
+     "title": "Cyanide Code audit report",
+     "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+     "published": "2026-01-02",
+     "read_on": "2026-12-24",
+     "type": "certifier"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Main mine",
+   "value": "Shakiso district, Guji Zone, Oromia, about 500 km south of Addis Ababa",
+   "sources": [
+    {
+     "title": "Cyanide Code audit report",
+     "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+     "published": "2026-01-02",
+     "read_on": "2026-12-24",
+     "type": "certifier"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Other projects",
+   "value": "Metekel (Benishangul-Gumuz) and Golol (Ilu Aba Bora)",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website, Midroc Gold",
+     "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Gold supplied in 2025/26",
+   "value": "Nearly three tonnes, the most of any commercial supplier",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/52525/",
+     "published": "2026-08-29",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Permanent staff in 2024",
+   "value": "1,438",
+   "sources": [
+    {
+     "title": "MIDROC Investment Group website, Midroc Gold",
+     "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Jan 2026",
+   "value": "Legadembi certified under the International Cyanide Management Code",
+   "sources": [
+    {
+     "title": "International Cyanide Management Code directory",
+     "url": "https://cyanidecode.org/sig-directory-post/legadembi-gold-mine/",
+     "published": "2026-01-06",
+     "read_on": "2026-12-24",
+     "type": "certifier"
+    },
+    {
+     "title": "Cyanide Code audit report",
+     "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+     "published": "2026-01-02",
+     "read_on": "2026-12-24",
+     "type": "certifier"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Graduate trainees, Metekel or Golol",
+   "value": "14 positions; closed 4 Nov 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/midroc-gold-mine-plc-trainee-program-2026-14-graduate-positions-8da94180",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Cyanide safety audit",
+   "value": "Full compliance, audited 18 to 26 August 2025",
+   "sources": [
+    {
+     "title": "Cyanide Code audit report",
+     "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+     "published": "2026-01-02",
+     "read_on": "2026-12-24",
+     "type": "certifier"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Licence suspended, 2018",
+   "value": "The government suspended the licence after protests about harm to people and the environment",
+   "sources": [
+    {
+     "title": "Rift Valley Institute (Amharic summary)",
+     "url": "https://riftvalley.net/publication/%E1%8B%A8%E1%8B%88%E1%88%AD%E1%89%85-%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95-%E1%89%81%E1%8D%8B%E1%88%AE%E1%8A%93-%E1%8B%A8%E1%89%A0%E1%88%A8%E1%89%B3%E1%8B%8D-%E1%89%85%E1%88%AC%E1%89%B3-%E1%89%A0/",
+     "published": "2023",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Reopened, 2021",
+   "value": "Allowed to reopen in March 2013 E.C.; the report says the main complaints had not been addressed",
+   "sources": [
+    {
+     "title": "Rift Valley Institute (Amharic summary)",
+     "url": "https://riftvalley.net/publication/%E1%8B%A8%E1%8B%88%E1%88%AD%E1%89%85-%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95-%E1%89%81%E1%8D%8B%E1%88%AE%E1%8A%93-%E1%8B%A8%E1%89%A0%E1%88%A8%E1%89%B3%E1%8B%8D-%E1%89%85%E1%88%AC%E1%89%B3-%E1%89%A0/",
+     "published": "2023",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Main owner's share",
+   "versions": [
+    {
+     "value": "95%",
+     "source": {
+      "title": "International Cyanide Management Code directory",
+      "url": "https://cyanidecode.org/sig-directory-post/legadembi-gold-mine/",
+      "published": "2026-01-06",
+      "read_on": "2026-12-24",
+      "type": "certifier"
+     }
+    },
+    {
+     "value": "The government-linked share is 2%, which would leave 98%",
+     "source": {
+      "title": "MIDROC Investment Group website, Midroc Gold",
+      "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "company website"
+     }
+    }
+   ],
+   "note": "The 98% is our subtraction, not a published figure."
+  },
+  {
+   "field": "When the Legadembi licence ends",
+   "versions": [
+    {
+     "value": "Renewed for 10 years in 2018, so about 2028",
+     "source": {
+      "title": "MIDROC Investment Group website, Midroc Gold",
+      "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "company website"
+     }
+    },
+    {
+     "value": "Expires in 2026",
+     "source": {
+      "title": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/52525/",
+      "published": "2026-08-29",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "Important for a lender: check with the Ministry of Mines."
+  }
+ ],
+ "not_found": [
+  "Company chief executive",
+  "Board members",
+  "Revenue or profit",
+  "Birr amount of tax paid",
+  "Own website (it uses the group's)",
+  "Buyers",
+  "Jobs open today",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 19,
+  "fields_not_found": 8,
+  "conflicts": 2,
+  "sources": 8,
+  "common_found": 15,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "MIDROC Gold Mine PLC",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      },
+      {
+       "title": "International Cyanide Management Code directory",
+       "url": "https://cyanidecode.org/sig-directory-post/legadembi-gold-mine/",
+       "published": "2026-01-06",
+       "read_on": "2026-12-24",
+       "type": "certifier"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ሚድሮክ ወርቅ ማዕድን",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website (Amharic)",
+       "url": "https://www.midrocinvestmentgroup.com/%E1%88%9A%E1%8B%B5%E1%88%AE%E1%8A%AD-%E1%8B%88%E1%88%AD%E1%89%85-%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95-%E1%8B%93%E1%88%88%E1%88%9D-%E1%8A%A0%E1%89%80%E1%8D%8D-%E1%8B%A8%E1%88%B2%E1%8B%AB%E1%8A%93/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Private limited company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company founded",
+     "value": "July 2003",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Mines gold and silver at Legadembi and Sakaro",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Dore, a mix of gold and silver",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Founders",
+     "value": "Mohammed Hussein Al-Amoudi, Sofia Salah Al-Amoudi and the Ethiopian government",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Main owner's share",
+     "value": "95%",
+     "sources": [
+      {
+       "title": "International Cyanide Management Code directory",
+       "url": "https://cyanidecode.org/sig-directory-post/legadembi-gold-mine/",
+       "published": "2026-01-06",
+       "read_on": "2026-12-24",
+       "type": "certifier"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Main owner's share",
+     "value": "The government-linked share is 2%, which would leave 98%",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Parent group",
+     "value": "MIDROC Investment Group",
+     "sources": [
+      {
+       "title": "Cyanide Code audit report",
+       "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+       "published": "2026-01-02",
+       "read_on": "2026-12-24",
+       "type": "certifier"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main mine",
+     "value": "Shakiso district, Guji Zone, Oromia, about 500 km south of Addis Ababa",
+     "sources": [
+      {
+       "title": "Cyanide Code audit report",
+       "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+       "published": "2026-01-02",
+       "read_on": "2026-12-24",
+       "type": "certifier"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Other projects",
+     "value": "Metekel (Benishangul-Gumuz) and Golol (Ilu Aba Bora)",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Permanent staff in 2024",
+     "value": "1,438",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Gold supplied in 2025/26",
+     "value": "Nearly three tonnes, the most of any commercial supplier",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/52525/",
+       "published": "2026-08-29",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Jan 2026",
+     "value": "Legadembi certified under the International Cyanide Management Code",
+     "sources": [
+      {
+       "title": "International Cyanide Management Code directory",
+       "url": "https://cyanidecode.org/sig-directory-post/legadembi-gold-mine/",
+       "published": "2026-01-06",
+       "read_on": "2026-12-24",
+       "type": "certifier"
+      },
+      {
+       "title": "Cyanide Code audit report",
+       "url": "https://cyanidecode.org/wp-content/uploads/2024/02/MIDROCLegadembiSAR2026.pdf",
+       "published": "2026-01-02",
+       "read_on": "2026-12-24",
+       "type": "certifier"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Graduate trainees, Metekel or Golol",
+     "value": "14 positions; closed 4 Nov 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/midroc-gold-mine-plc-trainee-program-2026-14-graduate-positions-8da94180",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "When the Legadembi licence ends",
+     "value": "Renewed for 10 years in 2018, so about 2028",
+     "sources": [
+      {
+       "title": "MIDROC Investment Group website, Midroc Gold",
+       "url": "https://www.midrocinvestmentgroup.com/midroc-gold/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "When the Legadembi licence ends",
+     "value": "Expires in 2026",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/52525/",
+       "published": "2026-08-29",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Licence suspended, 2018",
+     "value": "The government suspended the licence after protests about harm to people and the environment",
+     "sources": [
+      {
+       "title": "Rift Valley Institute (Amharic summary)",
+       "url": "https://riftvalley.net/publication/%E1%8B%A8%E1%8B%88%E1%88%AD%E1%89%85-%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95-%E1%89%81%E1%8D%8B%E1%88%AE%E1%8A%93-%E1%8B%A8%E1%89%A0%E1%88%A8%E1%89%B3%E1%8B%8D-%E1%89%85%E1%88%AC%E1%89%B3-%E1%89%A0/",
+       "published": "2023",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Reopened, 2021",
+     "value": "Allowed to reopen in March 2013 E.C.; the report says the main complaints had not been addressed",
+     "sources": [
+      {
+       "title": "Rift Valley Institute (Amharic summary)",
+       "url": "https://riftvalley.net/publication/%E1%8B%A8%E1%8B%88%E1%88%AD%E1%89%85-%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95-%E1%89%81%E1%8D%8B%E1%88%AE%E1%8A%93-%E1%8B%A8%E1%89%A0%E1%88%A8%E1%89%B3%E1%8B%8D-%E1%89%85%E1%88%AC%E1%89%B3-%E1%89%A0/",
+       "published": "2023",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/midroc-gold-mine.png",
+  "image_url": "https://www.midrocinvestmentgroup.com/wp-content/uploads/2026/04/MIG-New-Logo-1.jpg",
+  "source": {
+   "title": "MIDROC Investment Group website",
+   "url": "https://www.midrocinvestmentgroup.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": "Logo of the parent group. A separate logo for the gold company was not found"
+ }
+}

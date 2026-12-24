@@ -1,0 +1,717 @@
+{
+ "id": "tracon-trading",
+ "name_en": "Tracon Trading PLC",
+ "name_am": "ትራኮን ትሬዲንግ",
+ "aliases": [
+  "Tracon",
+  "Tracon Coffee"
+ ],
+ "sector": "Coffee and trading",
+ "tax_list_no": 35,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Tracon Trading PLC",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "Tracon Trading website",
+     "url": "https://www.tracontrading.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ትራኮን ትሬዲንግ ኃ/የተ/የግ/ማህበር",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Private limited company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "More than 30 years ago; the exact year was not found",
+   "sources": [
+    {
+     "title": "Qahwa World interview",
+     "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+     "published": "2025-03-04",
+     "read_on": "2026-12-24",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Coffee export, farms, real estate, aluminium, nails, imports and medicines",
+   "sources": [
+    {
+     "title": "Tracon Trading website",
+     "url": "https://www.tracontrading.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Coffee brands",
+   "value": "Gera and Karmachi",
+   "sources": [
+    {
+     "title": "Tracon Trading website",
+     "url": "https://www.tracontrading.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Founders",
+   "value": "Omer Ali Shifaw and Leila Mohammed Hussen",
+   "sources": [
+    {
+     "title": "Qahwa World interview",
+     "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+     "published": "2025-03-04",
+     "read_on": "2026-12-24",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Ownership style",
+   "value": "Describes itself as a family-based business",
+   "sources": [
+    {
+     "title": "Intra-African Trade Fair 2025 exhibitor page",
+     "url": "https://2025.iatf.africa/newfront/exhibitor/tracon-trading-plc",
+     "published": "2025",
+     "read_on": "2026-12-24",
+     "type": "trade fair"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Founder and patron",
+   "value": "Omer Ali Shifaw",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "CEO of Tracon Coffee",
+   "value": "Seid Omer",
+   "sources": [
+    {
+     "title": "CGTN Africa",
+     "url": "https://newsaf.cgtn.com/news/2026-05-01/Ethiopian-coffee-exporters-optimistic-about-China-zero-tariffs-1MM2Fnopy1y/p.html",
+     "published": "2026-05-01",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Around Jemo 3, Addis Ababa",
+   "sources": [
+    {
+     "title": "Tracon Trading website",
+     "url": "https://www.tracontrading.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Coffee washing stations",
+   "value": "Over 30, in Sidamo, Yirgacheffe and Guji",
+   "sources": [
+    {
+     "title": "Qahwa World interview",
+     "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+     "published": "2025-03-04",
+     "read_on": "2026-12-24",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Coffee sold to China in 2025",
+   "value": "More than 10,000 tonnes",
+   "sources": [
+    {
+     "title": "CGTN Africa",
+     "url": "https://newsaf.cgtn.com/news/2026-05-01/Ethiopian-coffee-exporters-optimistic-about-China-zero-tariffs-1MM2Fnopy1y/p.html",
+     "published": "2026-05-01",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff",
+   "value": "More than 2,000 (company's own figure)",
+   "sources": [
+    {
+     "title": "Tracon Trading website",
+     "url": "https://www.tracontrading.com/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "March 2025",
+   "value": "Showed its coffees at World of Coffee Dubai 2025",
+   "sources": [
+    {
+     "title": "Qahwa World interview",
+     "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+     "published": "2025-03-04",
+     "read_on": "2026-12-24",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Food project coordination assistant, Addis Ababa",
+   "value": "Closed 12 Oct 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/tracon-trading-job-vacancy-2026-food-project-coordination-assistant-275db374",
+     "published": "2026-10",
+     "read_on": "2026-12-24",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Certificates it lists",
+   "value": "Rainforest Alliance, organic and JAS",
+   "sources": [
+    {
+     "title": "Intra-African Trade Fair 2025 exhibitor page",
+     "url": "https://2025.iatf.africa/newfront/exhibitor/tracon-trading-plc",
+     "published": "2025",
+     "read_on": "2026-12-24",
+     "type": "trade fair"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Chief executive",
+   "versions": [
+    {
+     "value": "Omer Ali Shifaw, named as CEO in a 2019 photo caption",
+     "source": {
+      "title": "Tracon Trading website",
+      "url": "https://www.tracontrading.com/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "company website"
+     }
+    },
+    {
+     "value": "Seid Omer, CEO of Tracon Coffee",
+     "source": {
+      "title": "CGTN Africa",
+      "url": "https://newsaf.cgtn.com/news/2026-05-01/Ethiopian-coffee-exporters-optimistic-about-China-zero-tariffs-1MM2Fnopy1y/p.html",
+      "published": "2026-05-01",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "These may be different roles: the whole company and its coffee arm."
+  }
+ ],
+ "not_found": [
+  "Exact founding year",
+  "Exact ownership shares",
+  "Total coffee exports",
+  "Market share",
+  "Revenue or profit",
+  "Birr amount of tax paid",
+  "Board members",
+  "Main customers",
+  "Jobs open today",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 18,
+  "fields_not_found": 10,
+  "conflicts": 1,
+  "sources": 6,
+  "common_found": 15,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Tracon Trading PLC",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      },
+      {
+       "title": "Tracon Trading website",
+       "url": "https://www.tracontrading.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ትራኮን ትሬዲንግ ኃ/የተ/የግ/ማህበር",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Private limited company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "More than 30 years ago; the exact year was not found",
+     "sources": [
+      {
+       "title": "Qahwa World interview",
+       "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+       "published": "2025-03-04",
+       "read_on": "2026-12-24",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Coffee export, farms, real estate, aluminium, nails, imports and medicines",
+     "sources": [
+      {
+       "title": "Tracon Trading website",
+       "url": "https://www.tracontrading.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Coffee brands",
+     "value": "Gera and Karmachi",
+     "sources": [
+      {
+       "title": "Tracon Trading website",
+       "url": "https://www.tracontrading.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founders",
+     "value": "Omer Ali Shifaw and Leila Mohammed Hussen",
+     "sources": [
+      {
+       "title": "Qahwa World interview",
+       "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+       "published": "2025-03-04",
+       "read_on": "2026-12-24",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Ownership style",
+     "value": "Describes itself as a family-based business",
+     "sources": [
+      {
+       "title": "Intra-African Trade Fair 2025 exhibitor page",
+       "url": "https://2025.iatf.africa/newfront/exhibitor/tracon-trading-plc",
+       "published": "2025",
+       "read_on": "2026-12-24",
+       "type": "trade fair"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founder and patron",
+     "value": "Omer Ali Shifaw",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "CEO of Tracon Coffee",
+     "value": "Seid Omer",
+     "sources": [
+      {
+       "title": "CGTN Africa",
+       "url": "https://newsaf.cgtn.com/news/2026-05-01/Ethiopian-coffee-exporters-optimistic-about-China-zero-tariffs-1MM2Fnopy1y/p.html",
+       "published": "2026-05-01",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Around Jemo 3, Addis Ababa",
+     "sources": [
+      {
+       "title": "Tracon Trading website",
+       "url": "https://www.tracontrading.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Coffee washing stations",
+     "value": "Over 30, in Sidamo, Yirgacheffe and Guji",
+     "sources": [
+      {
+       "title": "Qahwa World interview",
+       "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+       "published": "2025-03-04",
+       "read_on": "2026-12-24",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "More than 2,000 (company's own figure)",
+     "sources": [
+      {
+       "title": "Tracon Trading website",
+       "url": "https://www.tracontrading.com/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Coffee sold to China in 2025",
+     "value": "More than 10,000 tonnes",
+     "sources": [
+      {
+       "title": "CGTN Africa",
+       "url": "https://newsaf.cgtn.com/news/2026-05-01/Ethiopian-coffee-exporters-optimistic-about-China-zero-tariffs-1MM2Fnopy1y/p.html",
+       "published": "2026-05-01",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "March 2025",
+     "value": "Showed its coffees at World of Coffee Dubai 2025",
+     "sources": [
+      {
+       "title": "Qahwa World interview",
+       "url": "https://qahwaworld.com/interview/tracon-coffee-preserving-ethiopias-legacy-in-the-global-coffee-market",
+       "published": "2025-03-04",
+       "read_on": "2026-12-24",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Food project coordination assistant, Addis Ababa",
+     "value": "Closed 12 Oct 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/tracon-trading-job-vacancy-2026-food-project-coordination-assistant-275db374",
+       "published": "2026-10",
+       "read_on": "2026-12-24",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "not_found",
+   "items": []
+  }
+ ],
+ "logo": {
+  "file": "logos/tracon-trading.png",
+  "image_url": "https://www.tracontrading.com/img/favicon.png",
+  "source": {
+   "title": "Tracon Trading website",
+   "url": "https://www.tracontrading.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

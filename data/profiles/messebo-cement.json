@@ -1,0 +1,783 @@
+{
+ "id": "messebo-cement",
+ "name_en": "Messebo Cement Factory PLC",
+ "name_am": "መሰቦ ሲሚንቶ ፋብሪካ",
+ "aliases": [
+  "Mesebo Cement",
+  "Messebo Building Materials",
+  "መሶቦ ሲሚንቶ"
+ ],
+ "sector": "Cement",
+ "tax_list_no": 30,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Messebo Cement Factory PLC",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "መሰቦ ሲሚንቶ ፋብሪካ",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/143157/",
+     "published": "2025-07-09",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Private limited company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Plant built",
+   "value": "February 1997 to the end of 1999",
+   "sources": [
+    {
+     "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+     "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+     "published": "2009",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "messebocement.com",
+   "sources": [
+    {
+     "title": "Messebo Cement website, Company Overview",
+     "url": "https://www.messebocement.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Four kinds of cement: OPC, PPC, PLC and low heat (LHHS)",
+   "sources": [
+    {
+     "title": "Messebo Cement website, Company Overview",
+     "url": "https://www.messebocement.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    },
+    {
+     "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+     "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+     "published": "2009",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Makes cement",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/143157/",
+     "published": "2025-07-09",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner in 2018",
+   "value": "Subsidiary of the Endowment Fund for the Rehabilitation of Tigray (EFFORT)",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/2413/",
+     "published": "2018-01-06",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+     "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+     "published": "2009",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Joint venture, 2018",
+   "value": "Messebo held 60% of MKF Building Materials, a planned US$70 million roof tile project",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/2413/",
+     "published": "2018-01-06",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "General manager in 2018",
+   "value": "Kibreab Tewelde. The current manager was not found.",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/2413/",
+     "published": "2018-01-06",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Plant",
+   "value": "7 km from Mekelle, Tigray",
+   "sources": [
+    {
+     "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+     "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+     "published": "2009",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Mekelle, Tigray, with an office in Addis Ababa",
+   "sources": [
+    {
+     "title": "Messebo Cement website, Contact Us",
+     "url": "https://www.messebocement.com/contact-us/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Capacity",
+   "value": "2.1 million tonnes of cement a year",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/143157/",
+     "published": "2025-07-09",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Messebo Cement website, Company Overview",
+     "url": "https://www.messebocement.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff in 2008/09",
+   "value": "500",
+   "sources": [
+    {
+     "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+     "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+     "published": "2009",
+     "read_on": "2026-12-24",
+     "type": "research institute"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Paid-up capital",
+   "value": "240 million birr",
+   "sources": [
+    {
+     "title": "Messebo Cement website, Company Overview",
+     "url": "https://www.messebocement.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "July 2025",
+   "value": "Reported to have stopped production for more than three weeks",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/143157/",
+     "published": "2025-07-09",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Production stoppage, July 2025",
+   "value": "Reporter's sources linked it to a dispute over new board members and a halt in raw material supply",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/143157/",
+     "published": "2025-07-09",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other large producers",
+   "value": "Named with Dangote and Derba MIDROC as the three largest plants",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/a-sack-of-cement-with-the-chain-no-one-can-see",
+     "published": "2026-07-19",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Capacity over time",
+   "versions": [
+    {
+     "value": "2.1 million tonnes a year",
+     "source": {
+      "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+      "url": "https://ethiopianreporter.com/143157/",
+      "published": "2025-07-09",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "900,000 tonnes a year",
+     "source": {
+      "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+      "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+      "published": "2009",
+      "read_on": "2026-12-24",
+      "type": "research institute"
+     }
+    }
+   ],
+   "note": "The lower figure is from 2008/09, so the plant may have grown since."
+  },
+  {
+   "field": "Distance of the plant from Mekelle",
+   "versions": [
+    {
+     "value": "15 km north-west",
+     "source": {
+      "title": "Messebo Cement website, Company Overview",
+      "url": "https://www.messebocement.com/company-overview/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "company"
+     }
+    },
+    {
+     "value": "7 km",
+     "source": {
+      "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+      "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+      "published": "2009",
+      "read_on": "2026-12-24",
+      "type": "research institute"
+     }
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "not_found": [
+  "Whether production is normal today",
+  "Current general manager",
+  "Current board members",
+  "Current owner after the board dispute",
+  "Current staff number",
+  "Market share",
+  "Revenue or profit",
+  "Birr amount of tax paid",
+  "Main customers",
+  "Exports",
+  "Any hiring",
+  "Quality certificates",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 19,
+  "fields_not_found": 13,
+  "conflicts": 2,
+  "sources": 7,
+  "common_found": 16,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Messebo Cement Factory PLC",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "መሰቦ ሲሚንቶ ፋብሪካ",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/143157/",
+       "published": "2025-07-09",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Private limited company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Plant built",
+     "value": "February 1997 to the end of 1999",
+     "sources": [
+      {
+       "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+       "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+       "published": "2009",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Makes cement",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/143157/",
+       "published": "2025-07-09",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Four kinds of cement: OPC, PPC, PLC and low heat (LHHS)",
+     "sources": [
+      {
+       "title": "Messebo Cement website, Company Overview",
+       "url": "https://www.messebocement.com/company-overview/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      },
+      {
+       "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+       "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+       "published": "2009",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner in 2018",
+     "value": "Subsidiary of the Endowment Fund for the Rehabilitation of Tigray (EFFORT)",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/2413/",
+       "published": "2018-01-06",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+       "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+       "published": "2009",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner in 2018",
+     "value": "Subsidiary of the Endowment Fund for the Rehabilitation of Tigray (EFFORT)",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/2413/",
+       "published": "2018-01-06",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+       "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+       "published": "2009",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "General manager in 2018",
+     "value": "Kibreab Tewelde. The current manager was not found.",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/2413/",
+       "published": "2018-01-06",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Mekelle, Tigray, with an office in Addis Ababa",
+     "sources": [
+      {
+       "title": "Messebo Cement website, Contact Us",
+       "url": "https://www.messebocement.com/contact-us/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Plant",
+     "value": "7 km from Mekelle, Tigray",
+     "sources": [
+      {
+       "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+       "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+       "published": "2009",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff in 2008/09",
+     "value": "500",
+     "sources": [
+      {
+       "title": "Institute of Developing Economies, Japan (data from 2008/09)",
+       "url": "https://www.ide.go.jp/English/Data/Africa_file/Company/ethiopia06.html",
+       "published": "2009",
+       "read_on": "2026-12-24",
+       "type": "research institute"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Capacity",
+     "value": "2.1 million tonnes of cement a year",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/143157/",
+       "published": "2025-07-09",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Messebo Cement website, Company Overview",
+       "url": "https://www.messebocement.com/company-overview/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "July 2025",
+     "value": "Reported to have stopped production for more than three weeks",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/143157/",
+       "published": "2025-07-09",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Production stoppage, July 2025",
+     "value": "Reporter's sources linked it to a dispute over new board members and a halt in raw material supply",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/143157/",
+       "published": "2025-07-09",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/messebo-cement.png",
+  "image_url": "https://www.messebocement.com/wp-content/uploads/2018/08/LOGO-2.bmp",
+  "source": {
+   "title": "Messebo Cement website",
+   "url": "https://www.messebocement.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

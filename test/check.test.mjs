@@ -1,0 +1,99 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { runCheck, combine } from '../lib/live/check.mjs';
+import { onTheList, award } from '../lib/live/listed.mjs';
+import { removeContacts, trustedDate, mentions } from '../lib/live/text.mjs';
+
+// Invented pages about an invented company, used only to test the checks.
+const PAGE = { url: 'https://news.example/zanta', title: 'Zanta Cement grows', score: 1, date: '2026-05-02',
+  text: 'Zanta Cement was founded in 2004.\nZanta Cement employs 1,200 people at its plant.\nCall 0911 234 567 or write to hr@zanta.example. Zanta Cement is owned by Abol Group.' };
+const JOB = { url: 'https://jobs.example/list', title: 'Jobs today', score: 0.5, text: 'Zanta Cement is one of many firms here.\nAbeba Foods is hiring an accountant until 5 March 2027.' };
+const good = [
+  { key: 'founded', label: 'Founded', value: '2004', quote: 'Zanta Cement was founded in 2004.', page: 'p1' },
+  { key: 'staff', label: 'Staff', value: '1,200 people', quote: 'employs 1,200 people at its plant', page: 'p1' },
+];
+const allTrue = (prompt) => ({ verdicts: JSON.parse(prompt.slice(prompt.lastIndexOf('\n\n'))).map((f) => ({ id: f.id, proves_it: true, same_company: true })) });
+const ai = (facts, judge = allTrue) => async (prompt) => {
+  if (prompt.startsWith('Someone')) return { english: 'Zanta Cement', amharic: '', other_spellings: [] };
+  if (prompt.startsWith('You check')) return judge(prompt);
+  return { facts: facts.filter((f) => prompt.includes(`<page id="${f.page}"`)) };
+};
+const go = (over) => runCheck({ name: 'Zanta Cement', search: async () => [PAGE, JOB], ask: ai(good), ...over });
+const get = (p, key) => p.common.find((c) => c.key === key);
+
+test('a proven fact is kept with its source and date', async () => {
+  const p = await go();
+  assert.equal(get(p, 'founded').items[0].value, '2004');
+  assert.equal(get(p, 'founded').items[0].sources[0].published, '2026-05-02');
+  assert.equal(get(p, 'staff').status, 'found');
+  assert.equal(get(p, 'board').status, 'not_found');
+});
+test('a made-up quote, a changed number and an unknown page are thrown out', async () => {
+  const p = await go({ ask: ai([
+    { key: 'owner', label: 'Owner', value: 'Selam Holdings', quote: 'Zanta Cement belongs to Selam Holdings.', page: 'p1' },
+    { key: 'staff', label: 'Staff', value: '12,000 people', quote: 'employs 1,200 people at its plant', page: 'p1' },
+    { key: 'board', label: 'Board', value: 'Someone', quote: 'Zanta Cement was founded in 2004.', page: 'p9' }]) });
+  assert.equal(p.facts, 0);
+  assert.deepEqual(p.dropped.map((d) => d.reason), ['its proof is not on the page', 'a number in it is not in the proof']);
+});
+test("another employer's job advert is thrown out", async () => {
+  const p = await go({ ask: ai([{ key: 'latest_hiring', label: 'Accountant', value: 'Accountant, until 5 March 2027', quote: 'is hiring an accountant until 5 March 2027', page: 'p2' }]) });
+  assert.match(p.dropped[0].reason, /does not name this company/);
+});
+test('the second check can throw a fact out', async () => {
+  const p = await go({ ask: ai(good, () => ({ verdicts: [{ id: 0, proves_it: true, same_company: false }, { id: 1, proves_it: false, same_company: true }] })) });
+  assert.equal(p.facts, 0);
+  assert.equal(p.dropped.length, 2);
+});
+test('when search is down, the ministry list still shows and nothing is called "not found"', async () => {
+  const p = await go({ name: 'Raya Brewery', listed: { name: 'RAYA BREWERY', level: 'Platinum' }, award, search: async () => { throw new Error('down'); } });
+  assert.equal(get(p, 'tax_award').items[0].value, 'Platinum, 2017 E.C.');
+  assert.equal(get(p, 'owner').status, 'could_not_check');
+  assert.match(p.problems[0], /search is not working/i);
+});
+test('when the AI is down or returns nonsense, pages are listed and fields say "could not check"', async () => {
+  for (const ask of [async () => { throw new Error('down'); }, async () => 'banana', async () => ({ facts: [null, 7, { key: 'x' }] })]) {
+    const p = await go({ ask });
+    assert.equal(p.pages.length, 2);
+    assert.equal(p.facts, 0);
+  }
+  const p = await go({ ask: async () => { throw new Error('down'); } });
+  assert.equal(get(p, 'owner').status, 'could_not_check');
+});
+test('a slow AI cannot hold the check past its limit', async () => {
+  const slow = (prompt, schema, signal) => new Promise((_, no) => signal.addEventListener('abort', () => no(signal.reason)));
+  const keep = setInterval(() => {}, 50);
+  const t = Date.now();
+  await go({ ask: slow, limit: { names: 0.1, search: 0.2, read: 0.3, check: 0.4 } });
+  clearInterval(keep);
+  assert.ok(Date.now() - t < 1500);
+});
+test('pages that never name the company are not used', async () => {
+  const p = await go({ search: async () => [{ url: 'https://a.example', title: 'Other', text: 'Nothing relevant here.', score: 1 }] });
+  assert.equal(p.pages.length, 0);
+});
+test('different founding years are both shown', () => {
+  const s = (u) => [{ url: u }];
+  const items = combine([{ key: 'founded', label: 'Founded', value: '1957', sources: s('a') }, { key: 'founded', label: 'Started', value: '1972', sources: s('b') }, { key: 'founded', label: 'Founded', value: '1957', sources: s('c') }]);
+  assert.equal(items.length, 2);
+  assert.ok(items.every((i) => i.conflict));
+  assert.equal(items[0].sources.length, 2);
+});
+test('phone numbers and emails are removed, other numbers stay', () => {
+  const out = removeContacts('Call 0911 234 567, +251 11 551 2345 or a@b.et. Revenue 10,330,000,000 birr in 2025.');
+  assert.doesNotMatch(out, /0911|551|a@b/);
+  assert.match(out, /10,330,000,000 birr in 2025/);
+});
+test("a page dated today counts as undated", () => {
+  const now = new Date('2026-12-24T12:00:00Z');
+  assert.equal(trustedDate('2026-12-24', now), null);
+  assert.equal(trustedDate('2026-08-29', now), '2026-08-29');
+  assert.equal(trustedDate('nonsense', now), null);
+});
+test('similar company names are kept apart', () => {
+  const r = onTheList('MIDROC Construction Ethiopia');
+  assert.equal(r.listed.name, 'MIDROC CONSTRUCTION ETHIOPIA PLC');
+  assert.ok(r.others.some((n) => /MIDROC Gold/i.test(n)));
+  assert.equal(onTheList('Dashen Bank').others.some((n) => /Dashen Brewery/.test(n)), true);
+  assert.equal(mentions('Dashen Bank opened a branch', ['Dashen Brewery']), false);
+});

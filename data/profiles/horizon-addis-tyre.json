@@ -1,0 +1,864 @@
+{
+ "id": "horizon-addis-tyre",
+ "name_en": "Horizon Addis Tyre Manufacturing PLC",
+ "name_am": "ሆራይዘን አዲስ ጎማ ማኑፋክቸሪንግ",
+ "aliases": [
+  "Addis Tyre",
+  "Horizon-Addis",
+  "Matador Addis Tyre",
+  "አዲስ ጎማ"
+ ],
+ "sector": "Tyres",
+ "tax_list_no": 72,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Horizon Addis Tyre Manufacturing PLC",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ሆራይዘን አዲስ ጎማ ማኑፋክቸሪንግ ኃላፊነቱ የተወሰነ የግል ማኅበር",
+   "sources": [
+    {
+     "title": "Fana (Amharic)",
+     "url": "https://www.fanamc.com/archives/285178",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Private limited company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "Fana (Amharic)",
+     "url": "https://www.fanamc.com/archives/285178",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Not to be confused with",
+   "value": "Horizon Plantations PLC, its owner, which is listed as a separate taxpayer",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    },
+    {
+     "title": "Horizon Addis Tyre website, history",
+     "url": "https://www.horizon-atc.com/en/history/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "More than 54 types of tyre, including farm, industrial and military",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Horizon Addis Tyre website, history",
+     "url": "https://www.horizon-atc.com/en/history/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Makes tyres",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner",
+   "value": "Horizon Plantation, part of MIDROC, owns 100%",
+   "sources": [
+    {
+     "title": "Horizon Addis Tyre website, history",
+     "url": "https://www.horizon-atc.com/en/history/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Past partner",
+   "value": "Matador of Slovakia",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Manager in March 2025",
+   "value": "Solomon Assefa",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Marketing head",
+   "value": "Elias Gebremichael",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "City",
+   "value": "Addis Ababa",
+   "sources": [
+    {
+     "title": "PalmJobs",
+     "url": "https://palmjobs.et/jobs/37d1ec1b-4d11-4708-ad19-cfe2f295d114",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff",
+   "value": "Over 800, working three shifts",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff in March 2025",
+   "value": "More than 750",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Can supply",
+   "value": "35% to 40% of the domestic market (company's own figure)",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Capacity in 2014",
+   "value": "500,000 to 600,000 tyres a year",
+   "sources": [
+    {
+     "title": "MarcoPolis interview",
+     "url": "https://marcopolis.net/horizon-addis-tyre-company-aspires-to-become-one-of-the-leading-tyre-producers-in-africa.htm",
+     "published": "2014-01-16",
+     "read_on": "2026-12-24",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "March 2026",
+   "value": "Warned that smuggled and mislabelled tyres are taking its market",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+     "published": "2026-03-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "March 2025",
+   "value": "President Taye Atske Selassie visited the factory",
+   "sources": [
+    {
+     "title": "Fana (Amharic)",
+     "url": "https://www.fanamc.com/archives/285178",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    },
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Driver, marketing head and design team leader",
+   "value": "Closed 6 Oct 2026",
+   "sources": [
+    {
+     "title": "PalmJobs",
+     "url": "https://palmjobs.et/jobs/37d1ec1b-4d11-4708-ad19-cfe2f295d114",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Quality award",
+   "value": "First-level excellence quality award, 2024",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Local rivals",
+   "value": "The Ethiopian News Agency calls it the only tyre maker in East Africa",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency",
+     "url": "https://www.ena.et/web/eng/w/eng_6122716",
+     "published": "2025-03-07",
+     "read_on": "2026-12-24",
+     "type": "state media"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "When it started",
+   "versions": [
+    {
+     "value": "1957",
+     "source": {
+      "title": "Ethiopian News Agency",
+      "url": "https://www.ena.et/web/eng/w/eng_6122716",
+      "published": "2025-03-07",
+      "read_on": "2026-12-24",
+      "type": "state media"
+     }
+    },
+    {
+     "value": "1972",
+     "source": {
+      "title": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+      "published": "2026-03-08",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "Not explained by either source. The Ethiopian and Gregorian calendars differ by 7 to 8 years, which does not cover the gap."
+  },
+  {
+   "field": "When MIDROC took over",
+   "versions": [
+    {
+     "value": "Since 2013",
+     "source": {
+      "title": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+      "published": "2026-03-08",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "After Matador was sold in 2011",
+     "source": {
+      "title": "Horizon Addis Tyre website, history",
+      "url": "https://www.horizon-atc.com/en/history/",
+      "published": null,
+      "read_on": "2026-12-24",
+      "type": "company website"
+     }
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "not_found": [
+  "Current yearly capacity",
+  "Actual market share",
+  "Revenue or profit",
+  "Birr amount of tax paid",
+  "Board members",
+  "Full factory address",
+  "Exports",
+  "Jobs open today",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 21,
+  "fields_not_found": 9,
+  "conflicts": 2,
+  "sources": 7,
+  "common_found": 16,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Horizon Addis Tyre Manufacturing PLC",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      },
+      {
+       "title": "Ethiopian News Agency",
+       "url": "https://www.ena.et/web/eng/w/eng_6122716",
+       "published": "2025-03-07",
+       "read_on": "2026-12-24",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ሆራይዘን አዲስ ጎማ ማኑፋክቸሪንግ ኃላፊነቱ የተወሰነ የግል ማኅበር",
+     "sources": [
+      {
+       "title": "Fana (Amharic)",
+       "url": "https://www.fanamc.com/archives/285178",
+       "published": "2025-03-07",
+       "read_on": "2026-12-24",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Private limited company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      },
+      {
+       "title": "Fana (Amharic)",
+       "url": "https://www.fanamc.com/archives/285178",
+       "published": "2025-03-07",
+       "read_on": "2026-12-24",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "When it started",
+     "value": "1957",
+     "sources": [
+      {
+       "title": "Ethiopian News Agency",
+       "url": "https://www.ena.et/web/eng/w/eng_6122716",
+       "published": "2025-03-07",
+       "read_on": "2026-12-24",
+       "type": "state media"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "When it started",
+     "value": "1972",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Makes tyres",
+     "sources": [
+      {
+       "title": "Ethiopian News Agency",
+       "url": "https://www.ena.et/web/eng/w/eng_6122716",
+       "published": "2025-03-07",
+       "read_on": "2026-12-24",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "More than 54 types of tyre, including farm, industrial and military",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Horizon Addis Tyre website, history",
+       "url": "https://www.horizon-atc.com/en/history/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Horizon Plantation, part of MIDROC, owns 100%",
+     "sources": [
+      {
+       "title": "Horizon Addis Tyre website, history",
+       "url": "https://www.horizon-atc.com/en/history/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Horizon Plantation, part of MIDROC, owns 100%",
+     "sources": [
+      {
+       "title": "Horizon Addis Tyre website, history",
+       "url": "https://www.horizon-atc.com/en/history/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Manager in March 2025",
+     "value": "Solomon Assefa",
+     "sources": [
+      {
+       "title": "Ethiopian News Agency",
+       "url": "https://www.ena.et/web/eng/w/eng_6122716",
+       "published": "2025-03-07",
+       "read_on": "2026-12-24",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "City",
+     "value": "Addis Ababa",
+     "sources": [
+      {
+       "title": "PalmJobs",
+       "url": "https://palmjobs.et/jobs/37d1ec1b-4d11-4708-ad19-cfe2f295d114",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "Over 800, working three shifts",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Can supply",
+     "value": "35% to 40% of the domestic market (company's own figure)",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Capacity in 2014",
+     "value": "500,000 to 600,000 tyres a year",
+     "sources": [
+      {
+       "title": "MarcoPolis interview",
+       "url": "https://marcopolis.net/horizon-addis-tyre-company-aspires-to-become-one-of-the-leading-tyre-producers-in-africa.htm",
+       "published": "2014-01-16",
+       "read_on": "2026-12-24",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "March 2026",
+     "value": "Warned that smuggled and mislabelled tyres are taking its market",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Driver, marketing head and design team leader",
+     "value": "Closed 6 Oct 2026",
+     "sources": [
+      {
+       "title": "PalmJobs",
+       "url": "https://palmjobs.et/jobs/37d1ec1b-4d11-4708-ad19-cfe2f295d114",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "March 2026",
+     "value": "Warned that smuggled and mislabelled tyres are taking its market",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/03/08/illegal-imports-and-regulatory-gaps-endanger-ethiopias-only-tyre-manufacturer/",
+       "published": "2026-03-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/horizon-addis-tyre.png",
+  "image_url": "https://www.horizon-atc.com/wp-content/uploads/2023/04/horilzon-tyres-1-1.png",
+  "source": {
+   "title": "Horizon Addis Tyre website",
+   "url": "https://www.horizon-atc.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

@@ -1,0 +1,887 @@
+{
+ "id": "moha-soft-drinks",
+ "name_en": "MOHA Soft Drinks Industry S.C.",
+ "name_am": "ሞሐ የለስላሳ መጠጦች ኢንዱስትሪ",
+ "aliases": [
+  "Moha",
+  "Pepsi Ethiopia",
+  "ሞሃ",
+  "ሞሓ"
+ ],
+ "sector": "Beverages",
+ "tax_list_no": 21,
+ "checked_on": "2026-12-24",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "MOHA Soft Drinks Industry Share Company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ሞሐ የለስላሳ መጠጦች ኢንዱስትሪ (also spelled ሞሃ)",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/154424",
+     "published": "2026-04-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "Addis Maleda (Amharic)",
+     "url": "https://addismaleda.com/archives/38323",
+     "published": "2024-07-18",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Established",
+   "value": "15 May 1996",
+   "sources": [
+    {
+     "title": "MOHA website, Company Overview",
+     "url": "https://mohasoftdrinks.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    },
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "mohasoftdrinks.com",
+   "sources": [
+    {
+     "title": "MOHA website, Company Overview",
+     "url": "https://mohasoftdrinks.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Bottles PepsiCo drinks in Ethiopia",
+   "sources": [
+    {
+     "title": "PepsiCo press release",
+     "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-highlights-investment-and-local-partnerships-in-ethiopia",
+     "published": "2026-12-04",
+     "read_on": "2026-12-24",
+     "type": "partner company"
+    },
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Brands",
+   "value": "Pepsi, Mirinda, 7UP and Kool water",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "MIDROC Investment Group brochure",
+     "url": "https://www.midrocinvestmentgroup.com/wp-content/uploads/2025/02/MIG-Brochure-1.pdf",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Parent group",
+   "value": "MIDROC",
+   "sources": [
+    {
+     "title": "PepsiCo press release",
+     "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-highlights-investment-and-local-partnerships-in-ethiopia",
+     "published": "2026-12-04",
+     "read_on": "2026-12-24",
+     "type": "partner company"
+    },
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Major shareholder",
+   "value": "Mohammed Hussein Al-Amoudi",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief executive in Jan 2024",
+   "value": "Amanuel Muhe",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/midroc-investment-bets-on-beverage-consolidation",
+     "published": "2024-01-31",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Marketing director",
+   "value": "Nguse Solomon",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/154424",
+     "published": "2026-04-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Factories",
+   "value": "Addis Ababa, Dessie, Gondar, Bure, Mekelle and Hawassa",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/154424",
+     "published": "2026-04-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Addis Ababa",
+   "sources": [
+    {
+     "title": "MOHA website, Contact Us",
+     "url": "https://mohasoftdrinks.com/contact-us/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Number of factories",
+   "value": "Eight factories",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/154424",
+     "published": "2026-04-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    },
+    {
+     "title": "MIDROC Investment Group brochure",
+     "url": "https://www.midrocinvestmentgroup.com/wp-content/uploads/2025/02/MIG-Brochure-1.pdf",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company website"
+    },
+    {
+     "title": "MOHA website, Company Overview",
+     "url": "https://mohasoftdrinks.com/company-overview/",
+     "published": null,
+     "read_on": "2026-12-24",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Production target, 2024",
+   "value": "55 million cases a year",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/midroc-investment-bets-on-beverage-consolidation",
+     "published": "2024-01-31",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "April 2026",
+   "value": "Plans two new factories costing at least US$24 million, with about 1,000 jobs",
+   "sources": [
+    {
+     "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+     "url": "https://ethiopianreporter.com/154424",
+     "published": "2026-04-08",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Jan 2024",
+   "value": "Renewed its PepsiCo partnership; five plants were preparing to restart and three in the north had closed",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/midroc-investment-bets-on-beverage-consolidation",
+     "published": "2024-01-31",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Near shutdown, Nov 2023",
+   "value": "Unnamed sources told The Reporter that all eight plants had stopped for about a year because of a foreign currency shortage",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/37564/",
+     "published": "2023-11-25",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Workers' complaint, July 2024",
+   "value": "92 workers at the Summit branch said they were dismissed unfairly. The newspaper could not get the company's response.",
+   "sources": [
+    {
+     "title": "Addis Maleda (Amharic)",
+     "url": "https://addismaleda.com/archives/38323",
+     "published": "2024-07-18",
+     "read_on": "2026-12-24",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other soft drink bottler",
+   "value": "East Africa Bottling (Coca-Cola), also a platinum taxpayer",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-24",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "How long it has operated",
+   "versions": [
+    {
+     "value": "Established May 1996",
+     "source": {
+      "title": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/37564/",
+      "published": "2023-11-25",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "61 years of operations in the country",
+     "source": {
+      "title": "PepsiCo press release",
+      "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-highlights-investment-and-local-partnerships-in-ethiopia",
+      "published": "2026-12-04",
+      "read_on": "2026-12-24",
+      "type": "partner company"
+     }
+    }
+   ],
+   "note": "The 61 years may include the business before MOHA was set up. That is our guess."
+  },
+  {
+   "field": "Factories open",
+   "versions": [
+    {
+     "value": "Five preparing to restart, three closed (Jan 2024)",
+     "source": {
+      "title": "Addis Fortune",
+      "url": "https://addisfortune.news/news-alert/midroc-investment-bets-on-beverage-consolidation",
+      "published": "2024-01-31",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    },
+    {
+     "value": "Eight factories (April 2026)",
+     "source": {
+      "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+      "url": "https://ethiopianreporter.com/154424",
+      "published": "2026-04-08",
+      "read_on": "2026-12-24",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "The later article does not say how many are running."
+  }
+ ],
+ "not_found": [
+  "How many factories are running today",
+  "Current staff number",
+  "Market share",
+  "Revenue or profit",
+  "Birr amount of tax paid",
+  "Board members",
+  "Head office street address",
+  "Locations of the two new factories",
+  "Exports",
+  "Jobs open today",
+  "Quality certificates",
+  "Result of the workers' complaint"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 21,
+  "fields_not_found": 12,
+  "conflicts": 2,
+  "sources": 9,
+  "common_found": 15,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "MOHA Soft Drinks Industry Share Company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ሞሐ የለስላሳ መጠጦች ኢንዱስትሪ (also spelled ሞሃ)",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/154424",
+       "published": "2026-04-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "Addis Maleda (Amharic)",
+       "url": "https://addismaleda.com/archives/38323",
+       "published": "2024-07-18",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Established",
+     "value": "15 May 1996",
+     "sources": [
+      {
+       "title": "MOHA website, Company Overview",
+       "url": "https://mohasoftdrinks.com/company-overview/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      },
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Bottles PepsiCo drinks in Ethiopia",
+     "sources": [
+      {
+       "title": "PepsiCo press release",
+       "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-highlights-investment-and-local-partnerships-in-ethiopia",
+       "published": "2026-12-04",
+       "read_on": "2026-12-24",
+       "type": "partner company"
+      },
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Brands",
+     "value": "Pepsi, Mirinda, 7UP and Kool water",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "MIDROC Investment Group brochure",
+       "url": "https://www.midrocinvestmentgroup.com/wp-content/uploads/2025/02/MIG-Brochure-1.pdf",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Major shareholder",
+     "value": "Mohammed Hussein Al-Amoudi",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Parent group",
+     "value": "MIDROC",
+     "sources": [
+      {
+       "title": "PepsiCo press release",
+       "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-highlights-investment-and-local-partnerships-in-ethiopia",
+       "published": "2026-12-04",
+       "read_on": "2026-12-24",
+       "type": "partner company"
+      },
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief executive in Jan 2024",
+     "value": "Amanuel Muhe",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/news-alert/midroc-investment-bets-on-beverage-consolidation",
+       "published": "2024-01-31",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Addis Ababa",
+     "sources": [
+      {
+       "title": "MOHA website, Contact Us",
+       "url": "https://mohasoftdrinks.com/contact-us/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Factories",
+     "value": "Addis Ababa, Dessie, Gondar, Bure, Mekelle and Hawassa",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/154424",
+       "published": "2026-04-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Number of factories",
+     "value": "Eight factories",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/154424",
+       "published": "2026-04-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      },
+      {
+       "title": "MIDROC Investment Group brochure",
+       "url": "https://www.midrocinvestmentgroup.com/wp-content/uploads/2025/02/MIG-Brochure-1.pdf",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company website"
+      },
+      {
+       "title": "MOHA website, Company Overview",
+       "url": "https://mohasoftdrinks.com/company-overview/",
+       "published": null,
+       "read_on": "2026-12-24",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Production target, 2024",
+     "value": "55 million cases a year",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/news-alert/midroc-investment-bets-on-beverage-consolidation",
+       "published": "2024-01-31",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "April 2026",
+     "value": "Plans two new factories costing at least US$24 million, with about 1,000 jobs",
+     "sources": [
+      {
+       "title": "ሪፖርተር (Ethiopian Reporter, Amharic)",
+       "url": "https://ethiopianreporter.com/154424",
+       "published": "2026-04-08",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-24",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Near shutdown, Nov 2023",
+     "value": "Unnamed sources told The Reporter that all eight plants had stopped for about a year because of a foreign currency shortage",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/37564/",
+       "published": "2023-11-25",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Workers' complaint, July 2024",
+     "value": "92 workers at the Summit branch said they were dismissed unfairly. The newspaper could not get the company's response.",
+     "sources": [
+      {
+       "title": "Addis Maleda (Amharic)",
+       "url": "https://addismaleda.com/archives/38323",
+       "published": "2024-07-18",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/moha-soft-drinks.png",
+  "image_url": "https://mohasoftdrinks.com/wp-content/uploads/Moha-Soft-Drinks-Industry-Addis-Ababa-Ethiopia-Logo.png",
+  "source": {
+   "title": "MOHA website",
+   "url": "https://mohasoftdrinks.com/",
+   "published": null,
+   "read_on": "2026-12-24",
+   "type": "company"
+  },
+  "show_on": "dark",
+  "note": ""
+ }
+}
