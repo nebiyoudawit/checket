@@ -16,18 +16,19 @@ header { position: relative; padding: 20px max(5vw, 20px); }
 main { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; padding: clamp(24px, 11vh, 126px) 20px 40px; text-align: center; }
 h1 { order: 1; margin: 0; font: 700 clamp(40px, 5.3vw, 76px)/1.04 Outfit, sans-serif; letter-spacing: -0.035em; }
 .searchwrap { order: 2; position: relative; width: min(720px, 100%); margin: 34px 0 30px; }
-.count { order: 3; margin: 0; color: var(--quiet); }
+.count { order: 3; margin: 0; color: var(--quiet); text-wrap: balance; }
 
 form { position: relative; display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 18px; padding: 9px 9px 9px 24px; box-shadow: 0 0 0 2px var(--navy), 0 20px 40px -22px #0f274780; }
 form:focus-within { box-shadow: 0 0 0 3px var(--green), 0 20px 40px -22px #0f274780; }
 label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--navy); font-size: 20px; padding: 14px 0; }
+input:focus-visible { outline: 0; } /* the whole search box shows focus instead */
 input::placeholder { color: #55657c; opacity: 1; }
 button { border: 0; border-radius: 12px; background: var(--deep); color: #fff; font-weight: 600; font-size: 19px; padding: 14px 32px; cursor: pointer; }
 button:hover { background: #066340; }
 
 .panel { position: absolute; z-index: 2; top: calc(100% + 12px); left: 0; right: 0; margin: 0; background: #fff; border-radius: 18px; box-shadow: 0 0 0 1px #d5dee8, 0 24px 50px -20px #0f274766; text-align: left; }
-ul.panel { list-style: none; padding: 8px; max-height: min(400px, 48vh); overflow-y: auto; }
+ul.panel { list-style: none; padding: 8px; max-height: clamp(150px, 100dvh - 480px, 400px); overflow-y: auto; }
 li { display: flex; align-items: center; gap: 14px; padding: 9px 12px; border-radius: 12px; cursor: pointer; }
 li[aria-selected='true'] { background: #e9f5ef; }
 .badge { flex: none; width: 48px; height: 40px; border-radius: 9px; display: grid; place-items: center; background: #fff; box-shadow: inset 0 0 0 1px #d5dee8; font-weight: 600; color: var(--quiet); overflow: hidden; padding: 4px; }
@@ -50,6 +51,6 @@ li[aria-selected='true'] { background: #e9f5ef; }
   input { font-size: 18px; }
   button { padding: 13px 20px; font-size: 18px; }
   .tag { display: none; }
-  ul.panel { max-height: 42vh; }
+  ul.panel { max-height: clamp(150px, 100dvh - 445px, 400px); }
 }
 @media (max-height: 520px) and (min-width: 760px) { main { padding-top: 0; } h1 { font-size: 40px; } .searchwrap { margin: 18px 0 14px; } }
