@@ -12,14 +12,13 @@ const ease = (v) => {
 
 // Loose threads run into the search box and come out woven.
 // On wide screens they run left to right, on phones top to bottom.
-export default function Threads({ boxRef, startRef }) {
+export default function Threads({ boxRef, startRef, playing }) {
   const canvasRef = useRef(null);
 
   useEffect(() => {
     const cv = canvasRef.current;
     const c = cv.getContext('2d');
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
-    let W = 0, H = 0, geo = null, raf = 0;
+    let W = 0, H = 0, geo = null, raf = 0, running = false;
 
     const draw = (t) => {
       const { down, start, enter, leave, end, mid, across } = geo;
@@ -75,7 +74,7 @@ export default function Threads({ boxRef, startRef }) {
       c.globalAlpha = 1;
     };
 
-    const loop = (now) => { draw(now / 1000); raf = requestAnimationFrame(loop); };
+    const loop = (now) => { if (geo) draw(now / 1000); raf = requestAnimationFrame(loop); };
     const measure = () => {
       const area = cv.getBoundingClientRect(), box = boxRef.current.getBoundingClientRect(), text = startRef.current.getBoundingClientRect();
       W = area.width; H = area.height;
@@ -87,22 +86,17 @@ export default function Threads({ boxRef, startRef }) {
       geo = down
         ? { down, start: text.bottom - area.top + 4, enter: box.top - area.top + 8, leave: box.bottom - area.top - 8, end: H, mid: W / 2, across: W }
         : { down, start: -4, enter: box.left - area.left + 16, leave: box.right - area.left - 16, end: W, mid: box.top - area.top + box.height / 2, across: H };
-      draw(performance.now() / 1000);
+      draw(running ? performance.now() / 1000 : 0);
     };
-    const run = () => {
-      cancelAnimationFrame(raf);
-      measure();
-      if (!still.matches) raf = requestAnimationFrame(loop);
-    };
-
+    running = playing;
     const watch = new ResizeObserver(measure);
     watch.observe(cv);
     watch.observe(boxRef.current);
-    still.addEventListener('change', run);
     document.fonts?.ready.then(measure);
-    run();
-    return () => { cancelAnimationFrame(raf); watch.disconnect(); still.removeEventListener('change', run); };
-  }, [boxRef, startRef]);
+    measure();
+    if (playing) raf = requestAnimationFrame(loop);
+    return () => { cancelAnimationFrame(raf); watch.disconnect(); };
+  }, [boxRef, startRef, playing]);
 
   return <canvas ref={canvasRef} className="threads" aria-hidden="true" />;
 }
