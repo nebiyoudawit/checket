@@ -4,7 +4,7 @@ import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
 import { findLogo, logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
 import { decide } from '../lib/live/who.mjs';
-import { mentions, provenYear, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
+import { foundingLines, mentions, provenYear, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
 const PAGE = { url: 'https://news.example/zanta', title: 'Zanta Cement grows', score: 1, date: '2026-05-02',
@@ -35,7 +35,7 @@ test('a made-up quote, a changed number and an unknown page are thrown out', asy
     { key: 'owner', label: 'Owner', value: 'Selam Holdings', quote: 'Zanta Cement belongs to Selam Holdings.', page: 'p1' },
     { key: 'staff', label: 'Staff', value: '12,000 people', quote: 'employs 1,200 people at its plant', page: 'p1' },
     { key: 'board', label: 'Board', value: 'Someone', quote: 'Zanta Cement was founded in 2004.', page: 'p9' }]) });
-  assert.equal(p.facts, 0);
+  assert.ok(['owner', 'staff', 'board'].every((k) => !get(p, k).items.length));
   assert.deepEqual(p.dropped.map((d) => d.reason), ['its proof is not on the page', 'a number in it is not in the proof']);
 });
 test("another employer's job advert is thrown out", async () => {
@@ -319,4 +319,11 @@ test('an association without an owner says so, and an old leader gets a warning'
     { key: 'top_leader', label: 'Director in 2015', value: 'Abebe Kebede', quote: 'In 2015 its director was Abebe Kebede', page: 'p1' }]) });
   assert.equal(get(p, 'owner').status, 'not_applicable');
   assert.match(get(p, 'top_leader').items[0].warning, /From 2015/);
+});
+
+test('a founding sentence the AI overlooked is found, but not one about somebody else', () => {
+  const text = 'Dashen Bank was established on September 20, 1995 with a capital of 14.9 million.\nThe ministry was established in 1907.';
+  assert.deepEqual(foundingLines({ text }, ['Dashen Bank']).map((f) => f.value), ['1995']);
+  assert.equal(foundingLines({ text: 'The bank was founded in 1995.' }, ['Dashen Bank']).length, 0);
+  assert.equal(foundingLines({ text: 'The bank was founded in 1995.' }, ['Dashen Bank'], true).length, 1);
 });
