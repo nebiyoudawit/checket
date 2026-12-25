@@ -683,6 +683,20 @@
    "status": "found",
    "items": [
     {
+     "label": "Aug 2026",
+     "value": "Reported to have supplied nearly three tonnes of gold in 2025/26, the most of any commercial supplier",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/52525/",
+       "published": "2026-08-29",
+       "read_on": "2026-12-24",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
      "label": "Jan 2026",
      "value": "Legadembi certified under the International Cyanide Management Code",
      "sources": [

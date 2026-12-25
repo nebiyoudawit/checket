@@ -25,12 +25,22 @@ Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 Dec
 2. Search the web for public pages. Facebook, LinkedIn and other sites that need a login are left out.
 3. Find the company's own website, read it, and take the logo from there. An address that now belongs to someone else gives no logo.
 4. Ask an AI model to pick out facts, each with an exact quote from a page. The eight main details (names, what it does, owner, leader, head office, start year, company type) get their own question.
-5. Ordinary code checks that the quote and its numbers really are on that page.
+5. Ordinary code checks that the quote and its numbers really are on that page. "See the proof" under each live fact shows the quote.
 6. A second AI check asks whether the quote proves the fact and is about the same company.
 7. Search again for main details that are missing, or for an owner that looks out of date.
 8. Facts that fail are thrown out and listed with the reason. Most checks take 5 to 60 seconds. One stops after two and a half minutes at the latest and says what it could not finish.
 
 If one AI model is busy or has reached its free limit, the next one is asked.
+
+## AI mistakes we caught
+
+| What the AI did | How we caught it | What we changed |
+|---|---|---|
+| Threw out 21 facts about Kadisco Paint, because it took "Kadisco Asian Paints" for a different company | A test of the live site on a company nobody had researched, and its "Thrown out" list | The second check now gets the company's other names and its own website. The same check went from 2 facts to 13 |
+| Listed another employer's job on Dangote's page | Opening the job's own page | Code now requires the advert to name the company |
+| Said BGI's ownership of Raya Brewery might be out of date, when the reported sale was to BGI itself | A test of the live site on Raya Brewery | Code now recognises the buyer in a sale |
+
+Each of these has a test in `test/check.test.mjs`.
 
 ## Run it
 
