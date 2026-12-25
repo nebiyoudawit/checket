@@ -158,7 +158,7 @@ test('a different ending is not a different company', () => {
 
 test('the logo is found on a home page, not a partner logo', () => {
   const html = '<link rel="icon" href="/fav.png"><header><a class="navbar-brand"><img src="/img/zanta-logo.png" alt="Zanta"></a></header><div class="partners"><img src="/p/bank-logo.png"></div>';
-  assert.equal(logoLinks(html, 'https://zanta.example/')[0], 'https://zanta.example/img/zanta-logo.png');
+  assert.equal(logoLinks(html, 'https://zanta.example/', ['Zanta Cement'])[0]?.url, 'https://zanta.example/img/zanta-logo.png');
   assert.equal(ownSite('www.awashwines.com', ['Awash Wine']), true);
   assert.equal(ownSite('awashbank.com', ['Awash Wine']), false);
   assert.equal(ownSite('bina.et', ['Awash Wine']), false);
@@ -194,7 +194,7 @@ test('a web address that was taken over by another site gives no logo', async ()
     globalThis.fetch = async (u) => (String(u).startsWith('https://zantacement.com') ? new Response(null, { status: 302, headers: { location: 'https://casino.example/' } }) : new Response(html, { headers: { 'content-type': 'text/html' } }));
     assert.equal(await findLogo('https://zantacement.com/', AbortSignal.timeout(1000)), null);
     globalThis.fetch = async () => new Response(html, { headers: { 'content-type': 'text/html' } });
-    assert.equal(await findLogo('https://zantacement.com/', AbortSignal.timeout(1000), Promise.resolve([]), ['Zanta Cement']), null);
+    assert.equal(await findLogo('https://zantacement.com/', AbortSignal.timeout(1000), { names: ['Zanta Cement'], confirmed: false }), null);
   } finally { globalThis.fetch = real; }
 });
 
@@ -339,4 +339,22 @@ test('a company selling something else is not a change of its owner', () => {
 test('two spellings of one name are one choice', () => {
   assert.equal(sameWords('Zemen Technologies PLC', 'Zemen Technology'), true);
   assert.equal(sameWords('Zemen Bank', 'Zemen Technology'), false);
+});
+
+test('a donor logo or a "coming soon" picture is never shown as the company\u2019s own', async () => {
+  const real = globalThis.fetch, png = Buffer.alloc(200, 1);
+  const html = `<header><a href="/"><img src="/img/top.png" alt="Zanta Cement logo"></a></header>
+    <section><h2>Our work</h2>${'<p>text</p>'.repeat(60)}<img class="logo-item" src="/img/canada-logo.jpg"><img src="/img/coming-soon-logo.png"></section>`;
+  assert.deepEqual(logoLinks(html, 'https://zanta.example/', ['Zanta Cement']).map((l) => l.url), ['https://zanta.example/img/top.png']);
+  const only = html.replace(/<header>.*<\/header>/, '');
+  assert.deepEqual(logoLinks(only, 'https://zanta.example/', ['Zanta Cement']), []);
+  const say = (kind) => async () => ({ pictures: [{ number: 1, words: '', kind }] });
+  const find = (look) => findLogo('https://zanta.example/', AbortSignal.timeout(2000), { names: ['Zanta Cement'], look });
+  try {
+    globalThis.fetch = async (u) => (String(u).endsWith('.png') ? new Response(png, { headers: { 'content-type': 'image/png' } }) : String(u).includes('google') ? new Response('', { status: 404 }) : new Response(html, { headers: { 'content-type': 'text/html' } }));
+    assert.match((await find(say('own_logo'))).image, /^data:image\/png/);
+    assert.equal(await find(say('other_organisation')), null);
+    assert.equal(await find(say('not_a_logo')), null);
+    assert.match((await find(async () => { throw new Error('busy'); })).image, /^data:/); // its description names the company
+  } finally { globalThis.fetch = real; }
 });

@@ -37,7 +37,7 @@ export async function POST(request) {
     async start(controller) {
       const emit = (event) => { try { controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`)); } catch { /* the visitor left */ } };
       try {
-        const profile = await runCheck({ name, listed, award, others, find: onTheList, sure: Boolean(body.sure), search: webSearch, ask: (prompt, schema, signal, light) => gemini(prompt, schema, signal, { light, report: (text) => emit({ type: 'retry', text }) }), emit });
+        const profile = await runCheck({ name, listed, award, others, find: onTheList, sure: Boolean(body.sure), search: webSearch, ask: (prompt, schema, signal, light, images) => gemini(prompt, schema, signal, { light, images, report: (text) => emit({ type: 'retry', text }) }), emit });
         if (!profile.problems.length && profile.facts > 2) {
           if (saved.size > 500) saved.clear();
           saved.set(key, { at: Date.now(), profile });
