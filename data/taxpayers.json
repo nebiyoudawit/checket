@@ -28,11 +28,6 @@
    "level": "Platinum"
   },
   {
-   "no": 10,
-   "name": "AWASH INTERNATIONAL BANK SHARE COMPANY",
-   "level": "Platinum"
-  },
-  {
    "no": 13,
    "name": "BANK OF ABYSSINIA",
    "level": "Platinum"
@@ -40,16 +35,6 @@
   {
    "no": 14,
    "name": "ETHIOPIAN PHARMACEUTICALS SUPPLY SE",
-   "level": "Platinum"
-  },
-  {
-   "no": 15,
-   "name": "DASHEN BANK SHARE COMPANY",
-   "level": "Platinum"
-  },
-  {
-   "no": 17,
-   "name": "ETHIOPIAN SHIPPING AND LOGISTICS",
    "level": "Platinum"
   },
   {
@@ -123,11 +108,6 @@
    "level": "Platinum"
   },
   {
-   "no": 37,
-   "name": "ZEMEN BANK SHARE COMPANY",
-   "level": "Platinum"
-  },
-  {
    "no": 38,
    "name": "STEELY R.M.I PRIVATE LIMITED COMPANY",
    "level": "Platinum"
@@ -143,18 +123,8 @@
    "level": "Platinum"
   },
   {
-   "no": 44,
-   "name": "SAFARICOM TELECOMMUNICATIONS ETHIOPIA PLC",
-   "level": "Platinum"
-  },
-  {
    "no": 45,
    "name": "ETHIOPIAN INDUSTRIAL INPUTS DEVELOP",
-   "level": "Platinum"
-  },
-  {
-   "no": 46,
-   "name": "NATIONAL CEMENT SHARE COMPANY",
    "level": "Platinum"
   },
   {
@@ -1170,6 +1140,11 @@
    "level": "Platinum"
   },
   {
+   "no": 10,
+   "name": "AWASH INTERNATIONAL BANK SHARE COMPANY",
+   "level": "Platinum"
+  },
+  {
    "no": 11,
    "name": "DANGOTE CEMENT ETHIOPIAN PRIVATE LIMITED COMPANY",
    "level": "Platinum"
@@ -1180,8 +1155,18 @@
    "level": "Platinum"
   },
   {
+   "no": 15,
+   "name": "DASHEN BANK SHARE COMPANY",
+   "level": "Platinum"
+  },
+  {
    "no": 16,
    "name": "MIDROC GOLD MINE PRIVATE LIMITED COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 17,
+   "name": "ETHIOPIAN SHIPPING AND LOGISTICS",
    "level": "Platinum"
   },
   {
@@ -1207,6 +1192,21 @@
   {
    "no": 35,
    "name": "TRACON TRADING PRIVATE LIMITED COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 37,
+   "name": "ZEMEN BANK SHARE COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 44,
+   "name": "SAFARICOM TELECOMMUNICATIONS ETHIOPIA PLC",
+   "level": "Platinum"
+  },
+  {
+   "no": 46,
+   "name": "NATIONAL CEMENT SHARE COMPANY",
    "level": "Platinum"
   },
   {

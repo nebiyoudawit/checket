@@ -1,0 +1,1137 @@
+{
+ "id": "national-cement",
+ "name_en": "National Cement S.C.",
+ "name_am": "ናሽናል ሲሚንቶ",
+ "aliases": [
+  "National Cement",
+  "NCSC",
+  "Dire Dawa Cement",
+  "Dire Dawa Cement and Limestone Factory"
+ ],
+ "sector": "Cement",
+ "tax_list_no": 46,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "National Cement Share Company",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ናሽናል ሲሚንቶ",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency (Amharic)",
+     "url": "https://www.ena.et/web/amh/w/amh_5172130",
+     "published": "2024-09-19",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    },
+    {
+     "title": "Ethiopian News Agency (Amharic)",
+     "url": "https://www.ena.et/web/amh/w/am_12280",
+     "published": "2018-07-28",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "1936, as the Dire Dawa Cement and Limestone Factory",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Ministry of Education, university and industry linkage page",
+     "url": "https://hetriil.moe.gov.et/industries/799",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "government"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Makes cement and clinker",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Ministry of Education, university and industry linkage page",
+     "url": "https://hetriil.moe.gov.et/industries/799",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Ordinary Portland Cement, Pozzolanic Portland Cement and clinker, sold in Ethiopia and abroad",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Main owner",
+   "value": "West China Cement, listed in Hong Kong. It bought 61.99% in 2022",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Local partner",
+   "value": "East African Mining Corporation, part of East African Holding. The owner's presentation gives it 38% of the Ethiopian business",
+   "sources": [
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Local shareholders in the 2022 deal",
+   "value": "East Africa Mining Corporation, East Africa Group (Ethiopia) and businessman Buzuayehu Tadele. The agreement says West China Cement may not go above 62%, and local shareholders may not go below 38%",
+   "sources": [
+    {
+     "title": "West China Cement stock exchange announcement",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/announcement/a220727.pdf",
+     "published": "2022-07-27",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Parent group",
+   "value": "West China Cement, with East African Holding as the Ethiopian partner",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief executive in September 2024",
+   "value": "Liu Jiesheng (our spelling of ሊዕኡ ጀሽንግ, as written in Amharic). No newer report was found",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency (Amharic)",
+     "url": "https://www.ena.et/web/amh/w/amh_5172130",
+     "published": "2024-09-19",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Deputy chief executive in September 2024",
+   "value": "Dr Biftu Mohammed (our spelling from the Amharic)",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency (Amharic)",
+     "url": "https://www.ena.et/web/amh/w/amh_5172130",
+     "published": "2024-09-19",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Main factory",
+   "value": "At the entrance of Dire Dawa city, about 515 km from Addis Ababa",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Ministry of Education, university and industry linkage page",
+     "url": "https://hetriil.moe.gov.et/industries/799",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Second plant",
+   "value": "A cement grinding plant at Koka",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Capacity",
+   "value": "1.3 million tonnes of cement a year",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Use of the plant, 2026",
+   "value": "Well over 40% of its capacity",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff",
+   "value": "1,450. The page is undated and seems to be from about 2018",
+   "sources": [
+    {
+     "title": "Ministry of Education, university and industry linkage page",
+     "url": "https://hetriil.moe.gov.et/industries/799",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Ethiopia revenue of its main owner in 2025",
+   "value": "RMB 1.66 billion, from National Cement and Lemi together. National Cement alone was not found",
+   "sources": [
+    {
+     "title": "West China Cement annual results 2025",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/annual/2025/res.pdf",
+     "published": "2026-03",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share",
+   "value": "About 15%, from an undated page that seems to be from about 2018. It is likely out of date",
+   "sources": [
+    {
+     "title": "Ministry of Education, university and industry linkage page",
+     "url": "https://hetriil.moe.gov.et/industries/799",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "2005",
+   "value": "East Africa Group bought 80% of the Dire Dawa factory",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/national-cement-hopes-invasive-plant-delivers-factory-from-expensive-coal",
+     "published": "2022-02-26",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "December 2012",
+   "value": "Opened a new factory in Dire Dawa",
+   "sources": [
+    {
+     "title": "East African Holding website, Dire Dawa plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "2018",
+   "value": "Reported US$17.6 million from exports to Djibouti, Somaliland and other neighbours in one year",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency (Amharic)",
+     "url": "https://www.ena.et/web/amh/w/am_12280",
+     "published": "2018-07-28",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Latest news",
+   "value": "Plans to use Dire Dawa's city waste as fuel in place of imported coal, December 2026",
+   "sources": [
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Fidel Post",
+     "url": "https://fidelpost.com/dire-dawa-seals-landmark-waste-to-energy-deal-for-cement-production/",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Community support",
+   "value": "Gave school supplies worth 1.246 million birr to pupils at 11 schools in Dire Dawa, September 2024",
+   "sources": [
+    {
+     "title": "Ethiopian News Agency (Amharic)",
+     "url": "https://www.ena.et/web/amh/w/amh_5172130",
+     "published": "2024-09-19",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Dependence on coal",
+   "value": "Used about 120,000 tonnes of coal a year (2022). The new waste plan is meant to reduce coal imports",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/national-cement-hopes-invasive-plant-delivers-factory-from-expensive-coal",
+     "published": "2022-02-26",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "FSX Business",
+     "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+     "published": "2026-12-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Idle capacity",
+   "value": "A large part of the plant is not being used",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Sister plant",
+   "value": "Lemi National Cement, with the same two owners and 5 million tonnes a year",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Board chairman",
+   "versions": [
+    {
+     "value": "Batuael Buzuayehu",
+     "source": {
+      "title": "FSX Business",
+      "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+      "published": "2026-12-01",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    },
+    {
+     "value": "Bazuayehu Bizuayehu",
+     "source": {
+      "title": "Fidel Post",
+      "url": "https://fidelpost.com/dire-dawa-seals-landmark-waste-to-energy-deal-for-cement-production/",
+      "published": "2026-12-01",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "Two reports from the same day spell the name differently. They give the same job title, so this is probably one person. Other board members were not found."
+  }
+ ],
+ "not_found": [
+  "Head office address",
+  "A current job advert",
+  "National Cement's own revenue or profit",
+  "Current staff number and market share",
+  "Court cases"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 28,
+  "fields_not_found": 5,
+  "conflicts": 1,
+  "sources": 12,
+  "common_found": 18,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "National Cement Share Company",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ናሽናል ሲሚንቶ",
+     "sources": [
+      {
+       "title": "Ethiopian News Agency (Amharic)",
+       "url": "https://www.ena.et/web/amh/w/amh_5172130",
+       "published": "2024-09-19",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      },
+      {
+       "title": "Ethiopian News Agency (Amharic)",
+       "url": "https://www.ena.et/web/amh/w/am_12280",
+       "published": "2018-07-28",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "1936, as the Dire Dawa Cement and Limestone Factory",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Ministry of Education, university and industry linkage page",
+       "url": "https://hetriil.moe.gov.et/industries/799",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "government"
+      },
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Makes cement and clinker",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Ministry of Education, university and industry linkage page",
+       "url": "https://hetriil.moe.gov.et/industries/799",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Ordinary Portland Cement, Pozzolanic Portland Cement and clinker, sold in Ethiopia and abroad",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main owner",
+     "value": "West China Cement, listed in Hong Kong. It bought 61.99% in 2022",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Local partner",
+     "value": "East African Mining Corporation, part of East African Holding. The owner's presentation gives it 38% of the Ethiopian business",
+     "sources": [
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Local shareholders in the 2022 deal",
+     "value": "East Africa Mining Corporation, East Africa Group (Ethiopia) and businessman Buzuayehu Tadele. The agreement says West China Cement may not go above 62%, and local shareholders may not go below 38%",
+     "sources": [
+      {
+       "title": "West China Cement stock exchange announcement",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/announcement/a220727.pdf",
+       "published": "2022-07-27",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Parent group",
+     "value": "West China Cement, with East African Holding as the Ethiopian partner",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief executive in September 2024",
+     "value": "Liu Jiesheng (our spelling of ሊዕኡ ጀሽንግ, as written in Amharic). No newer report was found",
+     "sources": [
+      {
+       "title": "Ethiopian News Agency (Amharic)",
+       "url": "https://www.ena.et/web/amh/w/amh_5172130",
+       "published": "2024-09-19",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Board chairman",
+     "value": "Batuael Buzuayehu",
+     "sources": [
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Board chairman",
+     "value": "Bazuayehu Bizuayehu",
+     "sources": [
+      {
+       "title": "Fidel Post",
+       "url": "https://fidelpost.com/dire-dawa-seals-landmark-waste-to-energy-deal-for-cement-production/",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main factory",
+     "value": "At the entrance of Dire Dawa city, about 515 km from Addis Ababa",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Ministry of Education, university and industry linkage page",
+       "url": "https://hetriil.moe.gov.et/industries/799",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Second plant",
+     "value": "A cement grinding plant at Koka",
+     "sources": [
+      {
+       "title": "East African Holding website, Dire Dawa plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-sc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "1,450. The page is undated and seems to be from about 2018",
+     "sources": [
+      {
+       "title": "Ministry of Education, university and industry linkage page",
+       "url": "https://hetriil.moe.gov.et/industries/799",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Capacity",
+     "value": "1.3 million tonnes of cement a year",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Ethiopia revenue of its main owner in 2025",
+     "value": "RMB 1.66 billion, from National Cement and Lemi together. National Cement alone was not found",
+     "sources": [
+      {
+       "title": "West China Cement annual results 2025",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/annual/2025/res.pdf",
+       "published": "2026-03",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "About 15%, from an undated page that seems to be from about 2018. It is likely out of date",
+     "sources": [
+      {
+       "title": "Ministry of Education, university and industry linkage page",
+       "url": "https://hetriil.moe.gov.et/industries/799",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Latest news",
+     "value": "Plans to use Dire Dawa's city waste as fuel in place of imported coal, December 2026",
+     "sources": [
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Fidel Post",
+       "url": "https://fidelpost.com/dire-dawa-seals-landmark-waste-to-energy-deal-for-cement-production/",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Dependence on coal",
+     "value": "Used about 120,000 tonnes of coal a year (2022). The new waste plan is meant to reduce coal imports",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/national-cement-hopes-invasive-plant-delivers-factory-from-expensive-coal",
+       "published": "2022-02-26",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "FSX Business",
+       "url": "https://www.fsxbusiness.com/ethiopias-national-cement-to-use-waste",
+       "published": "2026-12-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Idle capacity",
+     "value": "A large part of the plant is not being used",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/national-cement.png",
+  "image_url": "https://cdn.prod.website-files.com/640e6699aa9c3462a27cc76a/68c7e884a62f05dde24b2da1_NCSC_logo.jpg",
+  "source": {
+   "title": "East African Holding website",
+   "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

@@ -41,7 +41,7 @@ export default async function Compare({ searchParams }) {
             <thead><tr><td />{cols.map(([c]) => <th key={c.id} scope="col"><Badge company={c} large /><Link href={`/company/${c.id}`}>{SHORT[c.id]}</Link></th>)}</tr></thead>
             <tbody>
               <tr><th scope="row">Main facts found</th>{cols.map(([c, p]) => <td key={c.id}><Weave found={p.common.map((x) => x.status !== 'not_found')} className="short" /><strong>{p.common.filter((x) => x.status !== 'not_found').length} of 20</strong></td>)}</tr>
-              {keys.map((k) => <tr key={k.key}><th scope="row">{k.label}</th>{cols.map(([c, p]) => <td key={c.id}><Cell item={p.common.find((x) => x.key === k.key)} /></td>)}</tr>)}
+              {keys.map((k) => <tr key={k.key}><th scope="row">{k.label}{k.key === 'market_share' && <span className="note"><br />Counted in different ways, so don&rsquo;t compare the figures directly.</span>}</th>{cols.map(([c, p]) => <td key={c.id}><Cell item={p.common.find((x) => x.key === k.key)} /></td>)}</tr>)}
             </tbody>
           </table>
         </div>

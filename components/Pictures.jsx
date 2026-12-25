@@ -16,6 +16,7 @@ const SHAPES = {
   gold: ['0 0 90 50', <g key="g"><path d="M20 6H70L86 44H4Z" fill={Y} stroke={N} strokeWidth="4" strokeLinejoin="round" /><path d="M28 17H62" stroke="#fff" strokeWidth="5" strokeLinecap="round" /></g>, 92],
   bottle: ['0 0 30 80', <g key="b"><path d="M11 4H19V20Q27 28 27 40V70Q27 76 21 76H9Q3 76 3 70V40Q3 28 11 20Z" fill={G} stroke={N} strokeWidth="3.4" strokeLinejoin="round" /><path d="M3 44H27V58H3Z" fill="#fff" stroke={N} strokeWidth="3" /></g>, 28],
   car: ['0 0 70 40', <g key="c"><path d="M4 30V20L14 17L22 6H46L56 17L66 20V30Z" fill={G} stroke={N} strokeWidth="3.4" strokeLinejoin="round" /><circle cx="18" cy="31" r="6.5" fill="#fff" stroke={N} strokeWidth="3.4" /><circle cx="52" cy="31" r="6.5" fill="#fff" stroke={N} strokeWidth="3.4" /></g>, 54],
+  ship: ['0 0 80 50', <g key="s"><path d="M22 26V12H38V26M42 26V17H60V26" fill={Y} stroke={N} strokeWidth="3.4" strokeLinejoin="round" /><path d="M4 26H76L66 44H14Z" fill={G} stroke={N} strokeWidth="3.4" strokeLinejoin="round" /></g>, 58],
   bean: ['0 0 30 38', <g key="k"><ellipse cx="15" cy="19" rx="11.5" ry="16" fill="#7a4a2b" /><path d="M16 4Q9 13 15 19T14 34" fill="none" stroke="#fff" strokeWidth="2.6" /></g>, 21],
 };
 

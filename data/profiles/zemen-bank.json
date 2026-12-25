@@ -1,0 +1,852 @@
+{
+ "id": "zemen-bank",
+ "name_en": "Zemen Bank S.C.",
+ "name_am": "ዘመን ባንክ",
+ "aliases": [
+  "Zemen"
+ ],
+ "sector": "Banking",
+ "tax_list_no": 37,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Zemen Bank Share Company",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ዘመን ባንክ",
+   "sources": [
+    {
+     "title": "Zemen Bank annual report 2025 (logo on the cover)",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/2025.pdf",
+     "published": "2026-04",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company, privately owned",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "17 June 2008. It opened on 2 October 2008",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Registration",
+   "value": "Commercial registration MT/AA/3/0052748/2014; bank licence LBB/010/2008",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "zemenbank.com",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Commercial bank",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Services",
+   "value": "Deposits, loans, ATMs and digital banking",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owners",
+   "value": "10,755 shareholders. No single shareholder controls the bank",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief executive",
+   "value": "Dereje Zebene Kelile",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Board",
+   "value": "Enye Bemir Kidanu (chairperson), Sewale Abate Ayalew (deputy), Abera Abegaz Eshete, Dawit Ergetu Tessema, Emawayish Addisu Hagos, Ermias Eshetu Geletew, National Insurance Company of Ethiopia (represented by Sangeorge Dessalegn), Tilaye Kassahun Ayen and Wondwossen Mulugeta Gewe",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "32-storey tower on Ras Abebe Aregay Street, Lideta, Addis Ababa",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Branches",
+   "value": "142 (July 2026)",
+   "sources": [
+    {
+     "title": "Zemen Bank press release",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/07/Zemen-Bank-Records-Over-ETB-10-Billion-in-Profit-27-07-26.pdf",
+     "published": "2026-07-27",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff",
+   "value": "1,877 permanent (June 2025)",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Total assets",
+   "value": "116 billion birr (June 2026)",
+   "sources": [
+    {
+     "title": "Zemen Bank website, 2025/26 results",
+     "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+     "published": "2026-10-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Total income, 2025/26",
+   "value": "17.9 billion birr",
+   "sources": [
+    {
+     "title": "Zemen Bank website, 2025/26 results",
+     "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+     "published": "2026-10-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Net profit, 2025/26",
+   "value": "6.75 billion birr",
+   "sources": [
+    {
+     "title": "Zemen Bank website, 2025/26 results",
+     "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+     "published": "2026-10-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Paid-up capital",
+   "value": "14.3 billion birr",
+   "sources": [
+    {
+     "title": "Zemen Bank website, 2025/26 results",
+     "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+     "published": "2026-10-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share",
+   "value": "1.75% of bank deposits, 2.39% of loans and 4.65% of profit in Ethiopia (2024)",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Latest news",
+   "value": "Published its 2025/26 results in October 2026: assets reached 116 billion birr",
+   "sources": [
+    {
+     "title": "Zemen Bank website, 2025/26 results",
+     "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+     "published": "2026-10-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Five posts in Wolkite",
+   "value": "Closed 14 Dec 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/zemen-bank-job-vacancy-2026-5-positions-b96ff604",
+     "published": "2026-12",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Court cases, total",
+   "value": "Could cost up to 814.6 million birr (2025). Of this, 516 million is about dividend tax",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Tax cases",
+   "value": "Disputes with the Ministry of Revenues over dividend tax (364.3 million and 151.9 million birr), VAT on service charges (98.3 million) and profit tax (86.8 million). All pending in April 2026",
+   "sources": [
+    {
+     "title": "Zemen Bank prospectus",
+     "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+     "published": "2026-04-15",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Compared with bigger private banks",
+   "value": "Its 116 billion birr of assets compares with 624.0 billion at Awash Bank and 349.7 billion at Dashen Bank (see their profiles)",
+   "sources": [
+    {
+     "title": "Zemen Bank website, 2025/26 results",
+     "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+     "published": "2026-10-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Profit before tax, 2025/26",
+   "versions": [
+    {
+     "value": "9.97 billion birr, October 2026",
+     "source": {
+      "title": "Zemen Bank website, 2025/26 results",
+      "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+      "published": "2026-10-07",
+      "read_on": "2026-12-25",
+      "type": "company website"
+     }
+    },
+    {
+     "value": "10.2 billion birr, before audit, July 2026",
+     "source": {
+      "title": "Zemen Bank press release",
+      "url": "https://zemenbank.com/wp-content/uploads/2026/07/Zemen-Bank-Records-Over-ETB-10-Billion-in-Profit-27-07-26.pdf",
+      "published": "2026-07-27",
+      "read_on": "2026-12-25",
+      "type": "company filing"
+     }
+    }
+   ],
+   "note": "The October figure is the later one."
+  }
+ ],
+ "not_found": [
+  "The largest single shareholder",
+  "Results of the tax cases after April 2026"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 25,
+  "fields_not_found": 2,
+  "conflicts": 1,
+  "sources": 6,
+  "common_found": 19,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Zemen Bank Share Company",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ዘመን ባንክ",
+     "sources": [
+      {
+       "title": "Zemen Bank annual report 2025 (logo on the cover)",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/2025.pdf",
+       "published": "2026-04",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company, privately owned",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "17 June 2008. It opened on 2 October 2008",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Commercial bank",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Services",
+     "value": "Deposits, loans, ATMs and digital banking",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owners",
+     "value": "10,755 shareholders. No single shareholder controls the bank",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief executive",
+     "value": "Dereje Zebene Kelile",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "found",
+   "items": [
+    {
+     "label": "Board",
+     "value": "Enye Bemir Kidanu (chairperson), Sewale Abate Ayalew (deputy), Abera Abegaz Eshete, Dawit Ergetu Tessema, Emawayish Addisu Hagos, Ermias Eshetu Geletew, National Insurance Company of Ethiopia (represented by Sangeorge Dessalegn), Tilaye Kassahun Ayen and Wondwossen Mulugeta Gewe",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "32-storey tower on Ras Abebe Aregay Street, Lideta, Addis Ababa",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Branches",
+     "value": "142 (July 2026)",
+     "sources": [
+      {
+       "title": "Zemen Bank press release",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/07/Zemen-Bank-Records-Over-ETB-10-Billion-in-Profit-27-07-26.pdf",
+       "published": "2026-07-27",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "1,877 permanent (June 2025)",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Total assets",
+     "value": "116 billion birr (June 2026)",
+     "sources": [
+      {
+       "title": "Zemen Bank website, 2025/26 results",
+       "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+       "published": "2026-10-07",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Total income, 2025/26",
+     "value": "17.9 billion birr",
+     "sources": [
+      {
+       "title": "Zemen Bank website, 2025/26 results",
+       "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+       "published": "2026-10-07",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "1.75% of bank deposits, 2.39% of loans and 4.65% of profit in Ethiopia (2024)",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Latest news",
+     "value": "Published its 2025/26 results in October 2026: assets reached 116 billion birr",
+     "sources": [
+      {
+       "title": "Zemen Bank website, 2025/26 results",
+       "url": "https://zemenbank.com/zemen-bank-2025-26-financial-performance-profit-assets/",
+       "published": "2026-10-07",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Five posts in Wolkite",
+     "value": "Closed 14 Dec 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/zemen-bank-job-vacancy-2026-5-positions-b96ff604",
+       "published": "2026-12",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Court cases, total",
+     "value": "Could cost up to 814.6 million birr (2025). Of this, 516 million is about dividend tax",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Tax cases",
+     "value": "Disputes with the Ministry of Revenues over dividend tax (364.3 million and 151.9 million birr), VAT on service charges (98.3 million) and profit tax (86.8 million). All pending in April 2026",
+     "sources": [
+      {
+       "title": "Zemen Bank prospectus",
+       "url": "https://zemenbank.com/wp-content/uploads/2026/04/Prospectus-ZemenBank-2.pdf",
+       "published": "2026-04-15",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/zemen-bank.png",
+  "image_url": "https://zemenbank.com/wp-content/uploads/2026/04/2025.pdf",
+  "source": {
+   "title": "Zemen Bank annual report 2025",
+   "url": "https://zemenbank.com/wp-content/uploads/2026/04/2025.pdf",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": "Taken from the cover of its annual report"
+ }
+}

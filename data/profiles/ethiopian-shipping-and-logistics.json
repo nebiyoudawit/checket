@@ -1,0 +1,1005 @@
+{
+ "id": "ethiopian-shipping-and-logistics",
+ "name_en": "Ethiopian Shipping and Logistics (ESL)",
+ "name_am": "የኢትዮጵያ የባሕር ትራንስፖርትና ሎጂስቲክስ",
+ "aliases": [
+  "ESL",
+  "ESLSE",
+  "Ethiopian Shipping Lines",
+  "Ethiopian Shipping and Logistics Services Enterprise",
+  "Comet Transport"
+ ],
+ "sector": "Transport and logistics",
+ "tax_list_no": 17,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Ethiopian Shipping and Logistics",
+   "sources": [
+    {
+     "title": "ESL website, home page",
+     "url": "https://www.eslse.et/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "የኢትዮጵያ የባሕር ትራንስፖርትና ሎጂስቲክስ",
+   "sources": [
+    {
+     "title": "ESL website, home page",
+     "url": "https://www.eslse.et/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Fana Media Corporation",
+     "url": "https://www.fanamc.com/archives/319745",
+     "published": "2026-07-30",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Government-owned enterprise",
+   "sources": [
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "Set up in its present form by Council of Ministers Regulation 255/2011, which merged Ethiopian Shipping Lines, the Maritime and Transit Services Enterprise and the Dry Port Enterprise",
+   "sources": [
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "eslse.et",
+   "sources": [
+    {
+     "title": "ESL website, home page",
+     "url": "https://www.eslse.et/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Carries sea freight and runs inland transport, dry ports and customs transit for Ethiopia's imports and exports",
+   "sources": [
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Services",
+   "value": "Sea transport, trucking, sea port and dry port services",
+   "sources": [
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner",
+   "value": "The Government of Ethiopia",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Parent",
+   "value": "Ethiopian Investment Holdings, the state's investment company",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/52914/",
+     "published": "2026-09-19",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief executive in July 2026",
+   "value": "Abdulber Shemsu, appointed in October 2025",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/30/ethiopian-shipping-posts-record-profit-despite-regional-security-disruptions/",
+     "published": "2026-07-30",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/05/esl-advances-fleet-expansion-with-china-mission-to-accelerate-vessel-procurement/",
+     "published": "2026-07-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Board",
+   "value": "Birhanu Tsegaye (chair), Denge Boru (vice-chair), Takele Uma, Abdu Jemal, Getnet Melak, Yonas Estifanos, Ameha Getachew and Mahdi Jemal",
+   "sources": [
+    {
+     "title": "ESL website, Board of members",
+     "url": "https://www.eslse.et/board_of_members.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Earlier board chair",
+   "value": "Ahmed Shide, in August 2025",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2025/08/10/esl-board-approves-major-capital-increase-to-boost-operations/",
+     "published": "2025-08-10",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Ras Mekonen Street, Leghar, behind the Ethiopian Insurance Corporation headquarters, Addis Ababa",
+   "sources": [
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Branches",
+   "value": "Main branches at Djibouti, Modjo and Kality; others in Mekelle, Dire Dawa, Kombolcha, Semera and Gelan; a maritime training institute at Babogaya, Bishoftu",
+   "sources": [
+    {
+     "title": "ESL website, Overview",
+     "url": "https://www.eslse.et/overview.php",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Fleet",
+   "value": "10 multipurpose ships, about 90,000 tonnes in all",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/05/esl-advances-fleet-expansion-with-china-mission-to-accelerate-vessel-procurement/",
+     "published": "2026-07-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Dry ports",
+   "value": "Eight",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Revenue, 2025/26",
+   "value": "157.2 billion birr",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Fana Media Corporation",
+     "url": "https://www.fanamc.com/archives/319745",
+     "published": "2026-07-30",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Net profit, 2025/26",
+   "value": "25.4 billion birr, before audit. The target was 17.5 billion",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/30/ethiopian-shipping-posts-record-profit-despite-regional-security-disruptions/",
+     "published": "2026-07-30",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Foreign currency earned, 2025/26",
+   "value": "US$551 million",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/30/ethiopian-shipping-posts-record-profit-despite-regional-security-disruptions/",
+     "published": "2026-07-30",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share",
+   "value": "Its own ships carry about 7% of Ethiopia's international cargo. It handles 94% of containerised imports under the multimodal system",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Capital increase",
+   "value": "Raised from 20 billion to 200 billion birr in August 2025",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2025/08/10/esl-board-approves-major-capital-increase-to-boost-operations/",
+     "published": "2025-08-10",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Fleet plan",
+   "value": "Wants 16 more ships. A team led by the chief executive went to China in July 2026 to talk to suppliers",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+     "published": "2026-08-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/05/esl-advances-fleet-expansion-with-china-mission-to-accelerate-vessel-procurement/",
+     "published": "2026-07-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Latest news",
+   "value": "Signed a cooperation agreement with Safaricom Ethiopia in November 2026",
+   "sources": [
+    {
+     "title": "TechAfrica News",
+     "url": "https://techafricanews.com/2026/11/10/safaricom-ethiopia-partners-ethiopian-shipping-logistics-strengthen-trade-ecosystem/",
+     "published": "2026-11-10",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Second cook, mess man and laundry man",
+   "value": "Closed 2 Oct 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/eslse-job-vacancy-2026-3-positions-55ca0e0d",
+     "published": "2026-10",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Audit findings, 2024/25",
+   "value": "Auditors found 375 containers listed as active although damaged or lost, 10 trucks sharing the same plates, and inventory overstated by 135.5 million birr",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/52914/",
+     "published": "2026-09-19",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Trading risks",
+   "value": "One ship was grounded for more than four months; fuel shortages and regional conflict also hurt operations",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/07/30/ethiopian-shipping-posts-record-profit-despite-regional-security-disruptions/",
+     "published": "2026-07-30",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other government-owned platinum taxpayers",
+   "value": "Ethiopian Airlines, Ethio telecom and Commercial Bank of Ethiopia",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Chief executive",
+   "versions": [
+    {
+     "value": "Abdulber Shemsu (July and August 2026)",
+     "source": {
+      "title": "Addis Fortune",
+      "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+      "published": "2026-08-01",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    },
+    {
+     "value": "Sahrew Kebede (November 2026)",
+     "source": {
+      "title": "TechAfrica News",
+      "url": "https://techafricanews.com/2026/11/10/safaricom-ethiopia-partners-ethiopian-shipping-logistics-strengthen-trade-ecosystem/",
+      "published": "2026-11-10",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "The November report names a different chief executive. No announcement of a change was found, so it could be a new leader or a mistake in that report."
+  }
+ ],
+ "not_found": [
+  "Number of staff",
+  "Court cases",
+  "A job advert that is still open",
+  "Amount of tax paid"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 28,
+  "fields_not_found": 4,
+  "conflicts": 1,
+  "sources": 12,
+  "common_found": 19,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Ethiopian Shipping and Logistics",
+     "sources": [
+      {
+       "title": "ESL website, home page",
+       "url": "https://www.eslse.et/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "የኢትዮጵያ የባሕር ትራንስፖርትና ሎጂስቲክስ",
+     "sources": [
+      {
+       "title": "ESL website, home page",
+       "url": "https://www.eslse.et/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Fana Media Corporation",
+       "url": "https://www.fanamc.com/archives/319745",
+       "published": "2026-07-30",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Government-owned enterprise",
+     "sources": [
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+       "published": "2026-08-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "Set up in its present form by Council of Ministers Regulation 255/2011, which merged Ethiopian Shipping Lines, the Maritime and Transit Services Enterprise and the Dry Port Enterprise",
+     "sources": [
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Carries sea freight and runs inland transport, dry ports and customs transit for Ethiopia's imports and exports",
+     "sources": [
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Services",
+     "value": "Sea transport, trucking, sea port and dry port services",
+     "sources": [
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "The Government of Ethiopia",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+       "published": "2026-08-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Parent",
+     "value": "Ethiopian Investment Holdings, the state's investment company",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/52914/",
+       "published": "2026-09-19",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Chief executive",
+     "value": "Abdulber Shemsu (July and August 2026)",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+       "published": "2026-08-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Chief executive",
+     "value": "Sahrew Kebede (November 2026)",
+     "sources": [
+      {
+       "title": "TechAfrica News",
+       "url": "https://techafricanews.com/2026/11/10/safaricom-ethiopia-partners-ethiopian-shipping-logistics-strengthen-trade-ecosystem/",
+       "published": "2026-11-10",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "found",
+   "items": [
+    {
+     "label": "Board",
+     "value": "Birhanu Tsegaye (chair), Denge Boru (vice-chair), Takele Uma, Abdu Jemal, Getnet Melak, Yonas Estifanos, Ameha Getachew and Mahdi Jemal",
+     "sources": [
+      {
+       "title": "ESL website, Board of members",
+       "url": "https://www.eslse.et/board_of_members.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Ras Mekonen Street, Leghar, behind the Ethiopian Insurance Corporation headquarters, Addis Ababa",
+     "sources": [
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Branches",
+     "value": "Main branches at Djibouti, Modjo and Kality; others in Mekelle, Dire Dawa, Kombolcha, Semera and Gelan; a maritime training institute at Babogaya, Bishoftu",
+     "sources": [
+      {
+       "title": "ESL website, Overview",
+       "url": "https://www.eslse.et/overview.php",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Fleet",
+     "value": "10 multipurpose ships, about 90,000 tonnes in all",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+       "published": "2026-08-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/07/05/esl-advances-fleet-expansion-with-china-mission-to-accelerate-vessel-procurement/",
+       "published": "2026-07-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Revenue, 2025/26",
+     "value": "157.2 billion birr",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+       "published": "2026-08-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Fana Media Corporation",
+       "url": "https://www.fanamc.com/archives/319745",
+       "published": "2026-07-30",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "Its own ships carry about 7% of Ethiopia's international cargo. It handles 94% of containerised imports under the multimodal system",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/shipping-lines-charts-biggest-ever-fleet-plan-after-buying-none-planned-for-the-year",
+       "published": "2026-08-01",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Latest news",
+     "value": "Signed a cooperation agreement with Safaricom Ethiopia in November 2026",
+     "sources": [
+      {
+       "title": "TechAfrica News",
+       "url": "https://techafricanews.com/2026/11/10/safaricom-ethiopia-partners-ethiopian-shipping-logistics-strengthen-trade-ecosystem/",
+       "published": "2026-11-10",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Second cook, mess man and laundry man",
+     "value": "Closed 2 Oct 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/eslse-job-vacancy-2026-3-positions-55ca0e0d",
+       "published": "2026-10",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Audit findings, 2024/25",
+     "value": "Auditors found 375 containers listed as active although damaged or lost, 10 trucks sharing the same plates, and inventory overstated by 135.5 million birr",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/52914/",
+       "published": "2026-09-19",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Trading risks",
+     "value": "One ship was grounded for more than four months; fuel shortages and regional conflict also hurt operations",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/07/30/ethiopian-shipping-posts-record-profit-despite-regional-security-disruptions/",
+       "published": "2026-07-30",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/ethiopian-shipping-and-logistics.png",
+  "image_url": "https://www.eslse.et/img/ethiopian_logo.jpg",
+  "source": {
+   "title": "ESL website",
+   "url": "https://www.eslse.et/",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

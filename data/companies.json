@@ -231,5 +231,102 @@
   "notFound": 6,
   "logo": "/logos/lemi-national-cement.png",
   "logoOn": "light"
+ },
+ {
+  "id": "ethiopian-shipping-and-logistics",
+  "name": "Ethiopian Shipping and Logistics (ESL)",
+  "nameAm": "የኢትዮጵያ የባሕር ትራንስፖርትና ሎጂስቲክስ",
+  "aliases": [
+   "ESL",
+   "ESLSE",
+   "Ethiopian Shipping Lines",
+   "Ethiopian Shipping and Logistics Services Enterprise",
+   "Comet Transport"
+  ],
+  "sector": "Transport and logistics",
+  "facts": 28,
+  "sources": 12,
+  "notFound": 4,
+  "logo": "/logos/ethiopian-shipping-and-logistics.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "awash-bank",
+  "name": "Awash Bank S.C.",
+  "nameAm": "አዋሽ ባንክ",
+  "aliases": [
+   "Awash",
+   "Awash International Bank",
+   "AIB",
+   "AWAB"
+  ],
+  "sector": "Banking",
+  "facts": 28,
+  "sources": 9,
+  "notFound": 2,
+  "logo": "/logos/awash-bank.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "dashen-bank",
+  "name": "Dashen Bank S.C.",
+  "nameAm": "ዳሸን ባንክ",
+  "aliases": [
+   "Dashen Bank",
+   "Dashen"
+  ],
+  "sector": "Banking",
+  "facts": 28,
+  "sources": 8,
+  "notFound": 2,
+  "logo": "/logos/dashen-bank.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "zemen-bank",
+  "name": "Zemen Bank S.C.",
+  "nameAm": "ዘመን ባንክ",
+  "aliases": [
+   "Zemen"
+  ],
+  "sector": "Banking",
+  "facts": 25,
+  "sources": 6,
+  "notFound": 2,
+  "logo": "/logos/zemen-bank.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "safaricom-ethiopia",
+  "name": "Safaricom Telecommunications Ethiopia PLC (Safaricom Ethiopia)",
+  "nameAm": "ሳፋሪኮም ኢትዮጵያ",
+  "aliases": [
+   "Safaricom",
+   "Safaricom Ethiopia",
+   "M-PESA Ethiopia"
+  ],
+  "sector": "Telecoms",
+  "facts": 24,
+  "sources": 13,
+  "notFound": 4,
+  "logo": "/logos/safaricom-ethiopia.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "national-cement",
+  "name": "National Cement S.C.",
+  "nameAm": "ናሽናል ሲሚንቶ",
+  "aliases": [
+   "National Cement",
+   "NCSC",
+   "Dire Dawa Cement",
+   "Dire Dawa Cement and Limestone Factory"
+  ],
+  "sector": "Cement",
+  "facts": 28,
+  "sources": 12,
+  "notFound": 5,
+  "logo": "/logos/national-cement.png",
+  "logoOn": "light"
  }
 ]

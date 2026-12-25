@@ -1,0 +1,945 @@
+{
+ "id": "dashen-bank",
+ "name_en": "Dashen Bank S.C.",
+ "name_am": "ዳሸን ባንክ",
+ "aliases": [
+  "Dashen Bank",
+  "Dashen"
+ ],
+ "sector": "Banking",
+ "tax_list_no": 15,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Dashen Bank Share Company",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ዳሸን ባንክ",
+   "sources": [
+    {
+     "title": "Dashen Bank website",
+     "url": "https://dashenbanksc.com/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company, privately owned",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "20 September 1995, by eleven shareholders. It opened in 1996 with eleven branches",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "dashenbanksc.com",
+   "sources": [
+    {
+     "title": "Dashen Bank website",
+     "url": "https://dashenbanksc.com/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Not the same as",
+   "value": "Dashen Brewery, which is a separate company with a similar name",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Commercial bank",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Services",
+   "value": "Deposits, loans, card payments, digital banking and international money transfers",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owners",
+   "value": "4,937 shareholders in the December 2025 prospectus",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief executive",
+   "value": "Asfaw Alemu Tessema, since May 2015",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Board",
+   "value": "Dulla Mekonnen Mosissa (chairman), Abebe Teklu G/Selassie, Saeed Ahmed Hassen, Rahel Werede Amdebirhan, Negussie Demie Buta, Akalewold Admasu G/Mariam, Eyerus Teni Bonger, Million Assefa Mersha and Esete Leulseged Teferi (June 2026)",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Sudan Street, Addis Ababa",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Branches",
+   "value": "909 (June 2026)",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff",
+   "value": "11,230 permanent, and 19,001 counting contract workers (June 2026)",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Total assets",
+   "value": "349.7 billion birr (June 2026)",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Deposits",
+   "value": "280.0 billion birr (June 2026)",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Total income, 2025/26",
+   "value": "46.9 billion birr",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Profit before tax, 2025/26",
+   "value": "15.2 billion birr, up from 6.7 billion the year before",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/11/01/dashen-banks-profit-more-than-doubles-to-15-2-billion-birr/",
+     "published": "2026-11-01",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Net profit, 2025/26",
+   "value": "11.8 billion birr",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share",
+   "value": "11.4% of deposits, 10.5% of loans and 11.0% of assets among 28 private banks, not counting state-owned banks (June 2024). Third largest private bank",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Share sale",
+   "value": "Offered existing shareholders 6.4 billion birr of new shares in December 2025, before a planned stock exchange listing",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2025/12/25/dashen-launches-6-4-billion-birr-rights-offer-ahead-of-esx-listing/",
+     "published": "2025-12-25",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Latest news",
+   "value": "Named Ethiopia's Bank of the Year by The Banker for the 16th time, December 2026",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/dashen-bank-named-ethiopias-bank-of-the-year-for-16th-time-by-the-banker/",
+     "published": "2026-12",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Control room operator and cash attendants",
+   "value": "Open until 31 Dec 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/dashen-bank-job-vacancy-2026-multiple-positions-6aa32e70",
+     "published": "2026-12",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Bank of the Year",
+   "value": "Won 16 times, according to Ethiopian Business Review",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/dashen-bank-named-ethiopias-bank-of-the-year-for-16th-time-by-the-banker/",
+     "published": "2026-12",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Court cases, total",
+   "value": "Could cost up to 869 million birr at 30 June 2026. Of this, 521 million is tax assessments",
+   "sources": [
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Ethiopian Roads Authority case",
+   "value": "The authority is suing for 180 million birr over a guarantee the bank gave for a contractor. The bank itself rates its chance of losing as high",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Dashen Bank annual report 2025/26",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+     "published": "2026-10-30",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Tax cases",
+   "value": "Disputes with the Ministry of Revenues over dividend tax (first set at 458 million birr, cut to 334 million on appeal) and VAT (278 million claimed). Status as of December 2025",
+   "sources": [
+    {
+     "title": "Dashen Bank rights offer prospectus",
+     "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+     "published": "2025-12-24",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "not_found": [
+  "The largest single shareholder",
+  "Results of the tax cases heard after October 2025"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 28,
+  "fields_not_found": 2,
+  "conflicts": 0,
+  "sources": 8,
+  "common_found": 19,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Dashen Bank Share Company",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ዳሸን ባንክ",
+     "sources": [
+      {
+       "title": "Dashen Bank website",
+       "url": "https://dashenbanksc.com/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company, privately owned",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "20 September 1995, by eleven shareholders. It opened in 1996 with eleven branches",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Commercial bank",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Services",
+     "value": "Deposits, loans, card payments, digital banking and international money transfers",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owners",
+     "value": "4,937 shareholders in the December 2025 prospectus",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief executive",
+     "value": "Asfaw Alemu Tessema, since May 2015",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "found",
+   "items": [
+    {
+     "label": "Board",
+     "value": "Dulla Mekonnen Mosissa (chairman), Abebe Teklu G/Selassie, Saeed Ahmed Hassen, Rahel Werede Amdebirhan, Negussie Demie Buta, Akalewold Admasu G/Mariam, Eyerus Teni Bonger, Million Assefa Mersha and Esete Leulseged Teferi (June 2026)",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Sudan Street, Addis Ababa",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Branches",
+     "value": "909 (June 2026)",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "11,230 permanent, and 19,001 counting contract workers (June 2026)",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Total assets",
+     "value": "349.7 billion birr (June 2026)",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Total income, 2025/26",
+     "value": "46.9 billion birr",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "11.4% of deposits, 10.5% of loans and 11.0% of assets among 28 private banks, not counting state-owned banks (June 2024). Third largest private bank",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Latest news",
+     "value": "Named Ethiopia's Bank of the Year by The Banker for the 16th time, December 2026",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/dashen-bank-named-ethiopias-bank-of-the-year-for-16th-time-by-the-banker/",
+       "published": "2026-12",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Control room operator and cash attendants",
+     "value": "Open until 31 Dec 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/dashen-bank-job-vacancy-2026-multiple-positions-6aa32e70",
+       "published": "2026-12",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Court cases, total",
+     "value": "Could cost up to 869 million birr at 30 June 2026. Of this, 521 million is tax assessments",
+     "sources": [
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Ethiopian Roads Authority case",
+     "value": "The authority is suing for 180 million birr over a guarantee the bank gave for a contractor. The bank itself rates its chance of losing as high",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Dashen Bank annual report 2025/26",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+       "published": "2026-10-30",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Tax cases",
+     "value": "Disputes with the Ministry of Revenues over dividend tax (first set at 458 million birr, cut to 334 million on appeal) and VAT (278 million claimed). Status as of December 2025",
+     "sources": [
+      {
+       "title": "Dashen Bank rights offer prospectus",
+       "url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-S.C.-Prospectus-12.24.2025_compressed.pdf",
+       "published": "2025-12-24",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/dashen-bank.png",
+  "image_url": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-Logo-Addis-Ababa-Ethiopia.png",
+  "source": {
+   "title": "Dashen Bank website",
+   "url": "https://dashenbanksc.com/",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

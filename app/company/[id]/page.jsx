@@ -20,7 +20,7 @@ export async function generateMetadata({ params }) {
 }
 
 // "10.33 billion birr, up 33.1%" → a large part and a small part.
-const split = (v) => { const m = v.match(/^(.*?)(?:, | \(|; )(.*)$/); return m ? [m[1], m[2].replace(/\)$/, '')] : [v, '']; };
+const split = (v) => { const m = v.match(/^(.*?)(?:, | \(|; |\. )(.*)$/); return m ? [m[1], m[2].includes('(') ? m[2] : m[2].replace(/\)$/, '')] : [v, '']; };
 
 const Rows = ({ facts }) => facts.map((f) => <Fact key={f.field + f.value} label={f.field} value={f.value} sources={f.sources} />);
 
@@ -71,7 +71,7 @@ export default async function Company({ params }) {
           <section className="stats">
             {stats.map((s) => {
               const [main, extra] = split(s.value);
-              return <div key={s.label}><span className="flabel">{s.label}</span><strong>{main}</strong>{extra && <span className="extra">{extra}</span>}<Sources list={s.sources} /></div>;
+              return <div key={s.label}><span className="flabel">{s.label}</span><strong className={main.length > 40 ? 'long' : undefined}>{main}</strong>{extra && <span className="extra">{extra}</span>}<Sources list={s.sources} /></div>;
             })}
           </section>
         )}
@@ -109,7 +109,7 @@ export default async function Company({ params }) {
 
         <section id="size" className="block wide">
           <h2>How big it is</h2>
-          {pic.sizes.length > 0 && <div className={`sizes of-${pic.sizes.length}`}>{pic.sizes.map((s) => <Size key={s.title} s={s} sources={proof(p, s.from)} />)}</div>}
+          {pic.sizes.length > 0 && <div className={`sizes of-${pic.sizes.length}`}>{pic.sizes.map((s) => <Size key={s.title} s={s} sources={[...proof(p, s.from), ...(s.also ?? []).flatMap(([id, name]) => proof(getProfile(id), [name]))]} />)}</div>}
           {!pic.sizes.length && !alsoSize.length && <p className="nf">Size: not found</p>}
           {alsoSize.length > 0 && <div className="grid"><Rows facts={alsoSize} /></div>}
         </section>
@@ -124,6 +124,7 @@ export default async function Company({ params }) {
               <Rows facts={[...section(p, 3), ...section(p, 4)]} />
               {section(p, 4).length === 0 && <p className="nf">Leaders: not found</p>}
               {field(p, 'owner').status === 'sources_disagree' && <p className="note"><a href="#disagree">Sources disagree about the owner&rsquo;s share</a></p>}
+              {[['top_leader', 'who leads it'], ['board', 'the board']].filter(([k]) => field(p, k).status === 'sources_disagree').map(([k, what]) => <p key={k} className="note"><a href="#disagree">Sources disagree about {what}</a></p>)}
             </Block>
             <Block title="What it makes or sells"><Rows facts={section(p, 2)} /></Block>
           </div>

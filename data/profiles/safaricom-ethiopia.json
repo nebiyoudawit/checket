@@ -1,0 +1,842 @@
+{
+ "id": "safaricom-ethiopia",
+ "name_en": "Safaricom Telecommunications Ethiopia PLC (Safaricom Ethiopia)",
+ "name_am": "ሳፋሪኮም ኢትዮጵያ",
+ "aliases": [
+  "Safaricom",
+  "Safaricom Ethiopia",
+  "M-PESA Ethiopia"
+ ],
+ "sector": "Telecoms",
+ "tax_list_no": 44,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Safaricom Telecommunications Ethiopia PLC",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website, news",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/gpe-board-appoints-ermias-eshetu-as-chairman-of-safaricom-telecommunications-ethiopia",
+     "published": "2025-11-20",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ሳፋሪኮም ኢትዮጵያ",
+   "sources": [
+    {
+     "title": "Fana Television on Telegram",
+     "url": "https://t.me/fanatelevision/105045",
+     "published": "2026-03-10",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Private limited company (PLC)",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website, news",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/gpe-board-appoints-ermias-eshetu-as-chairman-of-safaricom-telecommunications-ethiopia",
+     "published": "2025-11-20",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "Received its telecom licence on 9 July 2021",
+   "sources": [
+    {
+     "title": "Tech-ish",
+     "url": "https://tech-ish.com/2026/09/14/safaricom-ethiopia-passes-15-million-subscribers-five-years-after-getting-its-licence/",
+     "published": "2026-09-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "safaricom.et",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website",
+     "url": "https://www.safaricom.et/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Mobile phone and internet network, the private rival to Ethio telecom",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website",
+     "url": "https://www.safaricom.et/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Safaricom Ethiopia website, FY26 results",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+     "published": "2026-05-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Mobile calls and data, 4G, and M-PESA mobile money",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website",
+     "url": "https://www.safaricom.et/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Safaricom Ethiopia website, FY26 results",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+     "published": "2026-05-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Main owner",
+   "value": "Safaricom of Kenya, 54.09% (September 2026)",
+   "sources": [
+    {
+     "title": "Business Daily Africa",
+     "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/safaricom-stake-in-ethiopia-unit-falls-to-54pc-5661436",
+     "published": "2026-11-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Other owners",
+   "value": "Sumitomo 23.5%, British International Investment 9.5%, IFC 6.81% and Vodacom 6.02% (May 2026)",
+   "sources": [
+    {
+     "title": "TechTrends KE",
+     "url": "https://techtrendske.co.ke/2026/05/14/safaricom-ethiopia-stake-increase-2026/",
+     "published": "2026-05-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chief executive",
+   "value": "Wim Vanhelleputte",
+   "sources": [
+    {
+     "title": "Tech-ish",
+     "url": "https://tech-ish.com/2026/09/14/safaricom-ethiopia-passes-15-million-subscribers-five-years-after-getting-its-licence/",
+     "published": "2026-09-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Advisory board chairman",
+   "value": "Ermias Eshetu, since 10 November 2025. The other members were not found",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website, news",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/gpe-board-appoints-ermias-eshetu-as-chairman-of-safaricom-telecommunications-ethiopia",
+     "published": "2025-11-20",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Piassa, Addis Ababa. It moved there in late 2026",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/safaricom-ethiopia-moves-into-new-headquarters-in-piassa/",
+     "published": "2026-12-03",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Network sites",
+   "value": "3,624 (September 2026)",
+   "sources": [
+    {
+     "title": "Tech-ish",
+     "url": "https://tech-ish.com/2026/11/06/safaricom-ethiopia-break-even-currency-losses/",
+     "published": "2026-11-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Customers",
+   "value": "15.43 million active over 90 days (September 2026)",
+   "sources": [
+    {
+     "title": "Techweez",
+     "url": "https://techweez.com/2026/11/05/safaricom-h1-2026-financial-results/",
+     "published": "2026-11-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Service revenue, year to March 2026",
+   "value": "15.9 billion birr, up 130.9%",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website, FY26 results",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+     "published": "2026-05-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Population covered",
+   "value": "59% (March 2026)",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website, FY26 results",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+     "published": "2026-05-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "M-PESA customers",
+   "value": "5.18 million active over three months (September 2026), down from 5.69 million in June",
+   "sources": [
+    {
+     "title": "Tech-ish",
+     "url": "https://tech-ish.com/2026/11/06/safaricom-ethiopia-break-even-currency-losses/",
+     "published": "2026-11-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Money invested so far",
+   "value": "US$2.6 billion (May 2026)",
+   "sources": [
+    {
+     "title": "Safaricom Ethiopia website, FY26 results",
+     "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+     "published": "2026-05-07",
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Price rises",
+   "value": "Raised prices by 20% to 82% in December 2025, which drew public complaints",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2025/12/28/safaricom-ethiopia-faces-backlash-over-sharp-data-price-hike/",
+     "published": "2025-12-28",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Latest news",
+   "value": "Moved into its new headquarters in Piassa, reported 3 December 2026",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review",
+     "url": "https://ethiopianbusinessreview.net/safaricom-ethiopia-moves-into-new-headquarters-in-piassa/",
+     "published": "2026-12-03",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Five jobs",
+   "value": "Posted 7 Dec 2026. The advert writes the closing date as 12/10/2026, which is unclear",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/safaricom-ethiopia-job-vacancy-2026-5-positions-683145db",
+     "published": "2026-12-07",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Still losing money",
+   "value": "Net loss of 8.8 billion Kenyan shillings in the six months to September 2026, 43.2% smaller than a year earlier",
+   "sources": [
+    {
+     "title": "Techweez",
+     "url": "https://techweez.com/2026/11/05/safaricom-h1-2026-financial-results/",
+     "published": "2026-11-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Currency losses",
+   "value": "1.07 billion Kenyan shillings in the six months to September 2026, down from 9.39 billion a year earlier",
+   "sources": [
+    {
+     "title": "Tech-ish",
+     "url": "https://tech-ish.com/2026/11/06/safaricom-ethiopia-break-even-currency-losses/",
+     "published": "2026-11-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "not_found": [
+  "Number of staff",
+  "Market share as a percentage",
+  "Full list of board members",
+  "Court cases"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 24,
+  "fields_not_found": 4,
+  "conflicts": 0,
+  "sources": 13,
+  "common_found": 18,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Safaricom Telecommunications Ethiopia PLC",
+     "sources": [
+      {
+       "title": "Safaricom Ethiopia website, news",
+       "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/gpe-board-appoints-ermias-eshetu-as-chairman-of-safaricom-telecommunications-ethiopia",
+       "published": "2025-11-20",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ሳፋሪኮም ኢትዮጵያ",
+     "sources": [
+      {
+       "title": "Fana Television on Telegram",
+       "url": "https://t.me/fanatelevision/105045",
+       "published": "2026-03-10",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Private limited company (PLC)",
+     "sources": [
+      {
+       "title": "Safaricom Ethiopia website, news",
+       "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/gpe-board-appoints-ermias-eshetu-as-chairman-of-safaricom-telecommunications-ethiopia",
+       "published": "2025-11-20",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "Received its telecom licence on 9 July 2021",
+     "sources": [
+      {
+       "title": "Tech-ish",
+       "url": "https://tech-ish.com/2026/09/14/safaricom-ethiopia-passes-15-million-subscribers-five-years-after-getting-its-licence/",
+       "published": "2026-09-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Mobile phone and internet network, the private rival to Ethio telecom",
+     "sources": [
+      {
+       "title": "Safaricom Ethiopia website",
+       "url": "https://www.safaricom.et/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Safaricom Ethiopia website, FY26 results",
+       "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+       "published": "2026-05-07",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Mobile calls and data, 4G, and M-PESA mobile money",
+     "sources": [
+      {
+       "title": "Safaricom Ethiopia website",
+       "url": "https://www.safaricom.et/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Safaricom Ethiopia website, FY26 results",
+       "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+       "published": "2026-05-07",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main owner",
+     "value": "Safaricom of Kenya, 54.09% (September 2026)",
+     "sources": [
+      {
+       "title": "Business Daily Africa",
+       "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/safaricom-stake-in-ethiopia-unit-falls-to-54pc-5661436",
+       "published": "2026-11-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Other owners",
+     "value": "Sumitomo 23.5%, British International Investment 9.5%, IFC 6.81% and Vodacom 6.02% (May 2026)",
+     "sources": [
+      {
+       "title": "TechTrends KE",
+       "url": "https://techtrendske.co.ke/2026/05/14/safaricom-ethiopia-stake-increase-2026/",
+       "published": "2026-05-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main owner",
+     "value": "Safaricom of Kenya, 54.09% (September 2026)",
+     "sources": [
+      {
+       "title": "Business Daily Africa",
+       "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/safaricom-stake-in-ethiopia-unit-falls-to-54pc-5661436",
+       "published": "2026-11-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chief executive",
+     "value": "Wim Vanhelleputte",
+     "sources": [
+      {
+       "title": "Tech-ish",
+       "url": "https://tech-ish.com/2026/09/14/safaricom-ethiopia-passes-15-million-subscribers-five-years-after-getting-its-licence/",
+       "published": "2026-09-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "found",
+   "items": [
+    {
+     "label": "Advisory board chairman",
+     "value": "Ermias Eshetu, since 10 November 2025. The other members were not found",
+     "sources": [
+      {
+       "title": "Safaricom Ethiopia website, news",
+       "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/gpe-board-appoints-ermias-eshetu-as-chairman-of-safaricom-telecommunications-ethiopia",
+       "published": "2025-11-20",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Piassa, Addis Ababa. It moved there in late 2026",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/safaricom-ethiopia-moves-into-new-headquarters-in-piassa/",
+       "published": "2026-12-03",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Network sites",
+     "value": "3,624 (September 2026)",
+     "sources": [
+      {
+       "title": "Tech-ish",
+       "url": "https://tech-ish.com/2026/11/06/safaricom-ethiopia-break-even-currency-losses/",
+       "published": "2026-11-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Customers",
+     "value": "15.43 million active over 90 days (September 2026)",
+     "sources": [
+      {
+       "title": "Techweez",
+       "url": "https://techweez.com/2026/11/05/safaricom-h1-2026-financial-results/",
+       "published": "2026-11-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Service revenue, year to March 2026",
+     "value": "15.9 billion birr, up 130.9%",
+     "sources": [
+      {
+       "title": "Safaricom Ethiopia website, FY26 results",
+       "url": "https://www.safaricom.et/en/whats-new/latest/news-and-blogs/safaricom-ethiopia-records-1309-service-revenue-growth-in-fy26",
+       "published": "2026-05-07",
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Latest news",
+     "value": "Moved into its new headquarters in Piassa, reported 3 December 2026",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review",
+       "url": "https://ethiopianbusinessreview.net/safaricom-ethiopia-moves-into-new-headquarters-in-piassa/",
+       "published": "2026-12-03",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Five jobs",
+     "value": "Posted 7 Dec 2026. The advert writes the closing date as 12/10/2026, which is unclear",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/safaricom-ethiopia-job-vacancy-2026-5-positions-683145db",
+       "published": "2026-12-07",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Still losing money",
+     "value": "Net loss of 8.8 billion Kenyan shillings in the six months to September 2026, 43.2% smaller than a year earlier",
+     "sources": [
+      {
+       "title": "Techweez",
+       "url": "https://techweez.com/2026/11/05/safaricom-h1-2026-financial-results/",
+       "published": "2026-11-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Currency losses",
+     "value": "1.07 billion Kenyan shillings in the six months to September 2026, down from 9.39 billion a year earlier",
+     "sources": [
+      {
+       "title": "Tech-ish",
+       "url": "https://tech-ish.com/2026/11/06/safaricom-ethiopia-break-even-currency-losses/",
+       "published": "2026-11-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/safaricom-ethiopia.png",
+  "image_url": "https://www.safaricom.et/_next/static/media/navbar-logo.ed0ba58e.png",
+  "source": {
+   "title": "Safaricom Ethiopia website",
+   "url": "https://www.safaricom.et/",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

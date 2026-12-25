@@ -96,6 +96,7 @@ figcaption { margin-top: 8px; font-size: 15px; color: var(--quiet); }
 .badge.large.dark { padding: 26px; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 30px 50px; padding-bottom: 50px; }
 .stats strong { display: block; font: 700 clamp(28px, 3vw, 42px)/1.12 Outfit, sans-serif; letter-spacing: -0.03em; margin: 4px 0 6px; }
+.stats strong.long { font-size: 24px; line-height: 1.25; }
 .extra { display: block; }
 .flabel { display: block; color: var(--quiet); font-size: 16px; }
 .complete { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px 60px; align-items: center; border-top: 1px solid var(--line); padding: 28px 0 22px; }

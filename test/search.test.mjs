@@ -28,3 +28,8 @@ test('listed companies are found, nonsense and empty input are not', () => {
   assert.equal(search(index, 'ethio telecom')[0].kind, 'listed');
   for (const q of ['', '   ', '???', 'zzqxv', '<script>']) assert.deepEqual(search(index, q), [], q);
 });
+
+test('typing only "Dashen" offers the bank and the brewery', () => {
+  const ids = search(index, 'Dashen').map((r) => r.item.id);
+  assert.ok(ids.includes('dashen-bank') && ids.includes('dashen-brewery'));
+});
