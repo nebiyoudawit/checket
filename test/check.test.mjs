@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
 import { findLogo, logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
-import { mentions, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
+import { decide } from '../lib/live/who.mjs';
+import { mentions, provenYear, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
 const PAGE = { url: 'https://news.example/zanta', title: 'Zanta Cement grows', score: 1, date: '2026-05-02',
@@ -65,7 +66,7 @@ test('a slow AI cannot hold the check past its limit', async () => {
   const slow = (prompt, schema, signal) => new Promise((_, no) => signal.addEventListener('abort', () => no(signal.reason)));
   const keep = setInterval(() => {}, 50);
   const t = Date.now();
-  await go({ ask: slow, limit: { names: 0.1, search: 0.2, site: 0.2, read: 0.3, check: 0.4, again: 0.1, end: 0.6 } });
+  await go({ ask: slow, limit: { names: 0.1, who: 0.1, search: 0.2, site: 0.2, read: 0.3, check: 0.4, again: 0.1, end: 0.6 } });
   clearInterval(keep);
   assert.ok(Date.now() - t < 1500);
 });
@@ -260,4 +261,53 @@ test('a board chairman is not the top leader, an executive chairman is', () => {
 
 test('an old risk says when it is from', () => {
   assert.match(combine([fact('risk', 'Risk', 'Short of cash', '2024-06-29')], '2026-12-25')[0].warning, /From 2024/);
+});
+
+const LAW = { url: 'https://ewla.example/about', title: 'Ethiopian Women Lawyers Association (EWLA)', score: 1, text: 'Ethiopian Women Lawyers Association (EWLA) was founded in 1995.' };
+const WILD = { url: 'https://ewnhs.example/about', title: 'Ethiopian Wildlife and Natural History Society', score: 0.9, text: 'Ethiopian Wildlife and Natural History Society, once called EWLA, was founded in 1966.' };
+const org = (full_name, pages, over) => ({ full_name, amharic_name: '', short_name: 'EWLA', line: 'Association', website: '', pages, fits: true, ...over });
+const two = [org('Ethiopian Women Lawyers Association', ['s1']), org('Ethiopian Wildlife and Natural History Society', ['s2'])];
+const founded = (value, page, quote) => ({ key: 'founded', label: 'Founded', value, quote, page });
+const mixed = (orgs, facts) => async (prompt) => {
+  if (prompt.startsWith('Someone in Ethiopia typed "')) return { organisations: orgs };
+  if (prompt.startsWith('Someone')) return { english: '', amharic: '', other_spellings: [] };
+  if (prompt.startsWith('You check')) return allTrue(prompt);
+  return { facts: facts.filter((f) => prompt.includes(`<page id="${f.page}"`)) };
+};
+
+test('a short name that fits two organisations asks, and collects no facts', async () => {
+  const events = [];
+  const p = await go({ name: 'EWLA', search: async () => [LAW, WILD], ask: mixed(two, []), emit: (e) => events.push(e) });
+  assert.deepEqual(p.choose.map((o) => o.name).sort(), ['Ethiopian Wildlife and Natural History Society', 'Ethiopian Women Lawyers Association']);
+  assert.equal(p.facts, 0);
+  assert.equal(events.at(-1).type, 'choose');
+});
+
+test('after the choice, pages of the other organisation are not read', async () => {
+  const p = await go({ name: 'Ethiopian Women Lawyers Association', sure: true, search: async () => [WILD, LAW], ask: mixed([org('Ethiopian Women Lawyers Association', ['s2']), org('Ethiopian Wildlife and Natural History Society', ['s1'])], [founded('1995', 'p1', 'was founded in 1995')]) });
+  assert.deepEqual(p.pages.map((x) => x.url), [LAW.url]);
+  assert.equal(get(p, 'founded').items[0].value, '1995');
+});
+
+test('a full name goes straight on, a shared first word asks', () => {
+  const o = (name, fits = true) => ({ name, amharic: '', short: '', line: '', site: null, urls: [], fits });
+  const banks = [o('Awash Bank'), o('Awash Wine Share Company')];
+  assert.equal(decide('Awash Wine', banks).who.name, 'Awash Wine Share Company');
+  assert.equal(decide('Awash', banks).choose.length, 2);
+  assert.equal(decide('Awash', [o('Awash Wine')], ['AWASH INSURANCE COMPANY SC']).choose.length, 2);
+  assert.equal(decide('Ethio Telecom', [o('Ethio telecom'), o('Safaricom Ethiopia', false)]).who.name, 'Ethio telecom');
+  assert.equal(decide('Awash', banks, [], true).choose, null);
+});
+
+test('founders are not owners, a legal form is not a group, and a date keeps the year it can prove', () => {
+  const page = { text: 'Dashen Bank was established by 11 businessmen and professionals. The bank is a share company.' };
+  assert.match(whyDrop({ key: 'owner', label: 'Owner', value: '11 businessmen and professionals', quote: 'was established by 11 businessmen and professionals' }, page, ['Dashen Bank']), /started it/);
+  assert.match(whyDrop({ key: 'group', label: 'Group', value: 'Share company', quote: 'The bank is a share company' }, page, ['Dashen Bank']), /type of company/);
+  assert.equal(provenYear('September 20, 1995', 'established in September 1995'), '1995');
+  assert.equal(provenYear('September 20, 1995', 'established on September 20, 1995'), 'September 20, 1995');
+});
+
+test('words of a name must stand close together', () => {
+  assert.equal(mentions(`Women in parks. ${'Birds and trees. '.repeat(20)} Lawyers met the association.`, ['Ethiopian Women Lawyers Association']), false);
+  assert.equal(mentions('Habesha Brewery S.C.', ['Habesha Breweries']), true);
 });

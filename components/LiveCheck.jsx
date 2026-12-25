@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import Ropes from './Ropes';
 import { Cell, Fact, Source, Sources } from './Source';
 import { sourceDate } from '../lib/dates.mjs';
@@ -44,6 +45,10 @@ function Profile({ name, common, logo, children }) {
   );
 }
 
+const pick = (name) => `/check?name=${encodeURIComponent(name)}&sure=1`;
+/** Says who the profile is about, and which other organisations have a similar name. */
+const Others = ({ also }) => (also?.length ? <p className="note">Not the one you meant? See {also.map((n, i) => <span key={n}>{i > 0 && ', '}<Link prefetch={false} href={pick(n)}>{n}</Link></span>)}.</p> : null);
+
 function Extras({ profile }) {
   const [all, setAll] = useState(false);
   return (
@@ -63,9 +68,9 @@ function Extras({ profile }) {
   );
 }
 
-export default function LiveCheck({ name }) {
+export default function LiveCheck({ name, sure = false }) {
   const [run, setRun] = useState(0);
-  const [state, setState] = useState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0, common: [], logo: null, done: 0, doing: 'Starting' });
+  const [state, setState] = useState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0, common: [], logo: null, who: null, done: 0, doing: 'Starting' });
   const [end, setEnd] = useState(null);   // { profile } | { off, listed, award } | { error }
   const [seconds, setSeconds] = useState(0);
   const [opened, setOpened] = useState(false);   // false: the threads. true: the profile, still filling in
@@ -75,7 +80,7 @@ export default function LiveCheck({ name }) {
     if (!name) return undefined;
     const stop = new AbortController();
     began.current = Date.now();
-    setState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0, common: [], logo: null, done: 0, doing: 'Starting' });
+    setState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0, common: [], logo: null, who: null, done: 0, doing: 'Starting' });
     setEnd(null); setSeconds(0); setOpened(false);
     const clock = setInterval(() => setSeconds(Math.round((Date.now() - began.current) / 1000)), 250);
     let finished = false, pause = 0, shown = false;
@@ -90,6 +95,7 @@ export default function LiveCheck({ name }) {
         return undefined;
       }
       if (e.type === 'main_ready') { clearTimeout(turn); turn = setTimeout(openUp, shown ? 0 : 2600); return undefined; }
+      if (e.type === 'choose') return finish({ choose: e.options });
       if (e.type === 'failed') return finish({ error: 'Something broke during this check.' });
       return setState((s) => {
         if (e.type === 'stage') return { ...s, stage: e.stage };
@@ -97,6 +103,7 @@ export default function LiveCheck({ name }) {
         if (e.type === 'fact') return { ...s, facts: [...s.facts, e.fact] };
         if (e.type === 'dropped') return { ...s, dropped: s.dropped + 1 };
         if (e.type === 'so_far') return { ...s, common: e.common, logo: e.logo };
+        if (e.type === 'who') return { ...s, who: e };
         if (e.type === 'progress') return { ...s, done: e.done, doing: e.text };
         if (e.type === 'problem') return { ...s, problems: [...s.problems, e.text] };
         return s;
@@ -104,7 +111,7 @@ export default function LiveCheck({ name }) {
     };
     (async () => {
       try {
-        const res = await fetch('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name, again: run > 0 }), signal: stop.signal });
+        const res = await fetch('/api/check', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name, sure, again: run > 0 }), signal: stop.signal });
         if (res.headers.get('content-type')?.includes('application/json')) {
           const data = await res.json();
           return finish(data.saved ? { profile: data.saved } : data.code === 'off' ? { off: true, ...data } : { error: data.message });
@@ -125,7 +132,7 @@ export default function LiveCheck({ name }) {
       return undefined;
     })();
     return () => { stop.abort(); clearInterval(clock); clearTimeout(pause); clearTimeout(turn); };
-  }, [name, run]);
+  }, [name, sure, run]);
 
   if (!name) return <><h1>Check a company</h1><p className="lead">Type a company name in the search box above.</p></>;
 
@@ -139,6 +146,16 @@ export default function LiveCheck({ name }) {
         <h1>{name}</h1>
         {end.listed && <Fact label="Taxpayer award" value={`${end.listed.level}, 2017 E.C.`} sources={[end.award]} />}
         <p className="lead">We haven&rsquo;t researched this company yet, and live checks aren&rsquo;t switched on. {end.listed ? 'This is only what the ministry list says.' : ''}</p>
+      </>
+    );
+  }
+  if (end?.choose) {
+    return (
+      <>
+        <h1>Which {name} did you mean?</h1>
+        <p className="lead">This name fits more than one organisation. Pick one, so their facts never get mixed.</p>
+        <ul className="choose">{end.choose.map((o) => <li key={o.name}><Link prefetch={false} href={pick(o.name)}><strong>{o.name}</strong><span>{[o.line, o.site].filter(Boolean).join('. ')}</span></Link></li>)}</ul>
+        <p className="note">Not here? Type its full name in the search box above.</p>
       </>
     );
   }
@@ -157,7 +174,8 @@ export default function LiveCheck({ name }) {
     const { profile } = end, main = profile.common.slice(0, MAIN).filter(found).length;
     return (
       <>
-        <Profile {...profile}>
+        <Profile {...profile} name={profile.full_name ?? profile.name}>
+          <Others also={profile.also} />
           <p className="lead">{profile.pages.length
             ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public ${profile.pages.length === 1 ? 'page' : 'pages'}. We found ${main} of the ${MAIN} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
             : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}</p>
@@ -179,7 +197,7 @@ export default function LiveCheck({ name }) {
   );
   if (opened) {
     return (
-      <Profile name={name} common={state.common} logo={state.logo}>
+      <Profile name={state.who?.name ?? name} common={state.common} logo={state.logo}>
         {bar}
         <p className="note">Still working. New facts appear here as soon as they are checked.</p>
         {notes}
@@ -188,7 +206,7 @@ export default function LiveCheck({ name }) {
   }
   return (
     <>
-      <h1>Checking {name}</h1>
+      <h1>Checking {state.who?.name ?? name}</h1>
       {bar}
       {notes}
       <Ropes className="lab" links={[...pages.map((p) => [p.url, 'lens']), ...facts.map((f) => ['lens', f.id])]}>
