@@ -23,7 +23,7 @@ export default async function Report({ params }) {
       <main className="report">
         <div className="noprint reportbar"><Link href={`/company/${p.id}`}>Back to {SHORT[p.id]}</Link><PrintButton /></div>
         <h1>{p.name_en}</h1>
-        <p className="am" lang="am">{p.name_am}</p>
+        {p.name_am && <p className="am" lang="am">{p.name_am}</p>}
         <p>Supplier check from public pages, read {showDate(p.checked_on)}. This is not a credit rating or legal advice.</p>
         <h2>Ask about these first</h2>
         {ask.length ? <ul className="asks">{ask.map(([a, b, s]) => <li key={a}><strong>{a}.</strong> {b} <Sources list={s} /></li>)}</ul> : <p>We found no warnings or disagreements in public pages. That doesn&rsquo;t prove there are none.</p>}

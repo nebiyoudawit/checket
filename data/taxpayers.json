@@ -1167,5 +1167,57 @@
    "name": "RAD BEST TRADING PLC",
    "level": "Gold"
   }
+ ],
+ "researched": [
+  {
+   "no": 6,
+   "name": "DASHEN BREWERY S.C",
+   "level": "Platinum"
+  },
+  {
+   "no": 11,
+   "name": "DANGOTE CEMENT ETHIOPIAN PRIVATE LIMITED COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 12,
+   "name": "THE MOTOR AND ENGINEERING COMPANY OF ETHIOPIA SC",
+   "level": "Platinum"
+  },
+  {
+   "no": 16,
+   "name": "MIDROC GOLD MINE PRIVATE LIMITED COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 21,
+   "name": "MOHA SOFT DRINKS INDUSTRY SHARE COM",
+   "level": "Platinum"
+  },
+  {
+   "no": 26,
+   "name": "DERBA MIDROC CEMENT P.L.C",
+   "level": "Platinum"
+  },
+  {
+   "no": 27,
+   "name": "HABESHA BREWERY SHARE COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 30,
+   "name": "MESSEBO CEMENT FACTORY P.L.C",
+   "level": "Platinum"
+  },
+  {
+   "no": 35,
+   "name": "TRACON TRADING PRIVATE LIMITED COMPANY",
+   "level": "Platinum"
+  },
+  {
+   "no": 72,
+   "name": "HORIZON-ADDIS TYRE MANFACTURING PLC",
+   "level": "Platinum"
+  }
  ]
 }

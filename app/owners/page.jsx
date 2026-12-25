@@ -44,7 +44,7 @@ export default function Owners() {
         ))}
         <h2>No parent group found</h2>
         <ul className="rows">
-          {loose.map((p) => { const o = field(p, 'owner').items[0]; return <li key={p.id} className="loose"><Badge company={companies.find((c) => c.id === p.id)} /><div className="member"><div><Link href={`/company/${p.id}`}>{SHORT[p.id]}</Link><span>{o.label}: {o.value}</span><Sources list={o.sources} /></div></div></li>; })}
+          {loose.map((p) => { const o = field(p, 'owner').items[0] ?? { label: 'Owner', value: 'Not found', sources: [] }; return <li key={p.id} className="loose"><Badge company={companies.find((c) => c.id === p.id)} /><div className="member"><div><Link href={`/company/${p.id}`}>{SHORT[p.id]}</Link><span>{o.label}: {o.value}</span><Sources list={o.sources} /></div></div></li>; })}
         </ul>
         <h2>Shared board members</h2>
         <p className="nf">Not found. We have full board names for Habesha Breweries only, so we can&rsquo;t say whether boards overlap.</p>

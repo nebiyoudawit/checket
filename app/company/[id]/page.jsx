@@ -42,7 +42,7 @@ export default async function Company({ params }) {
   const stats = ['revenue', 'capacity', 'market_share', 'staff']
     .map((k) => field(p, k)).filter((c) => c.status === 'found').map((c) => c.items[0]).slice(0, 3);
   const sources = sourcesOf(p);
-  const pic = PICTURES[p.id];
+  const pic = PICTURES[p.id] ?? { places: [], sizes: [] };
   const drawn = new Set([...pic.sizes.flatMap((s) => s.from), ...stats.map((s) => s.label)]);
   const alsoSize = section(p, 6).filter((f) => !drawn.has(f.field));
   const nav = [['owners', 'Owners'], ['size', 'Size'], ['where', 'Where'], ['news', 'News and jobs'], ['check', 'Before you do business'], p.conflicts.length && ['disagree', 'Sources disagree'], ['gaps', 'Not found'], ['sources', 'Sources']].filter(Boolean);
@@ -54,7 +54,7 @@ export default async function Company({ params }) {
         <section className="intro">
           <div>
             <h1>{SHORT[p.id]}</h1>
-            <p className="am" lang="am">{p.name_am}</p>
+            {p.name_am && <p className="am" lang="am">{p.name_am}</p>}
             <p className="does">{does.value}. <Sources list={does.sources} /></p>
             <div className="actions">
               <Link className="btn solid" href={`/company/${p.id}/report`}>One-page check</Link>
@@ -96,6 +96,7 @@ export default async function Company({ params }) {
               <Sources list={proof(p, pic.shares.from)} />
             </>
           )}
+          {!pic.shares && !pic.links && !pic.family && <p className="nf">Owner: not found</p>}
           {pic.links && <><OpenOwners id={p.id} picture={pic.links} /><p>{pic.links.note}{pic.links.open && ' Dotted threads mean we can’t confirm it for today.'}</p><Sources list={proof(p, pic.links.from)} /></>}
           {pic.family && (
             <>
@@ -108,13 +109,14 @@ export default async function Company({ params }) {
 
         <section id="size" className="block wide">
           <h2>How big it is</h2>
-          <div className={`sizes of-${pic.sizes.length}`}>{pic.sizes.map((s) => <Size key={s.title} s={s} sources={proof(p, s.from)} />)}</div>
+          {pic.sizes.length > 0 && <div className={`sizes of-${pic.sizes.length}`}>{pic.sizes.map((s) => <Size key={s.title} s={s} sources={proof(p, s.from)} />)}</div>}
+          {!pic.sizes.length && !alsoSize.length && <p className="nf">Size: not found</p>}
           {alsoSize.length > 0 && <div className="grid"><Rows facts={alsoSize} /></div>}
         </section>
 
         <div className="two" id="where">
           <Block title="Where it is">
-            <Places places={pic.places} />
+            {pic.places.length > 0 && <Places places={pic.places} />}
             <Rows facts={section(p, 5)} />
           </Block>
           <div>
@@ -138,7 +140,7 @@ export default async function Company({ params }) {
         <section id="check" className="soft">
           <h2>Before you do business with it</h2>
           <div className="two">
-            <div><h3>Good signs</h3>{section(p, 9).map((f) => <Signs good key={f.field}><Rows facts={[f]} /></Signs>)}</div>
+            <div><h3>Good signs</h3>{section(p, 9).length === 0 && <p className="nf">Not found</p>}{section(p, 9).map((f) => <Signs good key={f.field}><Rows facts={[f]} /></Signs>)}</div>
             <div>
               <h3>Ask them about</h3>
               {section(p, 10).map((f) => <Signs key={f.field}><Rows facts={[f]} /></Signs>)}
