@@ -10,10 +10,12 @@ const STAGES = [['search', 'Searching the web'], ['read', 'Reading the pages'], 
 
 /** The logo, on a dark square when the picture itself is nearly white. */
 function LiveLogo({ logo, name }) {
-  const [dark, setDark] = useState(false);
+  const [dark, setDark] = useState(false), [failed, setFailed] = useState(0);
+  const picture = [logo?.image, logo?.backup].filter(Boolean)[failed];
   if (logo?.status === 'looking') return <span className="livelogo looking">Looking for the logo</span>;
-  if (logo?.status !== 'found') return <span className="livelogo none">Logo not found</span>;
+  if (logo?.status !== 'found' || !picture) return <span className="livelogo none">Logo not found</span>;
   const look = ({ target }) => {
+    if (!target.src.startsWith('data:')) return; // a picture from another site cannot be measured
     const c = Object.assign(document.createElement('canvas'), { width: 40, height: 40 }).getContext('2d');
     c.drawImage(target, 0, 0, 40, 40);
     const d = c.getImageData(0, 0, 40, 40).data;
@@ -21,7 +23,7 @@ function LiveLogo({ logo, name }) {
     for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 60) { seen += 1; if (d[i] + d[i + 1] + d[i + 2] > 690) light += 1; }
     setDark(seen > 0 && seen < 1500 && light / seen > 0.85);
   };
-  return <figure className="livelogo"><span className={dark ? 'dark' : ''}><img src={logo.image} alt={`${name} logo`} onLoad={look} /></span><figcaption><Source s={logo.source} /></figcaption></figure>;
+  return <figure className="livelogo"><span className={dark ? 'dark' : ''}><img src={picture} alt={`${name} logo`} referrerPolicy="no-referrer" onLoad={look} onError={() => setFailed(failed + 1)} /></span><figcaption>{(logo.icon || failed > 0) && 'Website icon. '}<Source s={logo.source} /></figcaption></figure>;
 }
 
 const State = ({ c }) => (c.status === 'looking' ? <span className="looking">Still looking</span> : c.status === 'could_not_check' ? <span className="nf">Could not check</span> : <Cell item={c} />);

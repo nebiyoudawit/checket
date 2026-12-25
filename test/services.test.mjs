@@ -31,7 +31,7 @@ test('Exa is asked for page text, without sites that need a login, and keeps its
   assert.equal(sent.headers['x-api-key'], 'secret');
   assert.ok(sent.body.contents.text);
   assert.ok(['facebook.com', 'linkedin.com'].every((d) => sent.body.excludeDomains.includes(d)));
-  assert.deepEqual(pages[0], { url: 'https://a.example', title: '', text: 'First', date: '2026-05-01T00:00:00.000Z', score: 1, icon: undefined });
+  assert.deepEqual(pages[0], { url: 'https://a.example', title: '', text: 'First', date: '2026-05-01T00:00:00.000Z', score: 1, icon: undefined, images: undefined });
   assert.equal(pages[1].text, '');
   assert.ok(pages[0].score > pages[1].score);
 });

@@ -150,6 +150,10 @@ test("a person's name is not taken as the company's Amharic name", async () => {
   assert.equal(whyDrop({ key: 'name_am', value: 'ኢትዮ ቴሌኮም', quote: 'የኢትዮ ቴሌኮም ዋና ሥራ አስፈፃሚ' }, page, names), null);
 });
 
+test('a different ending is not a different company', () => {
+  assert.equal(onTheList('Habesha Breweries').others.some((n) => /habesha brew/i.test(n)), false);
+});
+
 test('the logo is found on a home page, not a partner logo', () => {
   const html = '<link rel="icon" href="/fav.png"><header><a class="navbar-brand"><img src="/img/zanta-logo.png" alt="Zanta"></a></header><div class="partners"><img src="/p/bank-logo.png"></div>';
   assert.equal(logoLinks(html, 'https://zanta.example/')[0], 'https://zanta.example/img/zanta-logo.png');
