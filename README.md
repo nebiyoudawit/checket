@@ -23,7 +23,7 @@ Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 Dec
 
 1. Look the name up on the ministry list, and search the web for public pages. Facebook, LinkedIn and other sites that need a login are left out.
 2. Work out exactly which company is meant. If the name fits several, such as "Awash", we ask "Which one did you mean?" and collect nothing until someone picks.
-3. Read the company's own website first and take the logo from there, then search once for each main detail with the full name. Pages about a similarly named company are left out. An address that now belongs to someone else gives no logo.
+3. Read the company's own website first and take the logo from there, then search once for each main detail with the full name. A logo must stand where a site puts its own, or carry the company's name, and the AI looks at it, so a donor's or partner's logo is not shown. Pages about a similarly named company are left out. An address that now belongs to someone else gives no logo.
 4. Ask an AI model to pick out facts, each with an exact quote from a page. The eight main details (names, what it does, owner, leader, head office, start year, company type) get their own question.
 5. Ordinary code checks that the quote and its numbers really are on that page. "See the proof" under each live fact shows the quote.
 6. A second AI check asks whether the quote proves the fact and is about the same company.
