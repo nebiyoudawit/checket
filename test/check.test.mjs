@@ -327,3 +327,11 @@ test('a founding sentence the AI overlooked is found, but not one about somebody
   assert.equal(foundingLines({ text: 'The bank was founded in 1995.' }, ['Dashen Bank']).length, 0);
   assert.equal(foundingLines({ text: 'The bank was founded in 1995.' }, ['Dashen Bank'], true).length, 1);
 });
+
+test('a company selling something else is not a change of its owner', () => {
+  const say = (value) => whyDrop({ key: 'owner_change', label: 'Change of owner', value, quote: value }, { text: value }, ['Dashen Bank']);
+  assert.match(say('Dashen Bank sold its 40 percent interest in Tana Department Store'), /something else/);
+  assert.equal(say('Dashen Bank was acquired by Selam Holdings'), null);
+  assert.equal(say('Selam Holdings bought a stake in Dashen Bank'), null);
+  assert.equal(say('The owners of Dashen Bank sold a 40 percent stake'), null);
+});
