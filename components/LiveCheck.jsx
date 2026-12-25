@@ -143,13 +143,23 @@ export default function LiveCheck({ name }) {
     );
   }
   if (end?.error) return <><h1>{name}</h1><p className="lead" role="alert">{end.error}</p>{state.facts.map((f, i) => <Fact key={i} label={f.label} value={f.value} sources={f.sources} />)}{again}</>;
+  if (end?.profile && !end.profile.facts && !problems.length) {
+    return (
+      <>
+        <h1>{name}</h1>
+        <p className="lead">We found nothing we can prove about this company. Check the spelling, or try its full or Amharic name. This doesn&rsquo;t mean the company doesn&rsquo;t exist.</p>
+        {again}
+        <Extras profile={end.profile} />
+      </>
+    );
+  }
   if (end?.profile) {
     const { profile } = end, main = profile.common.slice(0, MAIN).filter(found).length;
     return (
       <>
         <Profile {...profile}>
           <p className="lead">{profile.pages.length
-            ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public pages. We found ${main} of the ${MAIN} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
+            ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public ${profile.pages.length === 1 ? 'page' : 'pages'}. We found ${main} of the ${MAIN} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
             : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}</p>
           {notes}
         </Profile>

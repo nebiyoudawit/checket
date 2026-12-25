@@ -155,6 +155,8 @@ thead td, tbody th { width: 170px; }
 td strong, dd strong { display: block; font-weight: 600; line-height: 1.35; }
 .warn { display: table; margin: 4px 0; padding: 3px 10px; border-radius: 8px; background: #fff4d6; font-size: 16px; }
 .clash .warn { background: #fff; }
+.proof summary { display: inline-block; cursor: pointer; padding: 6px 0; font-size: 15px; font-weight: 600; }
+.proof blockquote { margin: 2px 0 8px; padding: 8px 12px; border-radius: 8px; background: #fff; border: 1px solid var(--line); font-size: 15px; overflow-wrap: anywhere; }
 .cellfact + .cellfact, .cellfact + .clash { margin-top: 12px; }
 /* ---------- threads between things ---------- */
 .ropes { position: relative; }

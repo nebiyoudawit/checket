@@ -196,3 +196,39 @@ test('a web address that was taken over by another site gives no logo', async ()
     assert.equal(await findLogo('https://zantacement.com/', AbortSignal.timeout(1000), Promise.resolve([]), ['Zanta Cement']), null);
   } finally { globalThis.fetch = real; }
 });
+
+test('a live fact carries the words that prove it', async () => {
+  assert.equal(get(await go(), 'founded').items[0].sources[0].quote, 'Zanta Cement was founded in 2004.');
+});
+
+test('the second check is told the other spellings and the similar companies', async () => {
+  let seen = '';
+  const ask = async (prompt) => {
+    if (prompt.startsWith('Someone')) return { english: 'Zanta Cement', amharic: '', other_spellings: ['Zanta Abol Cement'] };
+    if (prompt.startsWith('You check')) { seen = prompt; return allTrue(prompt); }
+    return { facts: good.filter((f) => prompt.includes(`<page id="${f.page}"`)) };
+  };
+  await go({ ask, others: ['Zanta Bank'] });
+  assert.match(seen, /written as: "Zanta Cement", "Zanta Abol Cement"/);
+  assert.match(seen, /not another company such as "Zanta Bank"/);
+});
+
+test('the buyer in a reported sale is not called out of date, the seller is', () => {
+  const sale = (value) => fact('owner', 'Change of owner', value, null, { change: true });
+  const warned = (owner, s) => combine([fact('owner', 'Owner', owner, null), sale(s)]).find((i) => !i.change).warning;
+  assert.equal(warned('BGI Ethiopia', 'BGI acquired all shares held by Ethiopians'), null);
+  assert.equal(warned('Selam Holdings', 'Abol Group sold to Selam Holdings'), null);
+  assert.match(warned('Abol Group', 'Abol Group sold to Selam Holdings'), /out of date/);
+  assert.match(warned('Abol Group', 'Selam Holdings acquired 80% from Abol Group'), /out of date/);
+});
+
+test('the date in a web address beats a later one', () => {
+  const now = new Date('2026-12-25T12:00:00Z');
+  assert.equal(trustedDate('2026-03-26', now, 'https://a.example/feature/2020/10/07/brewery'), '2020-10-07');
+  assert.equal(trustedDate('2026-03-26', now, 'https://a.example/brewery'), '2026-03-26');
+});
+
+test('pages an AI wrote are not used', async () => {
+  const p = await go({ search: async () => [PAGE, { ...PAGE, url: 'https://b.example/x', title: '[Gen-AI Analysis] Zanta Cement grows' }] });
+  assert.deepEqual(p.pages.map((x) => x.url), [PAGE.url]);
+});

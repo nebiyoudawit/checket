@@ -9,6 +9,13 @@ export function Sources({ list }) {
   return <span className="srcs">{unique.map((s) => <Source key={s.url} s={s} />)}</span>;
 }
 
+/** The exact words on the page that prove a live fact. */
+function Proof({ list }) {
+  const proofs = list.filter((s) => s.quote);
+  if (!proofs.length) return null;
+  return <details className="proof"><summary>See the proof</summary>{proofs.map((s) => <blockquote key={s.url + s.quote}>{s.quote}</blockquote>)}</details>;
+}
+
 export function Fact({ label, value, sources }) {
   return (
     <div className="fact">
@@ -28,11 +35,11 @@ export function Cell({ item }) {
   const clash = item.items.filter((i) => i.conflict), rest = item.items.filter((i) => !i.conflict);
   return (
     <>
-      {rest.map((i) => <div key={i.label + i.value} className="cellfact">{!same(i.label, item.label) && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong>{i.warning && <span className="warn">{i.warning}</span>}<Sources list={i.sources} /></div>)}
+      {rest.map((i) => <div key={i.label + i.value} className="cellfact">{!same(i.label, item.label) && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong>{i.warning && <span className="warn">{i.warning}</span>}<Sources list={i.sources} /><Proof list={i.sources} /></div>)}
       {clash.length > 0 && (
         <div className="clash">
           <b>Sources disagree</b>
-          {clash.map((i, n) => <div key={i.label + i.value}>{!same(i.label, item.label) && i.label !== clash[n - 1]?.label && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong>{i.warning && <span className="warn">{i.warning}</span>}<Sources list={i.sources} /></div>)}
+          {clash.map((i, n) => <div key={i.label + i.value}>{!same(i.label, item.label) && i.label !== clash[n - 1]?.label && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong>{i.warning && <span className="warn">{i.warning}</span>}<Sources list={i.sources} /><Proof list={i.sources} /></div>)}
         </div>
       )}
     </>
