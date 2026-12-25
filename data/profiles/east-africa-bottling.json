@@ -1,0 +1,1060 @@
+{
+ "id": "east-africa-bottling",
+ "name_en": "East Africa Bottling S.C. (Coca-Cola)",
+ "name_am": "ኢስት አፍሪካ ቦትሊንግ",
+ "aliases": [
+  "Coca-Cola Ethiopia",
+  "Coca Cola",
+  "EABSC",
+  "East African Bottling",
+  "CCBA Ethiopia",
+  "ኮካ ኮላ"
+ ],
+ "sector": "Beverages",
+ "tax_list_no": 8,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "East Africa Bottling Share Company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    },
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ኢስት አፍሪካ ቦትሊንግ",
+   "sources": [
+    {
+     "title": "Fana (Amharic)",
+     "url": "https://t.me/fanatelevision/33362",
+     "published": "2021-04-16",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "First Coca-Cola bottled in Ethiopia",
+   "value": "1959, in Addis Ababa",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa news release",
+     "url": "https://www.ccbagroup.com/coca-cola-beverages-africa-honours-investment-pledge-with-100m-factory-in-ethiopia/",
+     "published": "2022-05-31",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Bottles and sells Coca-Cola drinks. It is the largest Coca-Cola bottler in Ethiopia.",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Coca-Cola soft drinks. The parent lists six brands in Ethiopia.",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner",
+   "value": "Coca-Cola Beverages Africa (CCBA)",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "New owner of the parent, late 2026",
+   "value": "Coca-Cola HBC bought 75% of CCBA. The Coca-Cola Company keeps 25%.",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Local shareholder, 2021",
+   "value": "One Ethiopian shareholder was reported to own about 222,000 shares beside CCBA",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/11166/",
+     "published": "2021-04-10",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Sister company",
+   "value": "Ambo Mineral Water S.C.",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Managing Director",
+   "value": "Melkamu Abebe, the first Ethiopian in the job",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa news release",
+     "url": "https://www.ccbagroup.com/proud-moment-for-coca-cola-beverages-africa-in-ethiopia-as-home-grown-leader-takes-the-reins/",
+     "published": "2025-02-07",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/first-ethiopian-to-take-helm-at-coca-cola",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Factories",
+   "value": "Four: Addis Ababa, Bahir Dar, Dire Dawa and Sebeta",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff",
+   "value": "2,388, counting all of CCBA in Ethiopia",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Capacity",
+   "value": "More than 100 million cases a year (2022)",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa news release",
+     "url": "https://www.ccbagroup.com/coca-cola-beverages-africa-honours-investment-pledge-with-100m-factory-in-ethiopia/",
+     "published": "2022-05-31",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Sebeta factory output",
+   "value": "72,000 cases a day",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/first-ethiopian-to-take-helm-at-coca-cola",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share in 2020",
+   "value": "Over 60% of the market, according to its own chief",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review, July 2020 issue",
+     "url": "https://ethiopianbusinessreview.net/keeping-the-faith/",
+     "published": "2020-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Cost of the Sebeta factory",
+   "value": "US$100 million",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa news release",
+     "url": "https://www.ccbagroup.com/coca-cola-beverages-africa-honours-investment-pledge-with-100m-factory-in-ethiopia/",
+     "published": "2022-05-31",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Dec 2026",
+   "value": "Its parent came under a new majority owner, Coca-Cola HBC, in a US$2.6 billion deal",
+   "sources": [
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Feb 2025",
+   "value": "Named its first Ethiopian managing director",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa news release",
+     "url": "https://www.ccbagroup.com/proud-moment-for-coca-cola-beverages-africa-in-ethiopia-as-home-grown-leader-takes-the-reins/",
+     "published": "2025-02-07",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "May 2022",
+   "value": "Opened the Sebeta factory, the largest Coca-Cola plant in Ethiopia",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa news release",
+     "url": "https://www.ccbagroup.com/coca-cola-beverages-africa-honours-investment-pledge-with-100m-factory-in-ethiopia/",
+     "published": "2022-05-31",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Two accountants and two country leads, Addis Ababa",
+   "value": "Closed 12 Dec 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/coca-cola-beverages-africa-east-africa-bottling-s-c-4-job-vacancies-december-2026-b96d8bff",
+     "published": "2026-12-04",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Top Employer award",
+   "value": "Recognised in Ethiopia for 2025 and 2026 by the Top Employers Institute",
+   "sources": [
+    {
+     "title": "Coca-Cola Beverages Africa website, Ethiopia",
+     "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Change of owner, 2026",
+   "value": "No changes to local managers, staff or prices had been announced when the deal closed",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+     "published": "2026-12-06",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+     "published": "2026-12-05",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Court order on shares, 2021",
+   "value": "A forced sale of 32,624 shares held by its local shareholder was stopped by a court injunction",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/11166/",
+     "published": "2021-04-10",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Sales drop, 2020",
+   "value": "Sales fell by over 15%, blamed on a new excise tax and COVID-19",
+   "sources": [
+    {
+     "title": "Ethiopian Business Review, July 2020 issue",
+     "url": "https://ethiopianbusinessreview.net/keeping-the-faith/",
+     "published": "2020-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other soft drink bottler",
+   "value": "MOHA (Pepsi), also a platinum taxpayer",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "When the new owner can buy the last 25%",
+   "versions": [
+    {
+     "value": "Within three to five years",
+     "source": {
+      "title": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+      "published": "2026-12-06",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    },
+    {
+     "value": "Within six years",
+     "source": {
+      "title": "Birr Metrics",
+      "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+      "published": "2026-12-05",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "field": "Is it fully owned by CCBA?",
+   "versions": [
+    {
+     "value": "CCBA owns it fully, though the chairman has small shares",
+     "source": {
+      "title": "Ethiopian Business Review, July 2020 issue",
+      "url": "https://ethiopianbusinessreview.net/keeping-the-faith/",
+      "published": "2020-07",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    },
+    {
+     "value": "A local shareholder owns shares beside CCBA",
+     "source": {
+      "title": "The Reporter Ethiopia",
+      "url": "https://www.thereporterethiopia.com/11166/",
+      "published": "2021-04-10",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "Both reports are from 2020 and 2021. Today's exact shares were not found."
+  }
+ ],
+ "not_found": [
+  "Board members",
+  "Head office address",
+  "Revenue or profit (the parent does not publish it for Ethiopia)",
+  "Current market share",
+  "Exact shares held by each owner today",
+  "Whether the planned Hawassa factory will be built"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 27,
+  "fields_not_found": 6,
+  "conflicts": 2,
+  "sources": 11,
+  "common_found": 17,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "East Africa Bottling Share Company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      },
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ኢስት አፍሪካ ቦትሊንግ",
+     "sources": [
+      {
+       "title": "Fana (Amharic)",
+       "url": "https://t.me/fanatelevision/33362",
+       "published": "2021-04-16",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "First Coca-Cola bottled in Ethiopia",
+     "value": "1959, in Addis Ababa",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa news release",
+       "url": "https://www.ccbagroup.com/coca-cola-beverages-africa-honours-investment-pledge-with-100m-factory-in-ethiopia/",
+       "published": "2022-05-31",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Bottles and sells Coca-Cola drinks. It is the largest Coca-Cola bottler in Ethiopia.",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+       "published": "2026-12-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Coca-Cola soft drinks. The parent lists six brands in Ethiopia.",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Coca-Cola Beverages Africa (CCBA)",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+       "published": "2026-12-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+       "published": "2026-12-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "New owner of the parent, late 2026",
+     "value": "Coca-Cola HBC bought 75% of CCBA. The Coca-Cola Company keeps 25%.",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+       "published": "2026-12-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+       "published": "2026-12-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Managing Director",
+     "value": "Melkamu Abebe, the first Ethiopian in the job",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa news release",
+       "url": "https://www.ccbagroup.com/proud-moment-for-coca-cola-beverages-africa-in-ethiopia-as-home-grown-leader-takes-the-reins/",
+       "published": "2025-02-07",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/first-ethiopian-to-take-helm-at-coca-cola",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Factories",
+     "value": "Four: Addis Ababa, Bahir Dar, Dire Dawa and Sebeta",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+       "published": "2026-12-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+       "published": "2026-12-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "2,388, counting all of CCBA in Ethiopia",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa website, Ethiopia",
+       "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+       "published": "2026-12-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "found",
+   "items": [
+    {
+     "label": "Capacity",
+     "value": "More than 100 million cases a year (2022)",
+     "sources": [
+      {
+       "title": "Coca-Cola Beverages Africa news release",
+       "url": "https://www.ccbagroup.com/coca-cola-beverages-africa-honours-investment-pledge-with-100m-factory-in-ethiopia/",
+       "published": "2022-05-31",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share in 2020",
+     "value": "Over 60% of the market, according to its own chief",
+     "sources": [
+      {
+       "title": "Ethiopian Business Review, July 2020 issue",
+       "url": "https://ethiopianbusinessreview.net/keeping-the-faith/",
+       "published": "2020-07",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Dec 2026",
+     "value": "Its parent came under a new majority owner, Coca-Cola HBC, in a US$2.6 billion deal",
+     "sources": [
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+       "published": "2026-12-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+       "published": "2026-12-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Two accountants and two country leads, Addis Ababa",
+     "value": "Closed 12 Dec 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/coca-cola-beverages-africa-east-africa-bottling-s-c-4-job-vacancies-december-2026-b96d8bff",
+       "published": "2026-12-04",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Change of owner, 2026",
+     "value": "No changes to local managers, staff or prices had been announced when the deal closed",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2026/12/06/coca-cola-hbc-completes-2-6b-acquisition-of-ccba-bringing-ethiopias-largest-bottler-under-new-ownership/",
+       "published": "2026-12-06",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/coca-cola-ethiopia-and-ambo-mineral-water-come-under-swiss-corporate-control-following-2-6-billion-us-dollar-deal/",
+       "published": "2026-12-05",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Court order on shares, 2021",
+     "value": "A forced sale of 32,624 shares held by its local shareholder was stopped by a court injunction",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/11166/",
+       "published": "2021-04-10",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/east-africa-bottling.png",
+  "image_url": "https://www.ccbagroup.com/wp-content/uploads/2022/10/CCBA_Logo_New.svg",
+  "source": {
+   "title": "Coca-Cola Beverages Africa website",
+   "url": "https://www.ccbagroup.com/our-markets/ethiopia/",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": "Logo of the parent company, Coca-Cola Beverages Africa. A separate logo for the Ethiopian company was not found"
+ }
+}

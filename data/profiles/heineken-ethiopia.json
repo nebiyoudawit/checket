@@ -1,0 +1,1017 @@
+{
+ "id": "heineken-ethiopia",
+ "name_en": "Heineken Breweries S.C. (Heineken Ethiopia)",
+ "name_am": null,
+ "aliases": [
+  "Heineken",
+  "Heineken Ethiopia",
+  "Walia Beer",
+  "Bedele Beer",
+  "Harar Beer"
+ ],
+ "sector": "Beverages",
+ "tax_list_no": 2,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Heineken Breweries Share Company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Share company",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Entered Ethiopia",
+   "value": "2011, by buying the Harar and Bedele breweries",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our History",
+     "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "The Heineken Company newsroom",
+     "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+     "published": "2026-02-05",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "heinekenethiopia.com",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, home page",
+     "url": "https://www.heinekenethiopia.com/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Brews beer and malt drinks",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, home page",
+     "url": "https://www.heinekenethiopia.com/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Heineken Ethiopia website, Who We Are",
+     "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Brands",
+   "value": "Heineken, Walia, Harar, Bedele, Bedele Special, Sofi Malt and Buckler",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, home page",
+     "url": "https://www.heinekenethiopia.com/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner",
+   "value": "Heineken, the Dutch brewing group",
+   "sources": [
+    {
+     "title": "The Heineken Company newsroom",
+     "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+     "published": "2026-02-05",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Heineken Ethiopia website, Who We Are",
+     "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Managing Director",
+   "value": "Bart De Keninck",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our Leadership",
+     "url": "https://www.heinekenethiopia.com/our-story/our-leadership/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "The Heineken Company newsroom",
+     "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+     "published": "2026-02-05",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Drinkabl",
+     "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+     "published": "2026-09-04",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Other leaders",
+   "value": "Cremildo Ferrao (sales), Danie Terblanche (finance), Anteneh Mitiku (supply chain), Kassahun Feleke (marketing), Mehert Yonas (HR), Nigus Alemu (corporate affairs), Ike Anyanwu (digital and technology)",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our Leadership",
+     "url": "https://www.heinekenethiopia.com/our-story/our-leadership/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Breweries",
+   "value": "Three: Kilinto in Addis Ababa, Harar, and Bedele",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our Breweries",
+     "url": "https://www.heinekenethiopia.com/our-story/our-breweries/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Heineken Ethiopia website, Who We Are",
+     "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Drinkabl",
+     "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+     "published": "2026-09-04",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Market share",
+   "value": "About 40% of beer sales in Ethiopia (2025)",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+     "published": "2025-05-04",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Revenue growth, first half of 2026",
+   "value": "Net revenue grew by more than 30%, and beer volume by a high single-digit percentage. The amount in birr is not published.",
+   "sources": [
+    {
+     "title": "Heineken N.V. half-year results 2026",
+     "url": "https://www.theheinekencompany.com/sites/heineken-corp/files/2026-08/HEINEKEN-N-V-2026-HY-press-release.pdf",
+     "published": "2026-08-05",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Total invested so far",
+   "value": "More than US$1.16 billion",
+   "sources": [
+    {
+     "title": "Drinkabl",
+     "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+     "published": "2026-09-04",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Cost of the Kilinto brewery",
+   "value": "310 million euros",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Who We Are",
+     "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Heineken Ethiopia website, Our History",
+     "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Sept 2026",
+   "value": "Marked 15 years in Ethiopia with more than US$1.16 billion invested in total",
+   "sources": [
+    {
+     "title": "Drinkabl",
+     "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+     "published": "2026-09-04",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "2023",
+   "value": "Reached 100% local buying of raw barley",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our History",
+     "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "2016",
+   "value": "Began brewing the Heineken brand at Kilinto",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our History",
+     "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "2015",
+   "value": "Opened the Kilinto brewery",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Who We Are",
+     "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "Heineken Ethiopia website, Our History",
+     "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Packaging operator, Kilinto",
+   "value": "Closed 20 Dec 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/packaging-operator-kilinto-9078e9a0",
+     "published": "2026-12",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Tax paid in 2024/25",
+   "value": "14 billion birr",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+     "published": "2025-05-04",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Tax contribution in 2025",
+   "value": "18 billion birr, according to the company",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Who We Are",
+     "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Quality award",
+   "value": "Ethiopian Quality Award, 10th round, for Kilinto",
+   "sources": [
+    {
+     "title": "Heineken Ethiopia website, Our Breweries",
+     "url": "https://www.heinekenethiopia.com/our-story/our-breweries/",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Barley cost and supply, 2025",
+   "value": "Barley reached 14,000 birr a quintal in April 2025, more than double the price two months earlier. The company called prices a growing concern.",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+     "published": "2025-05-04",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Court case, 2021",
+   "value": "A former sales director was ordered to repay 3.95 million birr to an advertising firm. The case was against the person, not the company.",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2021/08/16/cassation-bench-favors-mono-2000-against-heinekens-top-dog/",
+     "published": "2021-08-16",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Competition complaint, 2017",
+   "value": "A rival brewer, Meta Abo, accused it of holding back its bottles and crates. The case was dismissed after neither side came to the hearings.",
+   "sources": [
+    {
+     "title": "Inside Beer",
+     "url": "https://www.inside.beer/news/detail/ethiopia-suit-for-heinekens-unfair-trade-practices-dismissed",
+     "published": "2017-08-17",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other platinum brewers",
+   "value": "BGI, Dashen, Habesha, Raya and Zebidar",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Brewing capacity",
+   "versions": [
+    {
+     "value": "Kilinto alone: stretched from 4.5 to 5.5 million hectolitres",
+     "source": {
+      "title": "The Heineken Company newsroom",
+      "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+      "published": "2026-02-05",
+      "read_on": "2026-12-25",
+      "type": "company"
+     }
+    },
+    {
+     "value": "All three breweries: 5.5 million hectolitres, with Kilinto at 4.5 million",
+     "source": {
+      "title": "Addis Fortune",
+      "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+      "published": "2025-05-04",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "The first is Heineken's own later figure (February 2026). The second was a plan reported in May 2025."
+  },
+  {
+   "field": "Staff",
+   "versions": [
+    {
+     "value": "More than 2,500 direct employees (Sept 2026)",
+     "source": {
+      "title": "Drinkabl",
+      "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+      "published": "2026-09-04",
+      "read_on": "2026-12-25",
+      "type": "trade magazine"
+     }
+    },
+    {
+     "value": "More than 995 employees (company website, undated)",
+     "source": {
+      "title": "Heineken Ethiopia website, Who We Are",
+      "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+      "published": null,
+      "read_on": "2026-12-25",
+      "type": "company website"
+     }
+    }
+   ],
+   "note": "Neither source explains the gap. One may count seasonal or contract workers, but that is our guess."
+  }
+ ],
+ "not_found": [
+  "Amharic name in a source we read",
+  "Board members",
+  "Head office address",
+  "Revenue in birr",
+  "Profit",
+  "Court cases against the company still open"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 27,
+  "fields_not_found": 6,
+  "conflicts": 2,
+  "sources": 13,
+  "common_found": 17,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Heineken Breweries Share Company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Share company",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Entered Ethiopia",
+     "value": "2011, by buying the Harar and Bedele breweries",
+     "sources": [
+      {
+       "title": "Heineken Ethiopia website, Our History",
+       "url": "https://www.heinekenethiopia.com/our-story/our-history/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "The Heineken Company newsroom",
+       "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+       "published": "2026-02-05",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Brews beer and malt drinks",
+     "sources": [
+      {
+       "title": "Heineken Ethiopia website, home page",
+       "url": "https://www.heinekenethiopia.com/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Heineken Ethiopia website, Who We Are",
+       "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Brands",
+     "value": "Heineken, Walia, Harar, Bedele, Bedele Special, Sofi Malt and Buckler",
+     "sources": [
+      {
+       "title": "Heineken Ethiopia website, home page",
+       "url": "https://www.heinekenethiopia.com/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Heineken, the Dutch brewing group",
+     "sources": [
+      {
+       "title": "The Heineken Company newsroom",
+       "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+       "published": "2026-02-05",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Heineken Ethiopia website, Who We Are",
+       "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Heineken, the Dutch brewing group",
+     "sources": [
+      {
+       "title": "The Heineken Company newsroom",
+       "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+       "published": "2026-02-05",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Heineken Ethiopia website, Who We Are",
+       "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Managing Director",
+     "value": "Bart De Keninck",
+     "sources": [
+      {
+       "title": "Heineken Ethiopia website, Our Leadership",
+       "url": "https://www.heinekenethiopia.com/our-story/our-leadership/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "The Heineken Company newsroom",
+       "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+       "published": "2026-02-05",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Drinkabl",
+       "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+       "published": "2026-09-04",
+       "read_on": "2026-12-25",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Breweries",
+     "value": "Three: Kilinto in Addis Ababa, Harar, and Bedele",
+     "sources": [
+      {
+       "title": "Heineken Ethiopia website, Our Breweries",
+       "url": "https://www.heinekenethiopia.com/our-story/our-breweries/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Heineken Ethiopia website, Who We Are",
+       "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "Drinkabl",
+       "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+       "published": "2026-09-04",
+       "read_on": "2026-12-25",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Staff",
+     "value": "More than 2,500 direct employees (Sept 2026)",
+     "sources": [
+      {
+       "title": "Drinkabl",
+       "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+       "published": "2026-09-04",
+       "read_on": "2026-12-25",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Staff",
+     "value": "More than 995 employees (company website, undated)",
+     "sources": [
+      {
+       "title": "Heineken Ethiopia website, Who We Are",
+       "url": "https://www.heinekenethiopia.com/our-story/who-we-are/",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Brewing capacity",
+     "value": "Kilinto alone: stretched from 4.5 to 5.5 million hectolitres",
+     "sources": [
+      {
+       "title": "The Heineken Company newsroom",
+       "url": "https://www.theheinekencompany.com/newsroom/fund-the-growth-fuel-the-profit-ethiopias-success-story/",
+       "published": "2026-02-05",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Brewing capacity",
+     "value": "All three breweries: 5.5 million hectolitres, with Kilinto at 4.5 million",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+       "published": "2025-05-04",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Revenue growth, first half of 2026",
+     "value": "Net revenue grew by more than 30%, and beer volume by a high single-digit percentage. The amount in birr is not published.",
+     "sources": [
+      {
+       "title": "Heineken N.V. half-year results 2026",
+       "url": "https://www.theheinekencompany.com/sites/heineken-corp/files/2026-08/HEINEKEN-N-V-2026-HY-press-release.pdf",
+       "published": "2026-08-05",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "found",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "About 40% of beer sales in Ethiopia (2025)",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+       "published": "2025-05-04",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Sept 2026",
+     "value": "Marked 15 years in Ethiopia with more than US$1.16 billion invested in total",
+     "sources": [
+      {
+       "title": "Drinkabl",
+       "url": "https://drinkabl.media/heineken-ethiopia-marks-15-years-with-1-16bn-investment/",
+       "published": "2026-09-04",
+       "read_on": "2026-12-25",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Packaging operator, Kilinto",
+     "value": "Closed 20 Dec 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/packaging-operator-kilinto-9078e9a0",
+       "published": "2026-12",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Barley cost and supply, 2025",
+     "value": "Barley reached 14,000 birr a quintal in April 2025, more than double the price two months earlier. The company called prices a growing concern.",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/heineken-steps-up-investment-as-a-barley-price-puts-the-beer-giant-on-edge",
+       "published": "2025-05-04",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Court case, 2021",
+     "value": "A former sales director was ordered to repay 3.95 million birr to an advertising firm. The case was against the person, not the company.",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2021/08/16/cassation-bench-favors-mono-2000-against-heinekens-top-dog/",
+       "published": "2021-08-16",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/heineken-ethiopia.png",
+  "image_url": "https://www.heinekenethiopia.com/wp-content/uploads/2023/10/HEINEKEN-Ethiopia-Logo-Refreshed-transparent-1-scaled.webp",
+  "source": {
+   "title": "Heineken Ethiopia website",
+   "url": "https://www.heinekenethiopia.com/",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": ""
+ }
+}

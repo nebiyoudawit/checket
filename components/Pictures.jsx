@@ -42,7 +42,7 @@ export function Size({ s, sources }) {
     <Reveal className="size">
       <h3>{s.title}</h3>
       {s.kind === 'bars' && <Bars rows={s.rows} />}
-      {s.kind === 'share' && <><Share {...s} /><p><strong>{s.about && 'About '}{s.n}%{s.upto && ` to ${s.upto}%`}</strong> {s.text}</p></>}
+      {s.kind === 'share' && <><Share {...s} /><p><strong>{s.about && 'About '}{s.over && 'Over '}{s.n}%{s.upto && ` to ${s.upto}%`}</strong> {s.text}</p></>}
       {s.kind === 'glass' && <div className="glass"><Glass /><p><strong>{s.n}%</strong> {s.text}</p></div>}
       {s.kind === 'count' && <><div className="many" aria-hidden="true">{Array.from({ length: s.n }, (_, i) => <svg key={i} viewBox={box} width={wide} style={{ animationDelay: `${i * 60}ms` }}>{art}</svg>)}</div><p><strong>{s.big}</strong> {s.text}</p></>}
       {s.note && <p className="note">{s.note}</p>}

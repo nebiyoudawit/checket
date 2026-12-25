@@ -159,5 +159,77 @@
   "notFound": 9,
   "logo": "/logos/horizon-addis-tyre.png",
   "logoOn": "light"
+ },
+ {
+  "id": "heineken-ethiopia",
+  "name": "Heineken Breweries S.C. (Heineken Ethiopia)",
+  "nameAm": null,
+  "aliases": [
+   "Heineken",
+   "Heineken Ethiopia",
+   "Walia Beer",
+   "Bedele Beer",
+   "Harar Beer"
+  ],
+  "sector": "Beverages",
+  "facts": 27,
+  "sources": 13,
+  "notFound": 6,
+  "logo": "/logos/heineken-ethiopia.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "east-africa-bottling",
+  "name": "East Africa Bottling S.C. (Coca-Cola)",
+  "nameAm": "ኢስት አፍሪካ ቦትሊንግ",
+  "aliases": [
+   "Coca-Cola Ethiopia",
+   "Coca Cola",
+   "EABSC",
+   "East African Bottling",
+   "CCBA Ethiopia",
+   "ኮካ ኮላ"
+  ],
+  "sector": "Beverages",
+  "facts": 27,
+  "sources": 11,
+  "notFound": 6,
+  "logo": "/logos/east-africa-bottling.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "ethiopian-airlines",
+  "name": "Ethiopian Airlines Group",
+  "nameAm": "የኢትዮጵያ አየር መንገድ",
+  "aliases": [
+   "Ethiopian Airlines",
+   "Ethiopian",
+   "ET",
+   "Ethiopian Air Lines",
+   "የኢትዮጵያ አየር መንገድ ግሩፕ"
+  ],
+  "sector": "Transport and logistics",
+  "facts": 25,
+  "sources": 12,
+  "notFound": 6,
+  "logo": "/logos/ethiopian-airlines.png",
+  "logoOn": "light"
+ },
+ {
+  "id": "lemi-national-cement",
+  "name": "Lemi National Cement PLC",
+  "nameAm": "ለሚ ናሽናል ሲሚንቶ",
+  "aliases": [
+   "Lemi Cement",
+   "Lemi",
+   "LNC",
+   "ለሚ ሲሚንቶ"
+  ],
+  "sector": "Cement",
+  "facts": 25,
+  "sources": 12,
+  "notFound": 6,
+  "logo": "/logos/lemi-national-cement.png",
+  "logoOn": "light"
  }
 ]

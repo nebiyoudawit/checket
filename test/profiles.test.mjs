@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sortKey } from '../lib/dates.mjs';
 import { readFileSync } from 'node:fs';
-import { GROUPS, SHORT, newsOf, profiles } from '../lib/profiles.mjs';
+import { GROUPS, SHORT, linkOf, newsOf, profiles } from '../lib/profiles.mjs';
 
 test('every company shows its newest news first, each item once and with a source', () => {
   for (const p of profiles) {
@@ -27,5 +27,5 @@ test('the company list matches the profiles, and nobody is on both lists', () =>
     assert.equal(p.common.length, 20, p.id);
     assert.ok(p.facts.every((f) => f.sources.length > 0 && f.sources.every((s) => s.url && (s.published || s.read_on))), p.id);
   }
-  for (const g of GROUPS) for (const id of g.members) assert.ok(profiles.find((p) => p.id === id)?.common.find((c) => c.key === 'group').items.length, `${g.name}: ${id}`);
+  for (const g of GROUPS) for (const id of g.members) assert.ok(linkOf(g, id)?.sources.length, `${g.name}: ${id}`);
 });

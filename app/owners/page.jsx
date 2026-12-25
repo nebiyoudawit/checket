@@ -5,7 +5,7 @@ import Header from '../../components/Header';
 import OwnThreads from '../../components/OwnThreads';
 import Ropes from '../../components/Ropes';
 import { Sources } from '../../components/Source';
-import { GROUPS, SHORT, field, getProfile, profiles } from '../../lib/profiles.mjs';
+import { GROUPS, SHORT, field, getProfile, linkOf, profiles } from '../../lib/profiles.mjs';
 import { PICTURES, proof } from '../../lib/pictures.mjs';
 
 export const metadata = { title: 'Who owns whom | CheckET' };
@@ -31,7 +31,7 @@ export default function Owners() {
             <h3><span data-node="root">{g.name}</span></h3>
             <div className="members">
             {g.members.map((id) => {
-              const c = companies.find((x) => x.id === id), proof = field(getProfile(id), 'group').items[0];
+              const c = companies.find((x) => x.id === id), proof = linkOf(g, id);
               return (
                 <div className="member" key={id}>
                   <span data-node={id}><Badge company={c} /></span>

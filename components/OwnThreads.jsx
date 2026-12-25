@@ -6,7 +6,7 @@ import useCanvas, { smooth } from './useCanvas';
 const COLOURS = [[15, 39, 71], [11, 143, 90], [242, 182, 50]];
 const css = (c) => `rgb(${c.map(Math.round)})`;
 
-/** 100 threads, 1% each, running from the company to its owners. They change hands between two moments. */
+/** 100 threads, 1% each, running from the company to its owners. With two tabs, they change hands between two moments. */
 export default function OwnThreads({ shares, logo, name, dark, big = false }) {
   const { owners, tabs } = shares;
   const paint = owners.length === 2 ? [COLOURS[0], COLOURS[2]] : COLOURS;
@@ -17,12 +17,13 @@ export default function OwnThreads({ shares, logo, name, dark, big = false }) {
 
   // It switches by itself until someone picks a side.
   useEffect(() => {
+    if (tabs.length < 2) return undefined;
     let seen = false;
     const watch = new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: 0.4 });
     watch.observe(stage.current);
     const timer = setInterval(() => { if (seen && !touched.current) go(goal.current ? 0 : 1); }, 4500);
     return () => { watch.disconnect(); clearInterval(timer); };
-  }, []);
+  }, [tabs.length]);
 
   useCanvas(cv, (canvas, c) => {
     const { before, after } = threads(owners);
@@ -76,9 +77,9 @@ export default function OwnThreads({ shares, logo, name, dark, big = false }) {
     <div className={big ? 'own big' : 'own'}>
       <div className="ownbar">
         <span>Each thread is 1% of the company.</span>
-        <div className="switch" role="group" aria-label="Choose what to show">
+        {tabs.length > 1 && <div className="switch" role="group" aria-label="Choose what to show">
           {tabs.map((t, i) => <button type="button" key={t} aria-pressed={now === i} onClick={() => { touched.current = true; go(i); }}>{t}</button>)}
-        </div>
+        </div>}
       </div>
       <div className="ownstage" ref={stage}>
         <canvas ref={cv} aria-hidden="true" />

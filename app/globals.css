@@ -381,3 +381,4 @@ thead .badge.large { width: 170px; height: 90px; }
   .live .cellfact + .cellfact { margin-top: 5px; } .live .warn { padding: 1px 5px; font-size: 9px; } .live .clash { margin-bottom: 0; }
   .live dl > div { break-inside: avoid; }
 }
+.listed li > span { flex: none; white-space: nowrap; }

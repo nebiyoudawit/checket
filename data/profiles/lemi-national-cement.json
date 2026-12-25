@@ -1,0 +1,1067 @@
+{
+ "id": "lemi-national-cement",
+ "name_en": "Lemi National Cement PLC",
+ "name_am": "ለሚ ናሽናል ሲሚንቶ",
+ "aliases": [
+  "Lemi Cement",
+  "Lemi",
+  "LNC",
+  "ለሚ ሲሚንቶ"
+ ],
+ "sector": "Cement",
+ "tax_list_no": 87,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Lemi National Cement PLC",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "ለሚ ናሽናል ሲሚንቶ",
+   "sources": [
+    {
+     "title": "Fana (Amharic)",
+     "url": "https://t.me/fanatelevision/97113",
+     "published": "2025-08-07",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Private limited company, run as a joint venture",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    },
+    {
+     "title": "East African Holding website, Lemi plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Plant opened",
+   "value": "September 2024",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+     "published": "2024-10-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "CemNet",
+     "url": "https://www.cemnet.com/News/story/177822/ethiopia-s-pm-inaugurates-lemi-national-cement-plant.html",
+     "published": "2024-09-30",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Makes cement and clinker",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "East African Holding website, Lemi plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Products",
+   "value": "Cement and clinker. Gypsum board and ready-made building parts are part of the wider Lemi project.",
+   "sources": [
+    {
+     "title": "East African Holding website, Lemi plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Main owner",
+   "value": "West China Cement, listed in Hong Kong, about 62%",
+   "sources": [
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Other owner",
+   "value": "East African Mining Corporation, part of East African Holding, 38%",
+   "sources": [
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Parent group",
+   "value": "West China Cement, with East African Holding as the Ethiopian partner",
+   "sources": [
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    },
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+     "published": "2024-10-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Chairman of East African Holding and National Cement in 2024",
+   "value": "Buzuayehu Tadele. Lemi's own general manager was not found.",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+     "published": "2024-10-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Group chief executive of East African Holding",
+   "value": "Biru Wolde",
+   "sources": [
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Addis Insight",
+     "url": "https://addisinsight.net/2024/12/13/from-etb-2900-to-1500-how-lemi-national-cement-is-transforming-ethiopias-cement-market/",
+     "published": "2024-12-13",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Addis Ababa",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/lemi-national-cement-multiple-job-vacancies-in-ethiopia-2026-ce4fbcaa",
+     "published": "2026-07",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Plant",
+   "value": "Lemi, in the Amhara region, about 130 km north of Addis Ababa",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+     "published": "2024-10-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "East African Holding website, Lemi plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    },
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Jobs created by March 2025",
+   "value": "More than 1,000, permanent and temporary together",
+   "sources": [
+    {
+     "title": "Fana",
+     "url": "https://www.fanamc.com/english/lemi-national-cement-factory-delivers-over-7-million-quintiles-of-cement-to-market/",
+     "published": "2025-03-09",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Ethiopia revenue of its main owner in 2025",
+   "value": "RMB 1.66 billion, from Lemi and the Dire Dawa plant together. Lemi alone was not found.",
+   "sources": [
+    {
+     "title": "West China Cement annual results 2025",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/annual/2025/res.pdf",
+     "published": "2026-03",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Use of the plant, first half of 2026",
+   "value": "About 67% of its capacity",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Cost of the first phase",
+   "value": "US$600 million",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+     "published": "2024-10-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "CemNet",
+     "url": "https://www.cemnet.com/News/story/177822/ethiopia-s-pm-inaugurates-lemi-national-cement-plant.html",
+     "published": "2024-09-30",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    },
+    {
+     "title": "East African Holding website, Lemi plant",
+     "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company website"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Dec 2026",
+   "value": "Began buying for a second line that could double output to 10 million tonnes a year",
+   "sources": [
+    {
+     "title": "Birr Metrics",
+     "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+     "published": "2026-12-14",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "March 2025",
+   "value": "Had supplied over 7 million quintals of cement in about six months",
+   "sources": [
+    {
+     "title": "Fana",
+     "url": "https://www.fanamc.com/english/lemi-national-cement-factory-delivers-over-7-million-quintiles-of-cement-to-market/",
+     "published": "2025-03-09",
+     "read_on": "2026-12-25",
+     "type": "state media"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Sept 2024",
+   "value": "Opened by Prime Minister Abiy Ahmed",
+   "sources": [
+    {
+     "title": "Capital Ethiopia",
+     "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+     "published": "2024-10-07",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "CemNet",
+     "url": "https://www.cemnet.com/News/story/177822/ethiopia-s-pm-inaugurates-lemi-national-cement-plant.html",
+     "published": "2024-09-30",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "DCS engineer, equipment administrator and maintenance engineer, Lemi",
+   "value": "Closed 17 July 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/lemi-national-cement-multiple-job-vacancies-in-ethiopia-2026-ce4fbcaa",
+     "published": "2026-07",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C.",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Conflict in the north, 2026",
+   "value": "Its main owner says the Tigray conflict may flare up again, but is far from where it works and sells",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Foreign currency, 2026",
+   "value": "The birr cannot be freely exchanged. The main owner says limits have been easing since July 2024.",
+   "sources": [
+    {
+     "title": "West China Cement interim report 2026",
+     "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other large producers",
+   "value": "Dangote, named as the main competitor",
+   "sources": [
+    {
+     "title": "West China Cement investor presentation, August 2026",
+     "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Cement capacity a year",
+   "versions": [
+    {
+     "value": "5 million tonnes",
+     "source": {
+      "title": "West China Cement investor presentation, August 2026",
+      "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+      "published": "2026-08",
+      "read_on": "2026-12-25",
+      "type": "company filing"
+     }
+    },
+    {
+     "value": "4.5 million tonnes",
+     "source": {
+      "title": "East African Holding website, Lemi plant",
+      "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+      "published": null,
+      "read_on": "2026-12-25",
+      "type": "company website"
+     }
+    }
+   ],
+   "note": "The website may show the original plan."
+  },
+  {
+   "field": "Market share",
+   "versions": [
+    {
+     "value": "More than 33% of Ethiopia's cement supply, says the factory (March 2025)",
+     "source": {
+      "title": "Fana",
+      "url": "https://www.fanamc.com/english/lemi-national-cement-factory-delivers-over-7-million-quintiles-of-cement-to-market/",
+      "published": "2025-03-09",
+      "read_on": "2026-12-25",
+      "type": "state media"
+     }
+    },
+    {
+     "value": "38% of Ethiopia's cement capacity for Lemi and Dire Dawa together (2026)",
+     "source": {
+      "title": "Birr Metrics",
+      "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+      "published": "2026-12-14",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "These measure different things: cement supplied, and what the plants could make."
+  }
+ ],
+ "not_found": [
+  "Lemi's own general manager",
+  "Board members",
+  "Lemi's own revenue or profit",
+  "Exact number of permanent staff",
+  "Birr amount of tax paid",
+  "Court cases or fines"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 25,
+  "fields_not_found": 6,
+  "conflicts": 2,
+  "sources": 12,
+  "common_found": 19,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Lemi National Cement PLC",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "ለሚ ናሽናል ሲሚንቶ",
+     "sources": [
+      {
+       "title": "Fana (Amharic)",
+       "url": "https://t.me/fanatelevision/97113",
+       "published": "2025-08-07",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Private limited company, run as a joint venture",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      },
+      {
+       "title": "East African Holding website, Lemi plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Plant opened",
+     "value": "September 2024",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+       "published": "2024-10-07",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "CemNet",
+       "url": "https://www.cemnet.com/News/story/177822/ethiopia-s-pm-inaugurates-lemi-national-cement-plant.html",
+       "published": "2024-09-30",
+       "read_on": "2026-12-25",
+       "type": "trade magazine"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Makes cement and clinker",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "East African Holding website, Lemi plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Products",
+     "value": "Cement and clinker. Gypsum board and ready-made building parts are part of the wider Lemi project.",
+     "sources": [
+      {
+       "title": "East African Holding website, Lemi plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Main owner",
+     "value": "West China Cement, listed in Hong Kong, about 62%",
+     "sources": [
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Other owner",
+     "value": "East African Mining Corporation, part of East African Holding, 38%",
+     "sources": [
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "found",
+   "items": [
+    {
+     "label": "Parent group",
+     "value": "West China Cement, with East African Holding as the Ethiopian partner",
+     "sources": [
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      },
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+       "published": "2024-10-07",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Chairman of East African Holding and National Cement in 2024",
+     "value": "Buzuayehu Tadele. Lemi's own general manager was not found.",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+       "published": "2024-10-07",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Addis Ababa",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/lemi-national-cement-multiple-job-vacancies-in-ethiopia-2026-ce4fbcaa",
+       "published": "2026-07",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Plant",
+     "value": "Lemi, in the Amhara region, about 130 km north of Addis Ababa",
+     "sources": [
+      {
+       "title": "Capital Ethiopia",
+       "url": "https://capitalethiopia.com/2024/10/07/lemi-national-cement-unveils-ambitious-expansion-plans-following-historic-600-million-greenfield-investment/",
+       "published": "2024-10-07",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "East African Holding website, Lemi plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      },
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Jobs created by March 2025",
+     "value": "More than 1,000, permanent and temporary together",
+     "sources": [
+      {
+       "title": "Fana",
+       "url": "https://www.fanamc.com/english/lemi-national-cement-factory-delivers-over-7-million-quintiles-of-cement-to-market/",
+       "published": "2025-03-09",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Cement capacity a year",
+     "value": "5 million tonnes",
+     "sources": [
+      {
+       "title": "West China Cement investor presentation, August 2026",
+       "url": "https://westchinacement.com/en/ir/presentation/pre2608.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Cement capacity a year",
+     "value": "4.5 million tonnes",
+     "sources": [
+      {
+       "title": "East African Holding website, Lemi plant",
+       "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company website"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Ethiopia revenue of its main owner in 2025",
+     "value": "RMB 1.66 billion, from Lemi and the Dire Dawa plant together. Lemi alone was not found.",
+     "sources": [
+      {
+       "title": "West China Cement annual results 2025",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/annual/2025/res.pdf",
+       "published": "2026-03",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Market share",
+     "value": "More than 33% of Ethiopia's cement supply, says the factory (March 2025)",
+     "sources": [
+      {
+       "title": "Fana",
+       "url": "https://www.fanamc.com/english/lemi-national-cement-factory-delivers-over-7-million-quintiles-of-cement-to-market/",
+       "published": "2025-03-09",
+       "read_on": "2026-12-25",
+       "type": "state media"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Market share",
+     "value": "38% of Ethiopia's cement capacity for Lemi and Dire Dawa together (2026)",
+     "sources": [
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Dec 2026",
+     "value": "Began buying for a second line that could double output to 10 million tonnes a year",
+     "sources": [
+      {
+       "title": "Birr Metrics",
+       "url": "https://birrmetrics.com/west-china-cement-moves-to-expand-lemi-national-operations-after-repatriating-five-million-us-dollars/",
+       "published": "2026-12-14",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "DCS engineer, equipment administrator and maintenance engineer, Lemi",
+     "value": "Closed 17 July 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/lemi-national-cement-multiple-job-vacancies-in-ethiopia-2026-ce4fbcaa",
+       "published": "2026-07",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C.",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Conflict in the north, 2026",
+     "value": "Its main owner says the Tigray conflict may flare up again, but is far from where it works and sells",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Foreign currency, 2026",
+     "value": "The birr cannot be freely exchanged. The main owner says limits have been easing since July 2024.",
+     "sources": [
+      {
+       "title": "West China Cement interim report 2026",
+       "url": "https://doc.irasia.com/listco/hk/westchinacement/interim/2026/intrep.pdf",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/lemi-national-cement.png",
+  "image_url": "https://cdn.prod.website-files.com/640e6699aa9c3462a27cc76a/68c7e884a62f05dde24b2da1_NCSC_logo.jpg",
+  "source": {
+   "title": "East African Holding website, Lemi plant page",
+   "url": "https://www.eastafricanholding.com/projects/national-cement-plc",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": "The National Cement logo, as shown on the owner's page about the Lemi plant"
+ }
+}

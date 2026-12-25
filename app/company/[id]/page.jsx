@@ -8,7 +8,7 @@ import { Family, OpenOwners } from '../../../components/Links';
 import OwnThreads from '../../../components/OwnThreads';
 import { Places, Sign, Size } from '../../../components/Pictures';
 import Weave from '../../../components/Weave';
-import { SHORT, field, getProfile, newsOf, profiles, section, sourcesOf } from '../../../lib/profiles.mjs';
+import { SHORT, field, getProfile, newsOf, openJobs, profiles, section, sourcesOf } from '../../../lib/profiles.mjs';
 import { PICTURES, proof } from '../../../lib/pictures.mjs';
 import { showDate } from '../../../lib/dates.mjs';
 
@@ -37,7 +37,7 @@ export default async function Company({ params }) {
   const peers = companies.filter((c) => c.sector === card.sector && c.id !== p.id);
   const found = p.common.map((c) => c.status !== 'not_found');
   const count = found.filter(Boolean).length;
-  const missing = p.common.filter((c) => c.status === 'not_found').map((c) => c.label.toLowerCase());
+  const missing = p.common.filter((c) => c.status === 'not_found').map((c) => c.label.toLowerCase().replace(/^(english|amharic)/, (w) => w[0].toUpperCase() + w.slice(1)));
   const does = field(p, 'what_it_does').items[0];
   const stats = ['revenue', 'capacity', 'market_share', 'staff']
     .map((k) => field(p, k)).filter((c) => c.status === 'found').map((c) => c.items[0]).slice(0, 3);
@@ -55,7 +55,7 @@ export default async function Company({ params }) {
           <div>
             <h1>{SHORT[p.id]}</h1>
             {p.name_am && <p className="am" lang="am">{p.name_am}</p>}
-            <p className="does">{does.value}. <Sources list={does.sources} /></p>
+            <p className="does">{does.value.replace(/\.$/, '')}. <Sources list={does.sources} /></p>
             <div className="actions">
               <Link className="btn solid" href={`/company/${p.id}/report`}>One-page check</Link>
               {peers.length > 0 && <Link className="btn" href={`/compare?sector=${encodeURIComponent(card.sector)}`}>Compare with {peers.length === 1 ? SHORT[peers[0].id] : 'similar companies'}</Link>}
@@ -133,7 +133,7 @@ export default async function Company({ params }) {
           <Block title="What happened lately">{newsOf(p).length ? <Rows facts={newsOf(p)} /> : <p className="nf">News: not found</p>}</Block>
           <Block title="Jobs">
             <Rows facts={section(p, 8)} />
-            <p className="nf">Jobs open today: not found</p>
+            {openJobs(p).length === 0 && <p className="nf">Jobs open today: not found</p>}
           </Block>
         </div>
 

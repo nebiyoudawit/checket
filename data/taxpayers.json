@@ -8,11 +8,6 @@
    "level": "Platinum"
   },
   {
-   "no": 2,
-   "name": "HEINEKEN BREWERIES SHARE COMPANY",
-   "level": "Platinum"
-  },
-  {
    "no": 3,
    "name": "COMMERCIAL BANK OF ETHIOPIA",
    "level": "Platinum"
@@ -25,16 +20,6 @@
   {
    "no": 5,
    "name": "BGI-ETHIOPIA PRIVATE LIMITED COMPANY",
-   "level": "Platinum"
-  },
-  {
-   "no": 7,
-   "name": "ETHIOPIAN AIRLINES GROUP",
-   "level": "Platinum"
-  },
-  {
-   "no": 8,
-   "name": "EAST AFRICA BOTTLING SHARE COMPANY",
    "level": "Platinum"
   },
   {
@@ -295,11 +280,6 @@
   {
    "no": 86,
    "name": "SNAP TRADING & INDUSTRY PRIVATE LIM",
-   "level": "Platinum"
-  },
-  {
-   "no": 87,
-   "name": "LEMI NATIONAL CEMENT PLC",
    "level": "Platinum"
   },
   {
@@ -1170,8 +1150,23 @@
  ],
  "researched": [
   {
+   "no": 2,
+   "name": "HEINEKEN BREWERIES SHARE COMPANY",
+   "level": "Platinum"
+  },
+  {
    "no": 6,
    "name": "DASHEN BREWERY S.C",
+   "level": "Platinum"
+  },
+  {
+   "no": 7,
+   "name": "ETHIOPIAN AIRLINES GROUP",
+   "level": "Platinum"
+  },
+  {
+   "no": 8,
+   "name": "EAST AFRICA BOTTLING SHARE COMPANY",
    "level": "Platinum"
   },
   {
@@ -1217,6 +1212,11 @@
   {
    "no": 72,
    "name": "HORIZON-ADDIS TYRE MANFACTURING PLC",
+   "level": "Platinum"
+  },
+  {
+   "no": 87,
+   "name": "LEMI NATIONAL CEMENT PLC",
    "level": "Platinum"
   }
  ]

@@ -1,0 +1,1018 @@
+{
+ "id": "ethiopian-airlines",
+ "name_en": "Ethiopian Airlines Group",
+ "name_am": "የኢትዮጵያ አየር መንገድ",
+ "aliases": [
+  "Ethiopian Airlines",
+  "Ethiopian",
+  "ET",
+  "Ethiopian Air Lines",
+  "የኢትዮጵያ አየር መንገድ ግሩፕ"
+ ],
+ "sector": "Transport and logistics",
+ "tax_list_no": 7,
+ "checked_on": "2026-12-25",
+ "facts": [
+  {
+   "section": "1 Identity",
+   "field": "English name",
+   "value": "Ethiopian Airlines Group",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    },
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Amharic name",
+   "value": "የኢትዮጵያ አየር መንገድ",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines Telegram channel",
+     "url": "https://t.me/ethiopian_airlines",
+     "published": null,
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Company type",
+   "value": "Government-owned company",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Ethiopian Airlines annual report 2023/24",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+     "published": "2024",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Founded",
+   "value": "21 December 1945. The first flight was on 8 April 1946.",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "1 Identity",
+   "field": "Website",
+   "value": "ethiopianairlines.com",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Business",
+   "value": "Flies passengers and cargo, repairs aircraft, trains pilots and runs a hotel and catering",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "2 What it does",
+   "field": "Services",
+   "value": "More than 145 international and 25 domestic destinations",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "3 Ownership",
+   "field": "Owner",
+   "value": "Government of Ethiopia, 100%",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Ethiopian Airlines annual report 2023/24",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+     "published": "2024",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Group Chief Executive Officer",
+   "value": "Mesfin Tasew, in the job since March 2022 and extended to 7 August 2027",
+   "sources": [
+    {
+     "title": "Air Cargo Week",
+     "url": "https://aircargoweek.com/ethiopian-airlines-extends-ceo-mesfin-tasews-tenure-to-2027/",
+     "published": "2026-08-17",
+     "read_on": "2026-12-25",
+     "type": "trade magazine"
+    },
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Ethiopian Monitor",
+     "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+     "published": "2026-08-03",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Board chairman",
+   "value": "Adem Farah, appointed November 2026",
+   "sources": [
+    {
+     "title": "allAfrica",
+     "url": "https://allafrica.com/stories/202611170667.html",
+     "published": "2026-11-17",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Pan African Visions",
+     "url": "https://panafricanvisions.com/2026/11/adem-farah-appointed-new-chairman-of-ethiopian-airlines-board-of-directors/",
+     "published": "2026-11-17",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "4 Leaders",
+   "field": "Board members in 2023/24",
+   "value": "Yilma Merdasa (chairman then), Teklewold Atnafu, Sisay Tola, Tadesse Tilahun, Selamawit Dawit and Yasmin Wohabrebbi. The full board today was not found.",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines annual report 2023/24",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+     "published": "2024",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Head office",
+   "value": "Bole International Airport, Addis Ababa",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "5 Locations",
+   "field": "Hubs outside Ethiopia",
+   "value": "Lomé (Togo), Lilongwe (Malawi), Lusaka (Zambia) and Kinshasa (DR Congo)",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Staff in 2025/26",
+   "value": "21,048 full-time employees",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Revenue in 2025/26",
+   "value": "US$9.1 billion, up 20% in a year",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Ethiopian Monitor",
+     "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+     "published": "2026-08-03",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/ethiopian-airlines-flies-past-nine-billion-dollars-as-routes-shut-around-it",
+     "published": "2026-07-29",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Cargo in 2025/26",
+   "value": "897,975 tonnes",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines fact sheet, August 2026",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+     "published": "2026-08",
+     "read_on": "2026-12-25",
+     "type": "company"
+    },
+    {
+     "title": "Ethiopian Monitor",
+     "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+     "published": "2026-08-03",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "6 Size",
+   "field": "Profit before tax in 2023/24",
+   "value": "US$860 million, down 4%",
+   "sources": [
+    {
+     "title": "Ethiopian Airlines annual report 2023/24",
+     "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+     "published": "2024",
+     "read_on": "2026-12-25",
+     "type": "company filing"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "Nov 2026",
+   "value": "Named a new board chairman and reported a data breach in its ShebaMiles programme",
+   "sources": [
+    {
+     "title": "allAfrica",
+     "url": "https://allafrica.com/stories/202611170667.html",
+     "published": "2026-11-17",
+     "read_on": "2026-12-25",
+     "type": "news"
+    },
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/hackers-breach-shebamiles-not-its-miles-airline-says",
+     "published": "2026-11-19",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "7 Timeline",
+   "field": "July 2026",
+   "value": "Reported its highest revenue so far. The profit was not published.",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/ethiopian-airlines-flies-past-nine-billion-dollars-as-routes-shut-around-it",
+     "published": "2026-07-29",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "8 Hiring",
+   "field": "Junior flight dispatcher, Addis Ababa",
+   "value": "Registration open until 28 Dec 2026",
+   "sources": [
+    {
+     "title": "EtCareers job board",
+     "url": "https://etcareers.com/jobs/ethiopian-airlines-job-vacancy-2026-jr-flight-dispatcher-6b4d4d02",
+     "published": "2026-12-24",
+     "read_on": "2026-12-25",
+     "type": "job board"
+    }
+   ]
+  },
+  {
+   "section": "9 Trust signals",
+   "field": "Taxpayer award",
+   "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Data breach, Nov 2026",
+   "value": "Hackers reached thousands of ShebaMiles member accounts. The airline said it was contained and saw no sign that financial data was taken.",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/hackers-breach-shebamiles-not-its-miles-airline-says",
+     "published": "2026-11-19",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Fuel cost, 2026",
+   "value": "Fuel grew to more than half of its running costs. It expected to stay in profit, but with a thinner margin.",
+   "sources": [
+    {
+     "title": "The Reporter Ethiopia",
+     "url": "https://www.thereporterethiopia.com/51091/",
+     "published": "2026-06-08",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "10 Risks",
+   "field": "Closed airspace, 2026",
+   "value": "Suspended flights to 10 cities because of conflict in the Middle East",
+   "sources": [
+    {
+     "title": "Addis Fortune",
+     "url": "https://addisfortune.news/news-alert/ethiopian-airlines-flies-past-nine-billion-dollars-as-routes-shut-around-it",
+     "published": "2026-07-29",
+     "read_on": "2026-12-25",
+     "type": "news"
+    }
+   ]
+  },
+  {
+   "section": "11 Compare",
+   "field": "Other government-owned platinum taxpayers",
+   "value": "Ethio telecom, Commercial Bank of Ethiopia, and Ethiopian Shipping and Logistics",
+   "sources": [
+    {
+     "title": "Ministry of Revenues newspaper, issue 190",
+     "url": "https://t.me/MoREthiopiaOfficial/7884",
+     "published": "2025-10-22",
+     "read_on": "2026-12-25",
+     "type": "government"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "field": "Aircraft",
+   "versions": [
+    {
+     "value": "149 in the fleet",
+     "source": {
+      "title": "Ethiopian Airlines fact sheet, August 2026",
+      "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+      "published": "2026-08",
+      "read_on": "2026-12-25",
+      "type": "company"
+     }
+    },
+    {
+     "value": "More than 170",
+     "source": {
+      "title": "Ethiopian Monitor",
+      "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+      "published": "2026-08-03",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "The first is the airline's own count of current aircraft. The second may include aircraft counted differently."
+  },
+  {
+   "field": "Passengers in 2025/26",
+   "versions": [
+    {
+     "value": "20.43 million",
+     "source": {
+      "title": "Ethiopian Airlines fact sheet, August 2026",
+      "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+      "published": "2026-08",
+      "read_on": "2026-12-25",
+      "type": "company"
+     }
+    },
+    {
+     "value": "20.7 million",
+     "source": {
+      "title": "Ethiopian Monitor",
+      "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+      "published": "2026-08-03",
+      "read_on": "2026-12-25",
+      "type": "news"
+     }
+    }
+   ],
+   "note": "The airline's fact sheet prints 'billion' by mistake. The sizes only make sense as millions."
+  }
+ ],
+ "not_found": [
+  "Market share",
+  "Profit for 2025/26",
+  "Full board today",
+  "Total debt",
+  "Safety record (we did not research it)",
+  "Open court cases"
+ ],
+ "rejected": [],
+ "evidence": {
+  "facts_found": 25,
+  "fields_not_found": 6,
+  "conflicts": 2,
+  "sources": 12,
+  "common_found": 18,
+  "common_total": 20
+ },
+ "common": [
+  {
+   "key": "name_en",
+   "label": "English name",
+   "status": "found",
+   "items": [
+    {
+     "label": "English name",
+     "value": "Ethiopian Airlines Group",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      },
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "name_am",
+   "label": "Amharic name",
+   "status": "found",
+   "items": [
+    {
+     "label": "Amharic name",
+     "value": "የኢትዮጵያ አየር መንገድ",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines Telegram channel",
+       "url": "https://t.me/ethiopian_airlines",
+       "published": null,
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "company_type",
+   "label": "Company type",
+   "status": "found",
+   "items": [
+    {
+     "label": "Company type",
+     "value": "Government-owned company",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Ethiopian Airlines annual report 2023/24",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+       "published": "2024",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "founded",
+   "label": "Founded or opened",
+   "status": "found",
+   "items": [
+    {
+     "label": "Founded",
+     "value": "21 December 1945. The first flight was on 8 April 1946.",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "what_it_does",
+   "label": "What it does",
+   "status": "found",
+   "items": [
+    {
+     "label": "Business",
+     "value": "Flies passengers and cargo, repairs aircraft, trains pilots and runs a hotel and catering",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "products",
+   "label": "Products or brands",
+   "status": "found",
+   "items": [
+    {
+     "label": "Services",
+     "value": "More than 145 international and 25 domestic destinations",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "owner",
+   "label": "Owner",
+   "status": "found",
+   "items": [
+    {
+     "label": "Owner",
+     "value": "Government of Ethiopia, 100%",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Ethiopian Airlines annual report 2023/24",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+       "published": "2024",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "group",
+   "label": "Group it belongs to",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "top_leader",
+   "label": "Top leader",
+   "status": "found",
+   "items": [
+    {
+     "label": "Group Chief Executive Officer",
+     "value": "Mesfin Tasew, in the job since March 2022 and extended to 7 August 2027",
+     "sources": [
+      {
+       "title": "Air Cargo Week",
+       "url": "https://aircargoweek.com/ethiopian-airlines-extends-ceo-mesfin-tasews-tenure-to-2027/",
+       "published": "2026-08-17",
+       "read_on": "2026-12-25",
+       "type": "trade magazine"
+      },
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Ethiopian Monitor",
+       "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+       "published": "2026-08-03",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "board",
+   "label": "Board members",
+   "status": "found",
+   "items": [
+    {
+     "label": "Board chairman",
+     "value": "Adem Farah, appointed November 2026",
+     "sources": [
+      {
+       "title": "allAfrica",
+       "url": "https://allafrica.com/stories/202611170667.html",
+       "published": "2026-11-17",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Pan African Visions",
+       "url": "https://panafricanvisions.com/2026/11/adem-farah-appointed-new-chairman-of-ethiopian-airlines-board-of-directors/",
+       "published": "2026-11-17",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Board members in 2023/24",
+     "value": "Yilma Merdasa (chairman then), Teklewold Atnafu, Sisay Tola, Tadesse Tilahun, Selamawit Dawit and Yasmin Wohabrebbi. The full board today was not found.",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines annual report 2023/24",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/annual-performance-reports/et-annual-report-2023-24.pdf?sfvrsn=1786168e_2",
+       "published": "2024",
+       "read_on": "2026-12-25",
+       "type": "company filing"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "head_office",
+   "label": "Head office",
+   "status": "found",
+   "items": [
+    {
+     "label": "Head office",
+     "value": "Bole International Airport, Addis Ababa",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "sites",
+   "label": "Factories or branches",
+   "status": "found",
+   "items": [
+    {
+     "label": "Hubs outside Ethiopia",
+     "value": "Lomé (Togo), Lilongwe (Malawi), Lusaka (Zambia) and Kinshasa (DR Congo)",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "staff",
+   "label": "Staff",
+   "status": "found",
+   "items": [
+    {
+     "label": "Staff in 2025/26",
+     "value": "21,048 full-time employees",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "capacity",
+   "label": "Size or capacity",
+   "status": "sources_disagree",
+   "items": [
+    {
+     "label": "Aircraft",
+     "value": "149 in the fleet",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      }
+     ],
+     "conflict": true
+    },
+    {
+     "label": "Aircraft",
+     "value": "More than 170",
+     "sources": [
+      {
+       "title": "Ethiopian Monitor",
+       "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+       "published": "2026-08-03",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": true
+    }
+   ]
+  },
+  {
+   "key": "revenue",
+   "label": "Revenue",
+   "status": "found",
+   "items": [
+    {
+     "label": "Revenue in 2025/26",
+     "value": "US$9.1 billion, up 20% in a year",
+     "sources": [
+      {
+       "title": "Ethiopian Airlines fact sheet, August 2026",
+       "url": "https://corporate.ethiopianairlines.com/docs/default-source/ethiopian-factsheet/ethiopian-fact-sheet_august2026.pdf?sfvrsn=fe3e5a4b_2",
+       "published": "2026-08",
+       "read_on": "2026-12-25",
+       "type": "company"
+      },
+      {
+       "title": "Ethiopian Monitor",
+       "url": "https://ethiopianmonitor.com/2026/08/03/ethiopian-airlines-sees-20-revenue-increase/",
+       "published": "2026-08-03",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/news-alert/ethiopian-airlines-flies-past-nine-billion-dollars-as-routes-shut-around-it",
+       "published": "2026-07-29",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "market_share",
+   "label": "Market share",
+   "status": "not_found",
+   "items": []
+  },
+  {
+   "key": "latest_news",
+   "label": "Latest news",
+   "status": "found",
+   "items": [
+    {
+     "label": "Nov 2026",
+     "value": "Named a new board chairman and reported a data breach in its ShebaMiles programme",
+     "sources": [
+      {
+       "title": "allAfrica",
+       "url": "https://allafrica.com/stories/202611170667.html",
+       "published": "2026-11-17",
+       "read_on": "2026-12-25",
+       "type": "news"
+      },
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/news-alert/hackers-breach-shebamiles-not-its-miles-airline-says",
+       "published": "2026-11-19",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "latest_hiring",
+   "label": "Latest hiring",
+   "status": "found",
+   "items": [
+    {
+     "label": "Junior flight dispatcher, Addis Ababa",
+     "value": "Registration open until 28 Dec 2026",
+     "sources": [
+      {
+       "title": "EtCareers job board",
+       "url": "https://etcareers.com/jobs/ethiopian-airlines-job-vacancy-2026-jr-flight-dispatcher-6b4d4d02",
+       "published": "2026-12-24",
+       "read_on": "2026-12-25",
+       "type": "job board"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "tax_award",
+   "label": "Taxpayer award",
+   "status": "found",
+   "items": [
+    {
+     "label": "Taxpayer award",
+     "value": "Platinum, 2017 E.C., and listed among the 30 repeat platinum winners",
+     "sources": [
+      {
+       "title": "Ministry of Revenues newspaper, issue 190",
+       "url": "https://t.me/MoREthiopiaOfficial/7884",
+       "published": "2025-10-22",
+       "read_on": "2026-12-25",
+       "type": "government"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  },
+  {
+   "key": "risk",
+   "label": "Risk to know about",
+   "status": "found",
+   "items": [
+    {
+     "label": "Data breach, Nov 2026",
+     "value": "Hackers reached thousands of ShebaMiles member accounts. The airline said it was contained and saw no sign that financial data was taken.",
+     "sources": [
+      {
+       "title": "Addis Fortune",
+       "url": "https://addisfortune.news/news-alert/hackers-breach-shebamiles-not-its-miles-airline-says",
+       "published": "2026-11-19",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    },
+    {
+     "label": "Fuel cost, 2026",
+     "value": "Fuel grew to more than half of its running costs. It expected to stay in profit, but with a thinner margin.",
+     "sources": [
+      {
+       "title": "The Reporter Ethiopia",
+       "url": "https://www.thereporterethiopia.com/51091/",
+       "published": "2026-06-08",
+       "read_on": "2026-12-25",
+       "type": "news"
+      }
+     ],
+     "conflict": false
+    }
+   ]
+  }
+ ],
+ "logo": {
+  "file": "logos/ethiopian-airlines.png",
+  "image_url": "https://corporate.ethiopianairlines.com/images/default-source/star-alliance-airlines/et-logo-for-web.jpg?sfvrsn=dbe31d20_2",
+  "source": {
+   "title": "Ethiopian Airlines corporate website",
+   "url": "https://corporate.ethiopianairlines.com/",
+   "published": null,
+   "read_on": "2026-12-25",
+   "type": "company"
+  },
+  "show_on": "light",
+  "note": "The Star Alliance mark beside it was cropped out"
+ }
+}
