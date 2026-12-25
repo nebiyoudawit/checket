@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
-import { logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
+import { findLogo, logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
 import { mentions, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
@@ -185,4 +185,14 @@ test('the legal form is read only when it follows the company name', () => {
 test('a commercial director is not the top leader', () => {
   const page = { text: 'Neil Campford, commercial director of Awash Wine' };
   assert.match(whyDrop({ key: 'top_leader', label: 'Commercial Director', value: 'Neil Campford', quote: page.text }, page, ['Awash Wine']), /top leader/);
+});
+
+test('a web address that was taken over by another site gives no logo', async () => {
+  const real = globalThis.fetch, html = '<title>Casino</title><img class="logo" src="/logo.png">';
+  try {
+    globalThis.fetch = async (u) => (String(u).startsWith('https://zantacement.com') ? new Response(null, { status: 302, headers: { location: 'https://casino.example/' } }) : new Response(html, { headers: { 'content-type': 'text/html' } }));
+    assert.equal(await findLogo('https://zantacement.com/', AbortSignal.timeout(1000)), null);
+    globalThis.fetch = async () => new Response(html, { headers: { 'content-type': 'text/html' } });
+    assert.equal(await findLogo('https://zantacement.com/', AbortSignal.timeout(1000), Promise.resolve([]), ['Zanta Cement']), null);
+  } finally { globalThis.fetch = real; }
 });
