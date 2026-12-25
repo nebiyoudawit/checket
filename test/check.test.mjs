@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
-import { logoLinks, ownSite, publicUrl } from '../lib/live/logo.mjs';
+import { logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
 import { mentions, removeContacts, trustedDate, whyDrop } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
@@ -168,4 +168,9 @@ test('a short Amharic name passes, and an event is not an owner', () => {
   const page = { text: 'ኢትዮ ቴሌኮም። The conversion from a public enterprise took place in 2024.' };
   assert.equal(whyDrop({ key: 'name_am', value: 'ኢትዮ ቴሌኮም', quote: 'ኢትዮ ቴሌኮም' }, page, ['Ethio Telecom']), null);
   assert.match(whyDrop({ key: 'owner', value: 'The conversion from a public enterprise', quote: 'The conversion from a public enterprise' }, page, ['Ethio Telecom']), /event/);
+});
+
+test('the web address printed on a page beats a suggested one', () => {
+  const pages = [{ url: 'https://directory.example/bgi', text: 'BGI Ethiopia, brewery. Web: www.bgiethiopia.com' }];
+  assert.equal(siteOf(pages, ['BGI Ethiopia'], 'bgietiopia.com'), 'https://bgiethiopia.com/');
 });

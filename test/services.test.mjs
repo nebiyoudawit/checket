@@ -1,6 +1,6 @@
 import test, { afterEach, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { ready, webSearch } from '../lib/live/services.mjs';
+import { gemini, ready, webSearch } from '../lib/live/services.mjs';
 
 const KEYS = ['GEMINI_API_KEY', 'EXA_API_KEY', 'TAVILY_API_KEY', 'EXA_BASE_URL', 'TAVILY_BASE_URL'];
 const before = Object.fromEntries(KEYS.map((k) => [k, process.env[k]])), realFetch = globalThis.fetch, realLog = console.error;
@@ -48,4 +48,17 @@ test('a search that fails everywhere says so instead of looking empty', async ()
   process.env.EXA_API_KEY = 'x';
   globalThis.fetch = async () => reply({}, 402);
   await assert.rejects(webSearch('Zanta'), /402/);
+});
+
+test('a model that reached its limit for the day is skipped, and the next one answers', async () => {
+  const asked = [];
+  globalThis.fetch = async (url) => {
+    const model = url.match(/models\/([^:]+)/)[1];
+    asked.push(model);
+    if (model === 'gemini-3.8-flash') return reply({ error: { details: [{ violations: [{ quotaId: 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', quotaValue: '20' }] }] } }, 429);
+    return reply({ candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }] });
+  };
+  assert.deepEqual(await gemini('x', {}), { ok: true });
+  assert.deepEqual(await gemini('x', {}), { ok: true });
+  assert.deepEqual(asked, ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.6-flash']);
 });
