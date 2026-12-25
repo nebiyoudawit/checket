@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
 import { findLogo, logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
-import { decide } from '../lib/live/who.mjs';
+import { decide, sameWords } from '../lib/live/who.mjs';
 import { foundingLines, mentions, provenYear, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
@@ -334,4 +334,9 @@ test('a company selling something else is not a change of its owner', () => {
   assert.equal(say('Dashen Bank was acquired by Selam Holdings'), null);
   assert.equal(say('Selam Holdings bought a stake in Dashen Bank'), null);
   assert.equal(say('The owners of Dashen Bank sold a 40 percent stake'), null);
+});
+
+test('two spellings of one name are one choice', () => {
+  assert.equal(sameWords('Zemen Technologies PLC', 'Zemen Technology'), true);
+  assert.equal(sameWords('Zemen Bank', 'Zemen Technology'), false);
 });
