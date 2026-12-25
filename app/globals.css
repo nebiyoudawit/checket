@@ -347,8 +347,8 @@ thead .badge.large { width: 170px; height: 90px; }
 .working strong { font-weight: 600; font-size: 20px; }
 .plain.live h2 { margin: 44px auto 18px; }
 .plain.live .lab h2 { margin: 0 0 18px; }
-.maingrid { align-items: start; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px; }
-.maingrid > div { background: #f2f7f4; border-radius: 16px; padding: 18px 20px; min-width: 0; overflow-wrap: anywhere; }
+.maingrid { columns: 3 290px; column-gap: 14px; }
+.maingrid > div { background: #f2f7f4; border-radius: 16px; padding: 18px 20px; margin-bottom: 14px; break-inside: avoid; overflow-wrap: anywhere; }
 .maingrid > div[data-state='looking'], .maingrid > div[data-state='not_found'], .maingrid > div[data-state='could_not_check'] { background: none; box-shadow: inset 0 0 0 1px var(--line); }
 .maingrid strong { display: block; font-weight: 600; font-size: 21px; line-height: 1.3; }
 .maingrid .cellfact > .flabel { font-size: 14px; }

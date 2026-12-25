@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
 import { logoLinks, ownSite, publicUrl, siteOf } from '../lib/live/logo.mjs';
-import { mentions, removeContacts, trustedDate, whyDrop } from '../lib/live/text.mjs';
+import { mentions, removeContacts, trustedDate, whyDrop, legalForm } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
 const PAGE = { url: 'https://news.example/zanta', title: 'Zanta Cement grows', score: 1, date: '2026-05-02',
@@ -106,7 +106,8 @@ test('an owner named before a reported sale gets a warning', () => {
     fact('owner', 'Owner', 'Old Fund', '2017-12-07'), fact('owner', 'Owner', 'New Holdings', '2025-02-01'), fact('owner', 'Owner', 'Undated Fund', null),
     fact('owner', 'Sale in 2024', 'Old Fund sold it', '2024-08-29', { change: true }),
   ], '2025-06-01');
-  assert.equal(items[0].change, true);
+  assert.equal(items[0].value, 'New Holdings');
+  assert.ok(items.slice(0, 2).every((i) => !i.warning) && items.slice(2).every((i) => i.warning));
   const warned = Object.fromEntries(items.map((i) => [i.value, i.warning]));
   assert.match(warned['Old Fund'], /29 August 2024 reports a change of owner/);
   assert.match(warned['Undated Fund'], /change of owner/);
@@ -114,7 +115,7 @@ test('an owner named before a reported sale gets a warning', () => {
 });
 
 test('old figures get a warning, and two staff counts disagree unless their years differ', () => {
-  const [a, b] = combine([fact('staff', 'Staff', '261', '2019-01-01'), fact('staff', 'Number of employees', '1,000', '2025-01-01')], '2025-06-01');
+  const [b, a] = combine([fact('staff', 'Staff', '261', '2019-01-01'), fact('staff', 'Number of employees', '1,000', '2025-01-01')], '2025-06-01');
   assert.ok(a.conflict && b.conflict);
   assert.match(a.warning, /From 2019/);
   assert.equal(b.warning, null);
@@ -173,4 +174,15 @@ test('a short Amharic name passes, and an event is not an owner', () => {
 test('the web address printed on a page beats a suggested one', () => {
   const pages = [{ url: 'https://directory.example/bgi', text: 'BGI Ethiopia, brewery. Web: www.bgiethiopia.com' }];
   assert.equal(siteOf(pages, ['BGI Ethiopia'], 'bgietiopia.com'), 'https://bgiethiopia.com/');
+});
+
+test('the legal form is read only when it follows the company name', () => {
+  assert.equal(legalForm('Awash Wine Share Company | 8miles', ['Awash Wine']), 'Share company');
+  assert.equal(legalForm('Kerchanshe Trading PLC exports coffee', ['Kerchanshe Trading']), 'Private limited company');
+  assert.equal(legalForm('Awash Wine scored well. Other Share Company', ['Awash Wine']), null);
+});
+
+test('a commercial director is not the top leader', () => {
+  const page = { text: 'Neil Campford, commercial director of Awash Wine' };
+  assert.match(whyDrop({ key: 'top_leader', label: 'Commercial Director', value: 'Neil Campford', quote: page.text }, page, ['Awash Wine']), /top leader/);
 });
