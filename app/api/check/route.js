@@ -1,6 +1,6 @@
 import { runCheck } from '../../../lib/live/check.mjs';
 import { award, onTheList } from '../../../lib/live/listed.mjs';
-import { gemini, missingKeys, tavily } from '../../../lib/live/services.mjs';
+import { gemini, ready, webSearch } from '../../../lib/live/services.mjs';
 import { normalise } from '../../../lib/search.mjs';
 
 export const maxDuration = 90;
@@ -29,7 +29,7 @@ export async function POST(request) {
   if (old && Date.now() - old.at < DAY && !body.again) return Response.json({ saved: old.profile });
 
   const { listed, others } = onTheList(name);
-  if (missingKeys().length) return Response.json({ code: 'off', listed, award }, { status: 503 });
+  if (!ready()) return Response.json({ code: 'off', listed, award }, { status: 503 });
   if (tooMany(request.headers.get('x-forwarded-for')?.split(',')[0] ?? 'local')) return fail('busy', 'Too many checks in a short time. Try again in ten minutes.', 429);
 
   const encoder = new TextEncoder();
@@ -37,7 +37,7 @@ export async function POST(request) {
     async start(controller) {
       const emit = (event) => { try { controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`)); } catch { /* the visitor left */ } };
       try {
-        const profile = await runCheck({ name, listed, award, others, search: tavily, ask: gemini, emit });
+        const profile = await runCheck({ name, listed, award, others, search: webSearch, ask: gemini, emit });
         if (!profile.problems.length && profile.pages.length) {
           if (saved.size > 500) saved.clear();
           saved.set(key, { at: Date.now(), profile });

@@ -37,11 +37,11 @@ npm run dev
 
 Then open http://localhost:3000. `npm test` runs the tests.
 
-Live checks need two keys, in a `.env.local` file or in the host's settings. Never commit them.
+Live checks need two keys, in a `.env.local` file or in the host's settings: one for the AI, and one for web search from either [Exa](https://exa.ai) or [Tavily](https://tavily.com). With both search keys, Exa steps in when Tavily fails. Never commit them.
 
 ```
 GEMINI_API_KEY=
-TAVILY_API_KEY=
+EXA_API_KEY=       # or TAVILY_API_KEY
 ```
 
 Without the keys, everything else works and the live check says it is switched off.
