@@ -97,3 +97,31 @@ test('similar company names are kept apart', () => {
   assert.equal(onTheList('Dashen Bank').others.some((n) => /Dashen Brewery/.test(n)), true);
   assert.equal(mentions('Dashen Bank opened a branch', ['Dashen Brewery']), false);
 });
+
+const fact = (key, label, value, published, more = {}) => ({ key, label, value, sources: [{ url: `https://${value}.example`, published }], ...more });
+
+test('an owner named before a reported sale gets a warning', () => {
+  const items = combine([
+    fact('owner', 'Owner', 'Old Fund', '2017-12-07'), fact('owner', 'Owner', 'New Holdings', '2025-02-01'), fact('owner', 'Owner', 'Undated Fund', null),
+    fact('owner', 'Sale in 2024', 'Old Fund sold it', '2024-08-29', { change: true }),
+  ], '2025-06-01');
+  assert.equal(items[0].change, true);
+  const warned = Object.fromEntries(items.map((i) => [i.value, i.warning]));
+  assert.match(warned['Old Fund'], /29 August 2024 reports a change of owner/);
+  assert.match(warned['Undated Fund'], /change of owner/);
+  assert.equal(warned['New Holdings'], null);
+});
+
+test('old figures get a warning, and two staff counts disagree unless their years differ', () => {
+  const [a, b] = combine([fact('staff', 'Staff', '261', '2019-01-01'), fact('staff', 'Number of employees', '1,000', '2025-01-01')], '2025-06-01');
+  assert.ok(a.conflict && b.conflict);
+  assert.match(a.warning, /From 2019/);
+  assert.equal(b.warning, null);
+  assert.ok(!combine([fact('staff', 'Staff in 2019', '261', null), fact('staff', 'Staff in 2024', '1,000', null)]).some((i) => i.conflict));
+  assert.ok(!combine([fact('staff', 'Women on staff', '84', null), fact('staff', 'Staff', '613', null)]).some((i) => i.conflict));
+});
+
+test('contact databases and machine-written summaries are never a source', async () => {
+  const p = await go({ search: async () => [PAGE, { ...PAGE, url: 'https://exa.ai/library/person/1' }, { ...PAGE, url: 'https://people.equilar.com/bio/1' }] });
+  assert.deepEqual(p.pages.map((x) => x.url), [PAGE.url]);
+});

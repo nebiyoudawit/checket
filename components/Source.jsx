@@ -28,11 +28,11 @@ export function Cell({ item }) {
   const clash = item.items.filter((i) => i.conflict), rest = item.items.filter((i) => !i.conflict);
   return (
     <>
-      {rest.map((i) => <div key={i.label + i.value} className="cellfact">{!same(i.label, item.label) && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong><Sources list={i.sources} /></div>)}
+      {rest.map((i) => <div key={i.label + i.value} className="cellfact">{!same(i.label, item.label) && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong>{i.warning && <span className="warn">{i.warning}</span>}<Sources list={i.sources} /></div>)}
       {clash.length > 0 && (
         <div className="clash">
           <b>Sources disagree</b>
-          {clash.map((i, n) => <div key={i.label + i.value}>{!same(i.label, item.label) && i.label !== clash[n - 1]?.label && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong><Sources list={i.sources} /></div>)}
+          {clash.map((i, n) => <div key={i.label + i.value}>{!same(i.label, item.label) && i.label !== clash[n - 1]?.label && <span className="flabel">{i.label}</span>}<strong>{i.value}</strong>{i.warning && <span className="warn">{i.warning}</span>}<Sources list={i.sources} /></div>)}
         </div>
       )}
     </>

@@ -153,6 +153,8 @@ thead th a { display: block; margin-top: 10px; color: var(--navy); font: 700 26p
 tbody th { font-weight: 400; color: var(--quiet); font-size: 16px; }
 thead td, tbody th { width: 170px; }
 td strong, dd strong { display: block; font-weight: 600; line-height: 1.35; }
+.warn { display: table; margin: 4px 0; padding: 3px 10px; border-radius: 8px; background: #fff4d6; font-size: 16px; }
+.clash .warn { background: #fff; }
 .cellfact + .cellfact, .cellfact + .clash { margin-top: 12px; }
 /* ---------- threads between things ---------- */
 .ropes { position: relative; }
