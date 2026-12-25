@@ -232,3 +232,32 @@ test('pages an AI wrote are not used', async () => {
   const p = await go({ search: async () => [PAGE, { ...PAGE, url: 'https://b.example/x', title: '[Gen-AI Analysis] Zanta Cement grows' }] });
   assert.deepEqual(p.pages.map((x) => x.url), [PAGE.url]);
 });
+
+test('a shareholder list newer than the sale is not called out of date', () => {
+  const items = combine([
+    fact('owner', 'Shareholders in 2023', 'Abol Group owns 43.8%', null), fact('owner', 'Owner in 2020', 'Old Fund', null),
+    fact('owner', 'Acquisition of shares', 'Selam Holdings bought a 40% stake from Old Fund', '2022-07-02', { change: true }),
+  ], '2026-12-25');
+  const warned = Object.fromEntries(items.map((i) => [i.label, i.warning]));
+  assert.equal(warned['Shareholders in 2023'], null);
+  assert.equal(warned['Acquisition of shares'], null);
+  assert.match(warned['Owner in 2020'], /out of date/);
+});
+
+test('a year and a fuller date in the same year are one founding date', () => {
+  const items = combine([fact('founded', 'Year established', '2008', null), fact('founded', 'Date established', 'September 2008', null)]);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].value, 'September 2008');
+  assert.equal(items[0].sources.length, 2);
+  assert.equal(combine([fact('founded', 'Founded', '2008', null), fact('founded', 'Founded', 'May 2010', null)]).length, 2);
+});
+
+test('a board chairman is not the top leader, an executive chairman is', () => {
+  const page = { text: 'Abebe Kebede, chairman of Zanta Cement' }, f = { key: 'top_leader', value: 'Abebe Kebede', quote: page.text };
+  assert.match(whyDrop({ ...f, label: 'Board Chairman' }, page, ['Zanta Cement']), /chair/);
+  assert.equal(whyDrop({ ...f, label: 'Executive Chairman' }, page, ['Zanta Cement']), null);
+});
+
+test('an old risk says when it is from', () => {
+  assert.match(combine([fact('risk', 'Risk', 'Short of cash', '2024-06-29')], '2026-12-25')[0].warning, /From 2024/);
+});

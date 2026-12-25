@@ -81,6 +81,8 @@ nav a:hover { text-decoration: underline; }
 
 /* ---------- company ---------- */
 .company, .plain, .report { padding: 0 max(5vw, 20px); font-size: 18px; }
+/* On wide screens the page itself keeps the content in the middle, so no child can slip to the left. */
+.company, .plain { padding-left: max(5vw, 20px, calc(50% - 660px)); padding-right: max(5vw, 20px, calc(50% - 660px)); }
 .company > *, .plain > * { max-width: 1320px; margin-left: auto; margin-right: auto; }
 .intro { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 30px 60px; padding: 54px 0 44px; }
 .intro > div { flex: 1 1 540px; }
