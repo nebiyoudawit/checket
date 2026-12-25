@@ -3,7 +3,7 @@ import { award, onTheList } from '../../../lib/live/listed.mjs';
 import { gemini, ready, webSearch } from '../../../lib/live/services.mjs';
 import { normalise } from '../../../lib/search.mjs';
 
-export const maxDuration = 90;
+export const maxDuration = 180;
 export const dynamic = 'force-dynamic';
 
 // Kept in memory only: a saved result is reused for a day, and one visitor cannot use up the free limits.
@@ -37,8 +37,8 @@ export async function POST(request) {
     async start(controller) {
       const emit = (event) => { try { controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`)); } catch { /* the visitor left */ } };
       try {
-        const profile = await runCheck({ name, listed, award, others, search: webSearch, ask: gemini, emit });
-        if (!profile.problems.length && profile.pages.length) {
+        const profile = await runCheck({ name, listed, award, others, search: webSearch, ask: (prompt, schema, signal, light) => gemini(prompt, schema, signal, { light, report: (text) => emit({ type: 'retry', text }) }), emit });
+        if (!profile.problems.length && profile.facts > 2) {
           if (saved.size > 500) saved.clear();
           saved.set(key, { at: Date.now(), profile });
         }

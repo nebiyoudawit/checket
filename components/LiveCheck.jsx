@@ -2,25 +2,50 @@
 import { useEffect, useRef, useState } from 'react';
 import Ropes from './Ropes';
 import { Cell, Fact, Source, Sources } from './Source';
-import Weave from './Weave';
 import { sourceDate } from '../lib/dates.mjs';
+
+const MAIN = 8; // the server sends the eight main details first
 
 const STAGES = [['search', 'Searching the web'], ['read', 'Reading the pages'], ['check', 'Checking every fact']];
 
-function Result({ profile }) {
-  const found = profile.common.filter((c) => c.items.length).length;
+/** The logo, on a dark square when the picture itself is nearly white. */
+function LiveLogo({ logo, name }) {
+  const [dark, setDark] = useState(false);
+  if (logo?.status === 'looking') return <span className="livelogo looking">Looking for the logo</span>;
+  if (logo?.status !== 'found') return <span className="livelogo none">Logo not found</span>;
+  const look = ({ target }) => {
+    const c = Object.assign(document.createElement('canvas'), { width: 40, height: 40 }).getContext('2d');
+    c.drawImage(target, 0, 0, 40, 40);
+    const d = c.getImageData(0, 0, 40, 40).data;
+    let light = 0, seen = 0;
+    for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 60) { seen += 1; if (d[i] + d[i + 1] + d[i + 2] > 690) light += 1; }
+    setDark(seen > 0 && seen < 1500 && light / seen > 0.85);
+  };
+  return <figure className="livelogo"><span className={dark ? 'dark' : ''}><img src={logo.image} alt={`${name} logo`} onLoad={look} /></span><figcaption><Source s={logo.source} /></figcaption></figure>;
+}
+
+const State = ({ c }) => (c.status === 'looking' ? <span className="looking">Still looking</span> : c.status === 'could_not_check' ? <span className="nf">Could not check</span> : <Cell item={c} />);
+const found = (c) => c.items.length > 0;
+
+/** The profile as far as we have it. The same view is used while checking and when done. */
+function Profile({ name, common, logo, children }) {
+  const main = common.slice(0, MAIN), rest = common.slice(MAIN);
+  return (
+    <>
+      <div className="livehead"><h1>{name}</h1><LiveLogo logo={logo} name={name} /></div>
+      {children}
+      <h2>Main details</h2>
+      <div className="maingrid">{main.map((c) => <div key={c.key} data-state={c.status}><span className="flabel">{c.label}</span><State c={c} /></div>)}</div>
+      <h2>More about it</h2>
+      <dl>{rest.map((c) => <div key={c.key}><dt>{c.label}</dt><dd><State c={c} /></dd></div>)}</dl>
+    </>
+  );
+}
+
+function Extras({ profile }) {
   const [all, setAll] = useState(false);
   return (
     <>
-      <p className="lead">
-        {profile.pages.length
-          ? `Built live in ${profile.seconds} seconds from ${profile.pages.length} public pages. We found ${found} of the 20 main facts.`
-          : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}
-      </p>
-      {profile.pages.length > 0 && <Weave found={profile.common.map((c) => c.items.length > 0)} />}
-      <dl>{profile.common.map((c) => (
-        <div key={c.key}><dt>{c.label}</dt><dd>{c.status === 'could_not_check' ? <span className="nf">Could not check</span> : <Cell item={c} />}</dd></div>
-      ))}</dl>
       {profile.dropped.length > 0 && (
         <section className="dropped">
           <h2>Thrown out by our checks</h2>
@@ -38,32 +63,39 @@ function Result({ profile }) {
 
 export default function LiveCheck({ name }) {
   const [run, setRun] = useState(0);
-  const [state, setState] = useState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0 });
+  const [state, setState] = useState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0, common: [], logo: null, done: 0, doing: 'Starting' });
   const [end, setEnd] = useState(null);   // { profile } | { off, listed, award } | { error }
   const [seconds, setSeconds] = useState(0);
+  const [opened, setOpened] = useState(false);   // false: the threads. true: the profile, still filling in
   const began = useRef(0);
 
   useEffect(() => {
     if (!name) return undefined;
     const stop = new AbortController();
     began.current = Date.now();
-    setState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0 });
-    setEnd(null); setSeconds(0);
+    setState({ stage: 'search', pages: [], facts: [], problems: [], dropped: 0, common: [], logo: null, done: 0, doing: 'Starting' });
+    setEnd(null); setSeconds(0); setOpened(false);
     const clock = setInterval(() => setSeconds(Math.round((Date.now() - began.current) / 1000)), 250);
-    let finished = false, pause = 0;
+    let finished = false, pause = 0, shown = false;
+    const openUp = () => { shown = true; setOpened(true); };
+    // Never keep anyone waiting at the threads for more than a minute.
+    let turn = setTimeout(openUp, 60000);
     const finish = (v) => { finished = true; clearInterval(clock); setEnd(v); };
     const take = (e) => {
       if (e.type === 'done') {
         finished = true; clearInterval(clock);
-        pause = setTimeout(() => finish({ profile: e.profile }), e.profile.facts ? 2600 : 0);   // long enough to see the last facts arrive
+        pause = setTimeout(() => finish({ profile: e.profile }), e.profile.facts && !shown ? 2600 : 0);   // long enough to see the last facts arrive
         return undefined;
       }
+      if (e.type === 'main_ready') { clearTimeout(turn); turn = setTimeout(openUp, shown ? 0 : 2600); return undefined; }
       if (e.type === 'failed') return finish({ error: 'Something broke during this check.' });
       return setState((s) => {
         if (e.type === 'stage') return { ...s, stage: e.stage };
         if (e.type === 'page') return { ...s, pages: [...s.pages, e.page] };
         if (e.type === 'fact') return { ...s, facts: [...s.facts, e.fact] };
         if (e.type === 'dropped') return { ...s, dropped: s.dropped + 1 };
+        if (e.type === 'so_far') return { ...s, common: e.common, logo: e.logo };
+        if (e.type === 'progress') return { ...s, done: e.done, doing: e.text };
         if (e.type === 'problem') return { ...s, problems: [...s.problems, e.text] };
         return s;
       });
@@ -90,7 +122,7 @@ export default function LiveCheck({ name }) {
       }
       return undefined;
     })();
-    return () => { stop.abort(); clearInterval(clock); clearTimeout(pause); };
+    return () => { stop.abort(); clearInterval(clock); clearTimeout(pause); clearTimeout(turn); };
   }, [name, run]);
 
   if (!name) return <><h1>Check a company</h1><p className="lead">Type a company name in the search box above.</p></>;
@@ -109,14 +141,43 @@ export default function LiveCheck({ name }) {
     );
   }
   if (end?.error) return <><h1>{name}</h1><p className="lead" role="alert">{end.error}</p>{state.facts.map((f, i) => <Fact key={i} label={f.label} value={f.value} sources={f.sources} />)}{again}</>;
-  if (end?.profile) return <><h1>{end.profile.name}</h1>{notes}<Result profile={end.profile} />{again}</>;
+  if (end?.profile) {
+    const { profile } = end, main = profile.common.slice(0, MAIN).filter(found).length;
+    return (
+      <>
+        <Profile {...profile}>
+          <p className="lead">{profile.pages.length
+            ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public pages. We found ${main} of the ${MAIN} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
+            : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}</p>
+          {notes}
+        </Profile>
+        <Extras profile={profile} />
+        {again}
+      </>
+    );
+  }
 
   const pages = state.pages.slice(-6), facts = state.facts.map((f, i) => ({ ...f, id: `f${i}` })).slice(-6);   // the newest ones; the finished profile lists them all
   const at = STAGES.findIndex(([k]) => k === state.stage);
+  const bar = (
+    <div className="working">
+      <div className="barline" role="progressbar" aria-label="Progress of this check" aria-valuemin={0} aria-valuemax={100} aria-valuenow={state.done}><i style={{ width: `${Math.max(3, state.done)}%` }} /></div>
+      <p><strong role="status">{state.doing}</strong><span>{seconds} seconds</span></p>
+    </div>
+  );
+  if (opened) {
+    return (
+      <Profile name={name} common={state.common} logo={state.logo}>
+        {bar}
+        <p className="note">Still working. New facts appear here as soon as they are checked.</p>
+        {notes}
+      </Profile>
+    );
+  }
   return (
     <>
       <h1>Checking {name}</h1>
-      <p className="sr" role="status">{STAGES[at]?.[1]}. {state.facts.length} facts checked.</p>
+      {bar}
       {notes}
       <Ropes className="lab" links={[...pages.map((p) => [p.url, 'lens']), ...facts.map((f) => ['lens', f.id])]}>
         <section>
@@ -124,7 +185,7 @@ export default function LiveCheck({ name }) {
           {pages.map((p) => <div className="found in" key={p.url}><span data-node={p.url}><a href={p.url} target="_blank" rel="noreferrer">{p.title}</a><span className="flabel">{p.site}, {sourceDate(p)}</span></span></div>)}
         </section>
         <div className="lens" data-node="lens">
-          <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="136" /><circle className="ring" cx="150" cy="150" r="136" pathLength="100" strokeDasharray={`${Math.min(100, (seconds / 55) * 100)} 100`} /></svg>
+          <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="136" /><circle className="ring" cx="150" cy="150" r="136" pathLength="100" strokeDasharray={`${state.done} 100`} /></svg>
           <strong>{state.facts.length}</strong><span>{state.facts.length === 1 ? 'fact' : 'facts'} checked</span><span className="flabel">{seconds} seconds</span>
         </div>
         <section>

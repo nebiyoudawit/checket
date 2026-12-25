@@ -328,3 +328,27 @@ thead .badge.large { width: 170px; height: 90px; }
   .lab .lens { grid-row: 1; margin: 20px 0; }
   .map text { font-size: 32px; }
 }
+
+.live > .lead, .live > .note { margin-top: 20px; }
+.livehead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.livehead h1 { flex: 1 1 420px; overflow-wrap: anywhere; }
+.livelogo { margin: 0; max-width: 260px; }
+.livelogo > span { display: grid; place-items: center; width: 220px; height: 120px; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--line); padding: 14px; }
+.livelogo > span.dark { background: var(--navy); }
+.livelogo img { max-width: 100%; max-height: 92px; min-width: 40px; object-fit: contain; }
+.livelogo.looking, .livelogo.none { display: grid; place-items: center; width: 220px; height: 120px; border-radius: 16px; border: 2px dashed #a9b6c4; color: var(--quiet); }
+.looking { color: var(--quiet); animation: breathe 1.6s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: 0.45; } }
+.working { margin: 22px auto 26px; }
+.barline { height: 18px; border-radius: 9px; background: #e3e9f0; overflow: hidden; }
+.barline i { display: block; height: 100%; border-radius: 9px; background: linear-gradient(90deg, var(--green) 0 40%, #43d392 50%, var(--green) 60% 100%) 0 0 / 200% 100%; transition: width 0.9s ease-out; animation: flow 1.8s linear infinite; }
+@keyframes flow { from { background-position: 200% 0; } }
+.working p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; margin: 10px 0 0; }
+.working strong { font-weight: 600; font-size: 20px; }
+.plain.live h2 { margin: 44px auto 18px; }
+.plain.live .lab h2 { margin: 0 0 18px; }
+.maingrid { align-items: start; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px; }
+.maingrid > div { background: #f2f7f4; border-radius: 16px; padding: 18px 20px; min-width: 0; overflow-wrap: anywhere; }
+.maingrid > div[data-state='looking'], .maingrid > div[data-state='not_found'], .maingrid > div[data-state='could_not_check'] { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.maingrid strong { display: block; font-weight: 600; font-size: 21px; line-height: 1.3; }
+.maingrid .cellfact > .flabel { font-size: 14px; }

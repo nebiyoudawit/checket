@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { runCheck, combine } from '../lib/live/check.mjs';
 import { onTheList, award } from '../lib/live/listed.mjs';
-import { removeContacts, trustedDate, mentions } from '../lib/live/text.mjs';
+import { logoLinks, ownSite, publicUrl } from '../lib/live/logo.mjs';
+import { mentions, removeContacts, trustedDate, whyDrop } from '../lib/live/text.mjs';
 
 // Invented pages about an invented company, used only to test the checks.
 const PAGE = { url: 'https://news.example/zanta', title: 'Zanta Cement grows', score: 1, date: '2026-05-02',
@@ -18,7 +19,7 @@ const ai = (facts, judge = allTrue) => async (prompt) => {
   if (prompt.startsWith('You check')) return judge(prompt);
   return { facts: facts.filter((f) => prompt.includes(`<page id="${f.page}"`)) };
 };
-const go = (over) => runCheck({ name: 'Zanta Cement', search: async () => [PAGE, JOB], ask: ai(good), ...over });
+const go = (over) => runCheck({ name: 'Zanta Cement', logo: async () => null, search: async () => [PAGE, JOB], ask: ai(good), ...over });
 const get = (p, key) => p.common.find((c) => c.key === key);
 
 test('a proven fact is kept with its source and date', async () => {
@@ -64,7 +65,7 @@ test('a slow AI cannot hold the check past its limit', async () => {
   const slow = (prompt, schema, signal) => new Promise((_, no) => signal.addEventListener('abort', () => no(signal.reason)));
   const keep = setInterval(() => {}, 50);
   const t = Date.now();
-  await go({ ask: slow, limit: { names: 0.1, search: 0.2, read: 0.3, check: 0.4 } });
+  await go({ ask: slow, limit: { names: 0.1, search: 0.2, site: 0.2, read: 0.3, check: 0.4, again: 0.1, end: 0.6 } });
   clearInterval(keep);
   assert.ok(Date.now() - t < 1500);
 });
@@ -124,4 +125,37 @@ test('old figures get a warning, and two staff counts disagree unless their year
 test('contact databases and machine-written summaries are never a source', async () => {
   const p = await go({ search: async () => [PAGE, { ...PAGE, url: 'https://exa.ai/library/person/1' }, { ...PAGE, url: 'https://people.equilar.com/bio/1' }] });
   assert.deepEqual(p.pages.map((x) => x.url), [PAGE.url]);
+});
+
+test('a missing main detail is searched for again', async () => {
+  const LATE = { url: 'https://late.example/owner', title: 'Who owns Zanta Cement', score: 1, text: 'Zanta Cement belongs to Selam Holdings since 2011.' };
+  const facts = [...good, { key: 'owner', label: 'Owner', value: 'Selam Holdings', quote: 'Zanta Cement belongs to Selam Holdings', page: 'p3' }];
+  const p = await go({ search: async (q) => (q.startsWith('Who owns') ? [LATE] : [PAGE, JOB]), ask: ai(facts) });
+  assert.equal(get(p, 'owner').items[0].value, 'Selam Holdings');
+});
+
+test('while it works, open fields say "looking", never "not found"', async () => {
+  const events = [];
+  await go({ emit: (e) => events.push(e) });
+  const states = events.filter((e) => e.type === 'so_far').map((e) => e.common.find((c) => c.key === 'owner').status);
+  assert.equal(states[0], 'looking');
+  assert.equal(events.at(-1).profile.common.some((c) => c.status === 'looking'), false);
+  const bar = events.filter((e) => e.type === 'progress').map((e) => e.done);
+  assert.deepEqual(bar, [...bar].sort((a, b) => a - b));
+});
+
+test("a person's name is not taken as the company's Amharic name", async () => {
+  const names = ['Ethio Telecom', 'ኢትዮ ቴሌኮም'], page = { title: 'x', text: 'ፍሬህይወት ታምሩ የኢትዮ ቴሌኮም ዋና ሥራ አስፈፃሚ' };
+  assert.match(whyDrop({ key: 'name_am', value: 'ፍሬህይወት ታምሩ', quote: 'ፍሬህይወት ታምሩ የኢትዮ ቴሌኮም' }, page, names), /Amharic/);
+  assert.equal(whyDrop({ key: 'name_am', value: 'ኢትዮ ቴሌኮም', quote: 'የኢትዮ ቴሌኮም ዋና ሥራ አስፈፃሚ' }, page, names), null);
+});
+
+test('the logo is found on a home page, not a partner logo', () => {
+  const html = '<link rel="icon" href="/fav.png"><header><a class="navbar-brand"><img src="/img/zanta-logo.png" alt="Zanta"></a></header><div class="partners"><img src="/p/bank-logo.png"></div>';
+  assert.equal(logoLinks(html, 'https://zanta.example/')[0], 'https://zanta.example/img/zanta-logo.png');
+  assert.equal(ownSite('www.awashwines.com', ['Awash Wine']), true);
+  assert.equal(ownSite('awashbank.com', ['Awash Wine']), false);
+  assert.equal(ownSite('bina.et', ['Awash Wine']), false);
+  assert.equal(publicUrl('http://169.254.169.254/latest'), null);
+  assert.equal(publicUrl('http://localhost/x'), null);
 });
