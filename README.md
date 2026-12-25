@@ -21,9 +21,9 @@ Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 Dec
 
 ## How a live check works
 
-1. Look the name up on the ministry list.
-2. Search the web for public pages. Facebook, LinkedIn and other sites that need a login are left out.
-3. Find the company's own website, read it, and take the logo from there. An address that now belongs to someone else gives no logo.
+1. Look the name up on the ministry list, and search the web for public pages. Facebook, LinkedIn and other sites that need a login are left out.
+2. Work out exactly which company is meant. If the name fits several, such as "Awash", we ask "Which one did you mean?" and collect nothing until someone picks.
+3. Read the company's own website first and take the logo from there, then search once for each main detail with the full name. Pages about a similarly named company are left out. An address that now belongs to someone else gives no logo.
 4. Ask an AI model to pick out facts, each with an exact quote from a page. The eight main details (names, what it does, owner, leader, head office, start year, company type) get their own question.
 5. Ordinary code checks that the quote and its numbers really are on that page. "See the proof" under each live fact shows the quote.
 6. A second AI check asks whether the quote proves the fact and is about the same company.
@@ -39,6 +39,7 @@ If one AI model is busy or has reached its free limit, the next one is asked.
 | Threw out 21 facts about Kadisco Paint, because it took "Kadisco Asian Paints" for a different company | A test of the live site on a company nobody had researched, and its "Thrown out" list | The second check now gets the company's other names and its own website. The same check went from 2 facts to 13 |
 | Listed another employer's job on Dangote's page | Opening the job's own page | Code now requires the advert to name the company |
 | Said BGI's ownership of Raya Brewery might be out of date, when the reported sale was to BGI itself | A test of the live site on Raya Brewery | Code now recognises the buyer in a sale |
+| Gave the founders of Dashen Bank as its owner | Reading a live check of ዳሸን ባንክ ourselves | Code now throws out an owner when the quote only says who started the company |
 
 Each of these has a test in `test/check.test.mjs`.
 
