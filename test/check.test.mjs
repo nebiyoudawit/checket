@@ -131,7 +131,7 @@ test('contact databases and machine-written summaries are never a source', async
 test('a missing main detail is searched for again', async () => {
   const LATE = { url: 'https://late.example/owner', title: 'Who owns Zanta Cement', score: 1, text: 'Zanta Cement belongs to Selam Holdings since 2011.' };
   const facts = [...good, { key: 'owner', label: 'Owner', value: 'Selam Holdings', quote: 'Zanta Cement belongs to Selam Holdings', page: 'p3' }];
-  const p = await go({ search: async (q) => (q.startsWith('Who owns') ? [LATE] : [PAGE, JOB]), ask: ai(facts) });
+  const p = await go({ search: async (q) => (q.includes('owner sold') ? [LATE] : [PAGE, JOB]), ask: ai(facts) });
   assert.equal(get(p, 'owner').items[0].value, 'Selam Holdings');
 });
 

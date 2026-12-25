@@ -17,16 +17,20 @@ Built for the "Ethiopian Company Intelligence" hackathon challenge, 24 to 25 Dec
 - **Pictures that move**: 100 threads show who owns each company, 1% per thread, and shift when ownership changed. A test checks that every figure in a picture is in a sourced fact.
 - **One-page check** to print or save as a PDF before doing business.
 - **Compare** companies side by side, see **who owns whom**, and read **news and jobs**.
-- **Live check** of a company we have not researched. It needs the two keys below. So far it has been tested only with stand-in services, not with real searches.
+- **Live check** of a company we have not researched. It shows the main details and the logo first, then fills in the rest. It needs the two keys below.
 
 ## How a live check works
 
 1. Look the name up on the ministry list.
 2. Search the web for public pages. Facebook, LinkedIn and other sites that need a login are left out.
-3. Ask an AI model to pick out facts, each with an exact quote from a page.
-4. Ordinary code checks that the quote and its numbers really are on that page.
-5. A second AI check asks whether the quote proves the fact and is about the same company.
-6. Facts that fail are thrown out and listed with the reason. A check stops after 55 seconds and says what it could not finish.
+3. Find the company's own website, read it, and take the logo from there. An address that now belongs to someone else gives no logo.
+4. Ask an AI model to pick out facts, each with an exact quote from a page. The eight main details (names, what it does, owner, leader, head office, start year, company type) get their own question.
+5. Ordinary code checks that the quote and its numbers really are on that page.
+6. A second AI check asks whether the quote proves the fact and is about the same company.
+7. Search again for main details that are missing, or for an owner that looks out of date.
+8. Facts that fail are thrown out and listed with the reason. Most checks take 5 to 60 seconds. One stops after two and a half minutes at the latest and says what it could not finish.
+
+If one AI model is busy or has reached its free limit, the next one is asked.
 
 ## Run it
 
