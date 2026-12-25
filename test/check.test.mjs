@@ -311,3 +311,12 @@ test('words of a name must stand close together', () => {
   assert.equal(mentions(`Women in parks. ${'Birds and trees. '.repeat(20)} Lawyers met the association.`, ['Ethiopian Women Lawyers Association']), false);
   assert.equal(mentions('Habesha Brewery S.C.', ['Habesha Breweries']), true);
 });
+
+test('an association without an owner says so, and an old leader gets a warning', async () => {
+  const text = 'Zanta Cement Association is an association. In 2015 its director was Abebe Kebede.';
+  const p = await go({ search: async () => [{ ...PAGE, date: null, text }], ask: ai([
+    { key: 'company_type', label: 'Company type', value: 'Association', quote: 'is an association', page: 'p1' },
+    { key: 'top_leader', label: 'Director in 2015', value: 'Abebe Kebede', quote: 'In 2015 its director was Abebe Kebede', page: 'p1' }]) });
+  assert.equal(get(p, 'owner').status, 'not_applicable');
+  assert.match(get(p, 'top_leader').items[0].warning, /From 2015/);
+});

@@ -27,7 +27,7 @@ function LiveLogo({ logo, name }) {
   return <figure className="livelogo"><span className={dark ? 'dark' : ''}><img src={picture} alt={`${name} logo`} referrerPolicy="no-referrer" onLoad={look} onError={() => setFailed(failed + 1)} /></span><figcaption>{(logo.icon || failed > 0) && 'Website icon. '}<Source s={logo.source} /></figcaption></figure>;
 }
 
-const State = ({ c }) => (c.status === 'looking' ? <span className="looking">Still looking</span> : c.status === 'could_not_check' ? <span className="nf">Could not check</span> : <Cell item={c} />);
+const State = ({ c }) => (c.status === 'looking' ? <span className="looking">Still looking</span> : c.status === 'not_applicable' ? <span className="nf">Doesn&rsquo;t apply. It has members or trustees, not an owner.</span> : c.status === 'could_not_check' ? <span className="nf">Could not check</span> : <Cell item={c} />);
 const found = (c) => c.items.length > 0;
 
 /** The profile as far as we have it. The same view is used while checking and when done. */
@@ -171,13 +171,13 @@ export default function LiveCheck({ name, sure = false }) {
     );
   }
   if (end?.profile) {
-    const { profile } = end, main = profile.common.slice(0, MAIN).filter(found).length;
+    const { profile } = end, first = profile.common.slice(0, MAIN), main = first.filter(found).length, asked = first.filter((c) => c.status !== 'not_applicable').length;
     return (
       <>
         <Profile {...profile} name={profile.full_name ?? profile.name}>
           <Others also={profile.also} />
           <p className="lead">{profile.pages.length
-            ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public ${profile.pages.length === 1 ? 'page' : 'pages'}. We found ${main} of the ${MAIN} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
+            ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public ${profile.pages.length === 1 ? 'page' : 'pages'}. We found ${main} of the ${asked} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
             : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}</p>
           {notes}
         </Profile>
