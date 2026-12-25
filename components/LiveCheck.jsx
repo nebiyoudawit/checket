@@ -1,9 +1,10 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import PrintButton from './PrintButton';
 import Ropes from './Ropes';
 import { Cell, Fact, Source, Sources } from './Source';
-import { sourceDate } from '../lib/dates.mjs';
+import { showDate, sourceDate } from '../lib/dates.mjs';
 
 const MAIN = 8; // the server sends the eight main details first
 
@@ -175,14 +176,15 @@ export default function LiveCheck({ name, sure = false }) {
     return (
       <>
         <Profile {...profile} name={profile.full_name ?? profile.name}>
-          <Others also={profile.also} />
+          <p className="printonly">Built by CheckET{profile.checked_on ? ` on ${showDate(profile.checked_on)}` : ''} from public pages, using AI. No person has reviewed it. This is not a credit rating or legal advice. checket-g1mh.vercel.app</p>
+          {profile.facts > 0 && <div className="noprint printrow"><PrintButton /></div>}
+          <div className="noprint"><Others also={profile.also} /></div>
           <p className="lead">{profile.pages.length
             ? `Finished in ${profile.seconds} seconds from ${profile.pages.length} public ${profile.pages.length === 1 ? 'page' : 'pages'}. We found ${main} of the ${asked} main details, and ${profile.common.filter(found).length} of 20 facts in all.`
             : 'No public pages naming this company came back. Check the spelling, or try its Amharic name.'}</p>
           {notes}
         </Profile>
-        <Extras profile={profile} />
-        {again}
+        <div className="noprint"><Extras profile={profile} />{again}</div>
       </>
     );
   }
