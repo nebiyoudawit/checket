@@ -1,13 +1,13 @@
 import Header from '../../components/Header';
 import NewsList from '../../components/NewsList';
 import { sortKey } from '../../lib/dates.mjs';
-import { SHORT, profiles, section } from '../../lib/profiles.mjs';
+import { SHORT, newsOf, profiles, section } from '../../lib/profiles.mjs';
 
 export const metadata = { title: 'News and jobs | CheckET' };
 
 export default function News() {
   const items = profiles.flatMap((p) => [
-    ...section(p, 7).map((f) => ({ kind: 'News', when: f.field, text: f.value, key: sortKey(f.field), f })),
+    ...newsOf(p).map((f) => ({ kind: 'News', when: f.field, text: f.value, key: sortKey(f.field), f })),
     ...section(p, 8).map((f) => ({ kind: 'Jobs', when: 'Job advert', text: `${f.field}. ${f.value}`, key: sortKey(f.value), f })),
   ].map(({ f, ...rest }) => ({ ...rest, id: p.id, company: SHORT[p.id], sources: f.sources }))).sort((a, b) => b.key - a.key);
   return (

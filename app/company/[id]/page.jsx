@@ -8,7 +8,7 @@ import { Family, OpenOwners } from '../../../components/Links';
 import OwnThreads from '../../../components/OwnThreads';
 import { Places, Sign, Size } from '../../../components/Pictures';
 import Weave from '../../../components/Weave';
-import { SHORT, field, getProfile, profiles, section, sourcesOf } from '../../../lib/profiles.mjs';
+import { SHORT, field, getProfile, newsOf, profiles, section, sourcesOf } from '../../../lib/profiles.mjs';
 import { PICTURES, proof } from '../../../lib/pictures.mjs';
 import { showDate } from '../../../lib/dates.mjs';
 
@@ -128,7 +128,7 @@ export default async function Company({ params }) {
         </div>
 
         <div className="two" id="news">
-          <Block title="What happened lately">{section(p, 7).length ? <Rows facts={section(p, 7)} /> : <p className="nf">News: not found</p>}</Block>
+          <Block title="What happened lately">{newsOf(p).length ? <Rows facts={newsOf(p)} /> : <p className="nf">News: not found</p>}</Block>
           <Block title="Jobs">
             <Rows facts={section(p, 8)} />
             <p className="nf">Jobs open today: not found</p>
