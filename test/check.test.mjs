@@ -163,3 +163,9 @@ test('the logo is found on a home page, not a partner logo', () => {
   assert.equal(publicUrl('http://169.254.169.254/latest'), null);
   assert.equal(publicUrl('http://localhost/x'), null);
 });
+
+test('a short Amharic name passes, and an event is not an owner', () => {
+  const page = { text: 'ኢትዮ ቴሌኮም። The conversion from a public enterprise took place in 2024.' };
+  assert.equal(whyDrop({ key: 'name_am', value: 'ኢትዮ ቴሌኮም', quote: 'ኢትዮ ቴሌኮም' }, page, ['Ethio Telecom']), null);
+  assert.match(whyDrop({ key: 'owner', value: 'The conversion from a public enterprise', quote: 'The conversion from a public enterprise' }, page, ['Ethio Telecom']), /event/);
+});
